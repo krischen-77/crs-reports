@@ -1,0 +1,98 @@
+<head><meta charset="utf-8"/></head>
+    &lt;%@ Control Language="C#" ClassName="CRSgov.UI.Product" %&gt;
+    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<script language="C#" runat="server" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+      public string REPORT_HTML_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_HTML_LOCATION"];
+      public string REPORT_PDF_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_PDF_LOCATION"];
+    </script><div class="Report" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+<div class="HeaderLinks">
+<div><a class="pdfico_r" href="&lt;%= REPORT_PDF_LOCATION %&gt;R/PDF/R41413.pdf" target="_top">View/Print PDF</a></div>
+</div>
+<div class="ReportHeader">
+<div class="Title"><a name="_GoBack" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a>The 3.8% Medicare Contribution Tax on Unearned Income, Including Real Estate Transactions</div>
+<div class="CoverDate">Updated May 18, 2012
+            (R41413)
+          </div>
+
+</div>
+<hr color="#003399"/>
+<div class="ReportContent">
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Overview</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The Health Care and Education Reconciliation Act of 2010 (HCERA, <a class="ExternalLink" href="http://www.congress.gov/cgi-lis/bdquery/R?d111:FLD002:@1(111+152)"><span class="Hyperlink">P.L. 111-152</span></a>) contains a provision that will subject certain individuals to a 3.8% "unearned income Medicare contribution" tax beginning in 2013.<sup><a class="FootnoteLink" href="#fn1" name="ifn1" title='The tax also applies to estates and trusts, however, the application of the tax to these entities is different from how the tax applies to individuals. For a summary of how the tax affects estates and trusts see, U.S. Congress, Joint Committee on Taxation, Technical Explanation of the Revenue Provisions of the "Reconciliation Act of 2010," As Amended, in Combination with the "Patient Protection and Affordable Care Act" , committee print, 111 th Cong., March 21, 2010, JCX-18-10, pp. 134-136.....'>1</a></sup> The tax has been labeled by some as a "home sales tax" or "real estate tax." The tax, however, is not exclusively limited to real estate transactions. Additionally, contrary to some reports, the tax does not apply to all real estate transactions. Some taxpayers that dispose of real estate may be exempt from the tax either because of income limitations or because of an exclusion provided for primary residence home sales. Other taxpayers may be subject to the tax even if they do not dispose of real estate. There have been proposals in the 112<sup>th</sup> Congress to repeal the tax, including <a class="ExternalLink" href="http://www.congress.gov/cgi-lis/bdquery/z?d112:H.R.1549:">H.R. 1549</a> and <a class="ExternalLink" href="http://www.congress.gov/cgi-lis/bdquery/z?d112:S.1738:">S. 1738</a>. This report provides a summary of the tax and generalized examples of its application.<sup><a class="FootnoteLink" href="#fn2" name="ifn2" title="For an overview of other health care reform-related revenue provisions see CRS Report R41128, Health-Related Revenue Provisions in the Patient Protection and Affordable Care Act (ACA) , by Janemarie Mulvey .">2</a></sup> </p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114991"></a><a name="_Toc2855080"></a>Description</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The tax will apply to single taxpayers with a modified adjusted gross income (MAGI) in excess of $200,000 and married taxpayers with an MAGI in excess of $250,000.<sup><a class="FootnoteLink" href="#fn3" name="ifn3" title="For a married taxpayer filing a separate return the income threshold is $125,000.">3</a></sup> MAGI includes wages, salaries, tips, and other compensation, dividend and interest income, business and farm income, realized capital gains, and income from a variety of other passive activities and certain foreign earned income. Taxpayers with a MAGI below these thresholds will not be subject to the 3.8% tax. For those who must pay the tax, the amount of tax owed will be equal to 3.8% multiplied by the lesser of (1) net investment income or (2) the amount by which their MAGI exceeds the above $200,000/$250,000 thresholds. Mathematically, the tax is: </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><br/></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Home sales can trigger the tax in one of two ways. First, a home sale may result in a capital gain that increases net investment income. Net investment income includes interest, dividends, annuities, royalties, certain rents, and certain other passive business income. Net investment income also includes the amount of capital gain on a home sale that exceeds the amount that can be excluded from taxation. Currently, when taxpayers sell their principal residences, they may exclude from taxation up to $250,000 in capital gain if single, and $500,000 in capital gain if married.<sup><a class="FootnoteLink" href="#fn4" name="ifn4" title="CRS Report RL32978, The Exclusion of Capital Gains for Owner-Occupied Housing , by Jane G. Gravelle and Pamela J. Jackson .">4</a></sup> If taxpayers sell a second home (vacation home, rental property, etc.), they must pay taxes on the entire capital gain. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Second, a home sale may result in a capital gain that increases a taxpayer's MAGI. As mentioned above, the components of MAGI include wages, salaries, tips, and other compensation, dividend and interest income, business and farm income, realized capital gains, and income from a variety of other passive activities and certain foreign earned income. The realized capital gains component includes certain capital gains from home sales, depending on the type of home—principal residence or non-principal residence. There exists an exclusion on the capital gains resulting from the sale of a principal residence of $250,000 for single taxpayers and $500,000 for married taxpayers. Only the capital gain above these thresholds is included in MAGI. The entire capital gain from any other home sale is included in MAGI. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The parameters described above imply that the only time a home sale may be subject to the tax is if (1) the taxpayer's MAGI exceeds the $200,000/$250,000 threshold, and (2) the taxpayer engages in the sale of a principal residence resulting in a capital gain greater than $250,000 (if single) or $500,000 (if married), and/or engages in the sale of a non-principal residence that results in a capital gain. </p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114992"></a><a name="_Toc2855081"></a>Examples </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A few examples may help to clarify how home sales can trigger the new tax. The examples are intended to demonstrate the important features of the tax. Whether a particular taxpayer will be subject to the tax will depend on all facts and circumstances of their case. The first five examples assume that the only component of net investment income is the capital gain from a home sale. Recall that the capital gains exclusion for the sale of a principal residence is $250,000 for single taxpayers and $500,000 for married taxpayers. To demonstrate a scenario in which a taxpayer may be subject to the tax even though there is no home sale, the sixth example allows for net investment income other than a capital gain. The examples assume no tax credits, deductions, or other tax benefits are realized. </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114993"></a><a name="_Toc2855082"></a>Example 1</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $100,000 a year. They sell their principal residence for $400,000, and net a capital gain of $140,000.<sup><a class="FootnoteLink" href="#fn5" name="ifn5" title="In this example, the basis of the couple's principal residence is $260,000. The excess of the sales price over the basis is the capital gain of $140,000.">5</a></sup> Their MAGI in the year of the sale is therefore $100,000 (salary plus capital gain above $500,000 exclusion). Because their MAGI is less than the $250,000 threshold, they do not pay the unearned income Medicare tax. Notice, that because this household's MAGI is less than the income threshold it does not matter if the home they sell is their principal residence or a second home.<sup><a class="FootnoteLink" href="#fn6" name="ifn6" title="The household's MAGI in the case of a non-principal residence sale would be $240,000 - $100,000 plus $140,000.">6</a></sup> The distinction between principal and non-principal residences only matters if recognition of the full capital gain would cause the taxpayer's MAGI to exceed the specified income threshold. </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114994"></a><a name="_Toc2855083"></a>Example 2</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $100,000 a year. They sell their principal residence for $700,000, and net a gain of $640,000. Their MAGI in the year of the sale is therefore $240,000 (salary plus $140,000 gain above $500,000 exclusion). Because this couple's MAGI is less than the $250,000 threshold, they do not pay the unearned income Medicare tax. This example illustrates that even if a taxpayer realizes a gain that is more than the exclusion on principal residences, they may not be subject to the tax.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114995"></a><a name="_Toc2855084"></a>Example 3</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $260,000 a year. They sell their principal residence for $1.2 million, and net a gain of $700,000. Their MAGI in the year of the sale is therefore $460,000 (salary plus $200,000 gain above $500,000 exclusion). Because this couple's MAGI exceeds the $250,000 threshold, they will have to pay the unearned income Medicare tax. The tax will be applied to the lesser of (1) net investment income or (2) the amount by which their MAGI exceeds the $250,000 threshold. Therefore, to determine to what amount the 3.8% tax should be applied to, the two figures must be compared:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Amount MAGI exceeds income threshold: $460,000-$250,000 = $210,000</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Net investment income (capital gain above capital gain exclusion): $700,000-$500,000 = $200,000</li></ul><p class="BodyText" style="padding-left:18pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114996"></a><a name="_Toc2855085"></a>Example 4</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $260,000 a year. They do not engage in any transactions involving the sale of real estate. Although their MAGI exceeds the $250,000 threshold, they will not be subject to the unearned income Medicare tax since the tax is applied to the lesser of (1) net investment income or (2) the amount by which their MAGI exceeds the $250,000 threshold. Since their net investment income is zero, so too is their tax. </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114997"></a><a name="_Toc2855086"></a>Example 5</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $2 million a year. They sell their principal residence for $1.2 million, and net a gain of $700,000. Their MAGI in the year of the sale is therefore $2.2 million (salary plus $200,000 gain above $500,000 exclusion). Because this couple's MAGI exceeds the $250,000 threshold, they will have to pay the unearned income Medicare tax. The tax will be applied to the lesser of (1) net investment income or (2) the amount by which their MAGI exceeds the $250,000 threshold. Therefore, to determine to what amount the 3.8% tax should be applied to, the two figures must be compared:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Amount MAGI exceeds income threshold: $2.2 million – $250,000 = $1.95 million</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Net investment income (capital gain above capital gain exclusion): $700,000-$500,000 = $200,000</li></ul><p class="BodyText" style="padding-left:18pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114998"></a><a name="_Toc2855087"></a>Example 6</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $2 million a year. They sell their vacation home for $1.2 million, and net a gain of $700,000. There is no exclusion for non-principal residence home sales. Their MAGI in the year of the home sale is therefore $2.7 million. Because this couple's MAGI exceeds the $250,000 threshold, they will have to pay the unearned income Medicare tax. The tax will be applied to the lesser of (1) net investment income or (2) the amount by which their MAGI exceeds the $250,000 threshold. Therefore, to determine to what amount the 3.8% tax should be applied to, the two figures must be compared:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Amount MAGI exceeds income threshold: $2.7 million-$250,000 = $2.45 million</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Net investment income (capital gain above capital gain exclusion): $700,000-$0 = $700,000</li></ul><p class="BodyText" style="padding-left:18pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc325114999"></a><a name="_Toc2855088"></a>Example 7</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Consider a couple who earn a combined salary of $260,000 a year. They do not engage in any transactions involving the sale of real estate. They do, however, have $50,000 in dividend and interest income. Their MAGI is therefore $310,000, and their net investment income is $50,000. Because this couple's MAGI exceeds the $250,000 threshold, they will have to pay the unearned income Medicare tax. The tax will be applied to the lesser of (1) net investment income or (2) the amount by which their MAGI exceeds the $250,000 threshold. Therefore, to determine to what amount the 3.8% tax should be applied to, the two figures must be compared:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Amount MAGI exceeds income threshold: $310,000 – $250,000 = $60,000</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Net investment income: $50,000</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+</div>
+<div class="Acknowledgments">
+<a name="contactauthors"></a><br/><a name="acknowledgments"></a></div>
+<div class="Footnotes">
+<h1>Footnotes</h1>
+<table border="0" cellpadding="0" cellspacing="5" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn1" name="fn1">1</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The tax also applies to estates and trusts, however, the application of the tax to these entities is different from how the tax applies to individuals. For a summary of how the tax affects estates and trusts see, U.S. Congress, Joint Committee on Taxation, <em>Technical Explanation of the Revenue Provisions of the "Reconciliation Act of 2010," As Amended, in Combination with the "Patient Protection and Affordable Care Act"</em>, committee print, 111<sup>th</sup> Cong., March 21, 2010, JCX-18-10, pp. 134-136.. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn2" name="fn2">2</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For an overview of other health care reform-related revenue provisions see CRS Report R41128, <a class="ExternalLink" href="http://www.crs.gov/pages/Reports.aspx?PRODCODE=R41128"><em>Health-Related Revenue Provisions in the Patient Protection and Affordable Care Act (ACA)</em></a>, by Janemarie Mulvey.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn3" name="fn3">3</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For a married taxpayer filing a separate return the income threshold is $125,000. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn4" name="fn4">4</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> CRS Report RL32978, <a class="ExternalLink" href="http://www.crs.gov/pages/Reports.aspx?PRODCODE=RL32978"><em>The Exclusion of Capital Gains for Owner-Occupied Housing</em></a>, by Jane G. Gravelle and Pamela J. Jackson. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn5" name="fn5">5</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In this example, the basis of the couple's principal residence is $260,000. The excess of the sales price over the basis is the capital gain of $140,000. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn6" name="fn6">6</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The household's MAGI in the case of a non-principal residence sale would be $240,000 - $100,000 plus $140,000. </p>
+</td>
+</tr>
+</table>
+</div>
+</div>
