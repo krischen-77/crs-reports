@@ -1,6 +1,6 @@
 # Official current CRS files
 
-Checked: 2026-11-28T21:07:04.934330+00:00. Official current entries verified: **66/66**.
+Checked: 2026-11-29T03:11:17.545758+00:00. Official current entries verified: **43/43**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
@@ -49,26 +49,3 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-11-24 | 2026-11-20 | IF13144 v6 | Assisted Reproductive Technology Regulation and Oversight | [PDF](pdf/in-focus/IF13144v6-2026-11-20-653e367d2dda18b3.pdf) | [Markdown](markdown/in-focus/IF13144v6-2026-11-20-653e367d2dda18b3.md) |
 | 2026-11-24 | 2026-11-06 | IF12047 v23 | Farm Bill Primer: Overview and Status | [PDF](pdf/in-focus/IF12047v23-2026-11-06-3687af069e68221f.pdf) | [Markdown](markdown/in-focus/IF12047v23-2026-11-06-3687af069e68221f.md) |
 | 2026-11-24 | 2026-11-23 | RS22380 v49 | Child Support Enforcement: Program Basics | [PDF](pdf/reports/RS22380v49-2026-11-23-4ad7e4974c5a20d0.pdf) | [Markdown](markdown/reports/RS22380v49-2026-11-23-4ad7e4974c5a20d0.md) |
-| 2026-11-21 | 2026-11-18 | IF13288 v3 | Federal Air Quality and Wildland Fire Smoke Forecasting | [PDF](pdf/in-focus/IF13288v3-2026-11-18-bee7f887227a1c5c.pdf) | [Markdown](markdown/in-focus/IF13288v3-2026-11-18-bee7f887227a1c5c.md) |
-| 2026-11-21 | 2026-10-28 | R48078 v7 | Credible Fear and Defensive Asylum Processes: Frequently Asked Questions | [PDF](pdf/reports/R48078v7-2026-10-28-74788cd9eced2ad7.pdf) | [Markdown](markdown/reports/R48078v7-2026-10-28-74788cd9eced2ad7.md) |
-| 2026-11-21 | 2026-11-17 | IF10719 v9 | Forecasting Tropical Cyclones | [PDF](pdf/in-focus/IF10719v9-2026-11-17-9dd0a62bc72e1518.pdf) | [Markdown](markdown/in-focus/IF10719v9-2026-11-17-9dd0a62bc72e1518.md) |
-| 2026-11-21 | 2026-11-12 | IF11201 v8 | Nuclear Waste Storage Sites in the United States | [PDF](pdf/in-focus/IF11201v8-2026-11-12-00a5c28b603ac828.pdf) | [Markdown](markdown/in-focus/IF11201v8-2026-11-12-00a5c28b603ac828.md) |
-| 2026-11-21 | 2026-11-19 | IF11361 v19 | The World Bank | [PDF](pdf/in-focus/IF11361v19-2026-11-19-22a12e250c452826.pdf) | [Markdown](markdown/in-focus/IF11361v19-2026-11-19-22a12e250c452826.md) |
-| 2026-11-21 | 2026-11-19 | R48641 v19 | Proposals to Limit Member of Congress Financial Activities: Analysis of Introduced Legislation in the 119th Congress | [PDF](pdf/reports/R48641v19-2026-11-19-57cf274beb550b40.pdf) | [Markdown](markdown/reports/R48641v19-2026-11-19-57cf274beb550b40.md) |
-| 2026-11-21 | 2026-10-29 | IF11769 v8 | Law Enforcement and Technology: The “Lawful Access” Debate | [PDF](pdf/in-focus/IF11769v8-2026-10-29-ad3696b78c9fcc5e.pdf) | [Markdown](markdown/in-focus/IF11769v8-2026-10-29-ad3696b78c9fcc5e.md) |
-| 2026-11-21 | 2026-11-16 | IF12962 v6 | DNA Methylation: Applications to Living Marine Resource Management | [PDF](pdf/in-focus/IF12962v6-2026-11-16-5eecc30cc4fdf0be.pdf) | [Markdown](markdown/in-focus/IF12962v6-2026-11-16-5eecc30cc4fdf0be.md) |
-| 2026-11-21 | 2026-11-19 | IF13357 v2 | Infrastructure Spending in States and Congressional Districts | [PDF](pdf/in-focus/IF13357v2-2026-11-19-0c78c33cf581340d.pdf) | [Markdown](markdown/in-focus/IF13357v2-2026-11-19-0c78c33cf581340d.md) |
-| 2026-11-21 | 2026-11-17 | IF12835 v17 | The Rice’s Whale: Conservation Efforts, Implications for Ocean Sectors, and Considerations for Congress | [PDF](pdf/in-focus/IF12835v17-2026-11-17-38023ddd0631227f.pdf) | [Markdown](markdown/in-focus/IF12835v17-2026-11-17-38023ddd0631227f.md) |
-| 2026-11-21 | 2026-11-19 | R49522 v2 | Buy America and the Department of Transportation: In Brief | [PDF](pdf/reports/R49522v2-2026-11-19-2648d0b27a3dc608.pdf) | [Markdown](markdown/reports/R49522v2-2026-11-19-2648d0b27a3dc608.md) |
-| 2026-11-21 | 2026-11-17 | IF13257 v4 | The Role of U.S. In Situ Ocean Observation Networks: A Case Study of the Atlantic Meridional Overturning Circulation | [PDF](pdf/in-focus/IF13257v4-2026-11-17-df1ae2e2b262db46.pdf) | [Markdown](markdown/in-focus/IF13257v4-2026-11-17-df1ae2e2b262db46.md) |
-| 2026-11-21 | 2026-10-07 | IF12766 v5 | 4.9 GHz Public Safety Band: Competing Views on Use | [PDF](pdf/in-focus/IF12766v5-2026-10-07-9a829b4eb430e324.pdf) | [Markdown](markdown/in-focus/IF12766v5-2026-10-07-9a829b4eb430e324.md) |
-| 2026-11-21 | 2026-11-16 | IF12148 v9 | Regulating PFAS Under the Clean Water Act | [PDF](pdf/in-focus/IF12148v9-2026-11-16-ffc9251f349394d7.pdf) | [Markdown](markdown/in-focus/IF12148v9-2026-11-16-ffc9251f349394d7.md) |
-| 2026-11-21 | 2026-11-18 | IF13151 v5 | Agentic Artificial Intelligence and Cyberattacks | [PDF](pdf/in-focus/IF13151v5-2026-11-18-3a9ca698a0932240.pdf) | [Markdown](markdown/in-focus/IF13151v5-2026-11-18-3a9ca698a0932240.md) |
-| 2026-11-21 | 2026-11-19 | LSB11502 v1 | Supreme Court Determines Clear and Convincing Evidence Not Required for Admissibility Determinations for Returning Lawful Permanent Residents | [PDF](pdf/sidebars/LSB11502v1-2026-11-19-67690cf745c5b3a7.pdf) | [Markdown](markdown/sidebars/LSB11502v1-2026-11-19-67690cf745c5b3a7.md) |
-| 2026-11-21 | 2026-11-20 | IF13248 v3 | Farm Bill Primer: Rural Broadband Provisions | [PDF](pdf/in-focus/IF13248v3-2026-11-20-9f5d69fb23e3118d.pdf) | [Markdown](markdown/in-focus/IF13248v3-2026-11-20-9f5d69fb23e3118d.md) |
-| 2026-11-21 | 2026-11-19 | IF12390 v7 | U.S. Economic Sanctions: Overview for the 120th Congress | [PDF](pdf/in-focus/IF12390v7-2026-11-19-4c4f739986ddb072.pdf) | [Markdown](markdown/in-focus/IF12390v7-2026-11-19-4c4f739986ddb072.md) |
-| 2026-11-21 | 2026-11-18 | 97-1011 v104 | Salaries of Members of Congress: Recent Actions and Historical Tables | [PDF](pdf/reports/97-1011v104-2026-11-18-ed8ef68100c0df2f.pdf) | [Markdown](markdown/reports/97-1011v104-2026-11-18-ed8ef68100c0df2f.md) |
-| 2026-11-21 | 2026-10-15 | R48136 v6 | National Park Service Deferred Maintenance: Overview and Issues | [PDF](pdf/reports/R48136v6-2026-10-15-f6afc6420fa5966f.pdf) | [Markdown](markdown/reports/R48136v6-2026-10-15-f6afc6420fa5966f.md) |
-| 2026-11-21 | 2026-11-19 | R49521 v4 | Employee Stock Ownership Plans (ESOPs): Background and Policy | [PDF](pdf/reports/R49521v4-2026-11-19-207dc8809bb663f2.pdf) | [Markdown](markdown/reports/R49521v4-2026-11-19-207dc8809bb663f2.md) |
-| 2026-11-21 | 2026-11-20 | IF13358 v1 | Preserving Trust: Government Data, Disclosure Avoidance, and Privacy Enhancing Techniques (PETs) | [PDF](pdf/in-focus/IF13358v1-2026-11-20-7c8d065a5e45e6f5.pdf) | [Markdown](markdown/in-focus/IF13358v1-2026-11-20-7c8d065a5e45e6f5.md) |
-| 2026-11-21 | 2026-11-19 | IF11147 v16 | Defense Primer: Active Component Enlisted Recruiting | [PDF](pdf/in-focus/IF11147v16-2026-11-19-549c6e0927542a24.pdf) | [Markdown](markdown/in-focus/IF11147v16-2026-11-19-549c6e0927542a24.md) |
