@@ -1,6 +1,6 @@
 # Official current CRS files
 
-Checked: 2026-11-29T03:19:24.237108+00:00. Official current entries verified: **43/43**.
+Checked: 2026-11-29T10:40:12.017143+00:00. Official current entries verified: **43/43**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
