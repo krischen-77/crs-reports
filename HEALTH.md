@@ -2,15 +2,15 @@
 
 **UNHEALTHY**
 
-Watchdog checked UTC: 2026-11-30T02:07:14.222416+00:00
+Watchdog checked UTC: 2026-11-30T03:37:56.944802+00:00
 
 Monitor commits are NOT source refreshes. No new reports can be normal; stale verification is not.
 
 | Production stage | Last source/verification receipt (UTC) |
 |---|---|
 | crs-backup.yml | 2026-11-16T02:15:21.477049+00:00 |
-| official-reconcile.yml | 2026-11-30T02:04:20.914203+00:00 |
-| coverage-audit.yml | 2026-11-30T02:07:01.487032+00:00 |
+| official-reconcile.yml | 2026-11-30T03:35:00.391663+00:00 |
+| coverage-audit.yml | 2026-11-30T03:37:39.957677+00:00 |
 
 ## Findings
 
