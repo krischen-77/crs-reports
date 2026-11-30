@@ -1,17 +1,24 @@
-**Official-current verification: 43/43. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-23 to 2026-11-30**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-11-30 | IN12591 v2 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v2-2026-11-30-60a58f947018aa1b.pdf) | [Markdown](markdown/insights/IN12591v2-2026-11-30-60a58f947018aa1b.md) |
+| 2026-11-30 | IF11274 v10 | Defense Primer: Active Component Enlisted Retention | [PDF](pdf/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.pdf) | [Markdown](markdown/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.md) |
+| 2026-11-30 | IF11016 v13 | Overview of Trade Policy Functions of the Executive Branch | [PDF](pdf/in-focus/IF11016v13-2026-11-30-7dde0444dfe8ec98.pdf) | [Markdown](markdown/in-focus/IF11016v13-2026-11-30-7dde0444dfe8ec98.md) |
+| 2026-11-30 | IF10986 v4 | Intellectual Property Law: A Brief Introduction | [PDF](pdf/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.pdf) | [Markdown](markdown/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.md) |
 | 2026-11-27 | IN12759 v1 | The Bipartisan American Affordability and Jobs Act of 2026: Changes to When National Environmental Policy Act Reviews Are Required | [PDF](pdf/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.pdf) | [Markdown](markdown/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.md) |
 | 2026-11-27 | IN11532 v9 | TRICARE Cost-Sharing Changes in 2027 | [PDF](pdf/insights/IN11532v9-2026-11-27-1c9c8d3435bc55d0.pdf) | [Markdown](markdown/insights/IN11532v9-2026-11-27-1c9c8d3435bc55d0.md) |
+| 2026-11-27 | IF13362 v5 | Federal Asset Forfeiture | [PDF](pdf/in-focus/IF13362v5-2026-11-27-8c7006ac9557f946.pdf) | [Markdown](markdown/in-focus/IF13362v5-2026-11-27-8c7006ac9557f946.md) |
+| 2026-11-27 | IF12556 v3 | The Jackson-Vanik Amendment and Permanent Normal Trade Relations | [PDF](pdf/in-focus/IF12556v3-2026-11-27-c46d956e8f4b17a5.pdf) | [Markdown](markdown/in-focus/IF12556v3-2026-11-27-c46d956e8f4b17a5.md) |
+| 2026-11-27 | IF12505 v13 | China Primer: China’s Political System | [PDF](pdf/in-focus/IF12505v13-2026-11-27-81b9b76bcb36270d.pdf) | [Markdown](markdown/in-focus/IF12505v13-2026-11-27-81b9b76bcb36270d.md) |
 | 2026-11-27 | IF11235 v12 | Defense Primer: Senior Reserve Officers’ Training Corps | [PDF](pdf/in-focus/IF11235v12-2026-11-27-1c8f78070aca723a.pdf) | [Markdown](markdown/in-focus/IF11235v12-2026-11-27-1c8f78070aca723a.md) |
+| 2026-11-27 | IF11007 v18 | Defense Primer: Personnel Tempo (PERSTEMPO) | [PDF](pdf/in-focus/IF11007v18-2026-11-27-1d883e0d363d81d0.pdf) | [Markdown](markdown/in-focus/IF11007v18-2026-11-27-1d883e0d363d81d0.md) |
 | 2026-11-25 | R48295 v13 | The Consumer Financial Protection Bureau Budget: Background, Policy Options, and Legislation in the 119th Congress | [PDF](pdf/reports/R48295v13-2026-11-25-0575cba17182e333.pdf) | [Markdown](markdown/reports/R48295v13-2026-11-25-0575cba17182e333.md) |
 | 2026-11-25 | R48295 v12 | The Consumer Financial Protection Bureau Budget: Background, Policy Options, and Legislation in the 119th Congress | [PDF](pdf/reports/R48295v12-2026-11-25-0aa1b566fe3752dd.pdf) | [Markdown](markdown/reports/R48295v12-2026-11-25-0aa1b566fe3752dd.md) |
 | 2026-11-25 | IN12758 v1 | ANCHOR-CI: A New Public-Private Partnership Framework for Critical Infrastructure Stakeholders | [PDF](pdf/insights/IN12758v1-2026-11-25-0fa5f583af51f0ac.pdf) | [Markdown](markdown/insights/IN12758v1-2026-11-25-0fa5f583af51f0ac.md) |
+| 2026-11-25 | IF12323 v3 | The Social Security Retirement Age: An Overview | [PDF](pdf/in-focus/IF12323v3-2026-11-25-fde35495360945c9.pdf) | [Markdown](markdown/in-focus/IF12323v3-2026-11-25-fde35495360945c9.md) |
 | 2026-11-25 | IF12275 v8 | Farm Bill Primer: USDA Support for Aquaculture Operations | [PDF](pdf/in-focus/IF12275v8-2026-11-25-de513cdcdbd2d5c3.pdf) | [Markdown](markdown/in-focus/IF12275v8-2026-11-25-de513cdcdbd2d5c3.md) |
 | 2026-11-25 | IF10483 v19 | Defense Primer: Military Retirement | [PDF](pdf/in-focus/IF10483v19-2026-11-25-390d7e29aab4d09f.pdf) | [Markdown](markdown/in-focus/IF10483v19-2026-11-25-390d7e29aab4d09f.md) |
 | 2026-11-25 | IF10483 v21 | Defense Primer: Military Retirement | [PDF](pdf/in-focus/IF10483v21-2026-11-25-85acf9e37d68c373.pdf) | [Markdown](markdown/in-focus/IF10483v21-2026-11-25-85acf9e37d68c373.md) |
@@ -58,6 +65,12 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
+| 2026-11-30 | 2026-11-06 | R49511 v2 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v2-2026-11-06-a4c80e9bf586fbed.pdf) | [Markdown](markdown/reports/R49511v2-2026-11-06-a4c80e9bf586fbed.md) |
+| 2026-11-30 | 2026-11-06 | R49510 v9 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v9-2026-11-06-59f0acc9e9f02869.pdf) | [Markdown](markdown/reports/R49510v9-2026-11-06-59f0acc9e9f02869.md) |
+| 2026-11-30 | 2026-10-22 | R49491 v2 | Federal Government Shutdowns and the Impact on Civil Aviation | [PDF](pdf/reports/R49491v2-2026-10-22-8daccd774bd61ce8.pdf) | [Markdown](markdown/reports/R49491v2-2026-10-22-8daccd774bd61ce8.md) |
+| 2026-11-30 | 2026-10-20 | R49489 v6 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v6-2026-10-20-d14ebcacf96287aa.pdf) | [Markdown](markdown/reports/R49489v6-2026-10-20-d14ebcacf96287aa.md) |
+| 2026-11-30 | 2024-10-16 | R43159 v20 | Eligibility for Participation in Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v20-2024-10-16-01398a9b3c9628bc.pdf) | [Markdown](markdown/reports/R43159v20-2024-10-16-01398a9b3c9628bc.md) |
+| 2026-11-30 | 2026-11-06 | IF12047 v23 | Farm Bill Primer: Overview and Status | [PDF](pdf/in-focus/IF12047v23-2026-11-06-3687af069e68221f.pdf) | [Markdown](markdown/in-focus/IF12047v23-2026-11-06-3687af069e68221f.md) |
 | 2026-11-26 | 2026-11-20 | R48909 v3 | Artificial Intelligence: CRS Products | [PDF](pdf/reports/R48909v3-2026-11-20-4e15a1fbc9929070.pdf) | [Markdown](markdown/reports/R48909v3-2026-11-20-4e15a1fbc9929070.md) |
 | 2026-11-25 | 2026-11-20 | R49518 v6 | Saudi Arabia’s Nuclear Energy Program and Proposed U.S.-Saudi Nuclear Cooperation | [PDF](pdf/reports/R49518v6-2026-11-20-ac0739d23d154101.pdf) | [Markdown](markdown/reports/R49518v6-2026-11-20-ac0739d23d154101.md) |
 | 2026-11-25 | 2026-11-20 | R46234 v17 | School Meals and Other Child Nutrition Programs: Background and Funding | [PDF](pdf/reports/R46234v17-2026-11-20-cd56cfa82a3baf5c.pdf) | [Markdown](markdown/reports/R46234v17-2026-11-20-cd56cfa82a3baf5c.md) |
@@ -69,4 +82,3 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-11-24 | 2026-11-20 | IF13359 v2 | Income Tax Treatment of Cryptocurrency | [PDF](pdf/in-focus/IF13359v2-2026-11-20-8ca5c647856255cd.pdf) | [Markdown](markdown/in-focus/IF13359v2-2026-11-20-8ca5c647856255cd.md) |
 | 2026-11-24 | 2026-11-20 | IF13144 v6 | Assisted Reproductive Technology Regulation and Oversight | [PDF](pdf/in-focus/IF13144v6-2026-11-20-653e367d2dda18b3.pdf) | [Markdown](markdown/in-focus/IF13144v6-2026-11-20-653e367d2dda18b3.md) |
 | 2026-11-24 | 2026-11-20 | IF12905 v4 | The Native American Housing Assistance and Self-Determination Act (NAHASDA) | [PDF](pdf/in-focus/IF12905v4-2026-11-20-eb8121ed54a28d3c.pdf) | [Markdown](markdown/in-focus/IF12905v4-2026-11-20-eb8121ed54a28d3c.md) |
-| 2026-11-24 | 2026-11-06 | IF12047 v23 | Farm Bill Primer: Overview and Status | [PDF](pdf/in-focus/IF12047v23-2026-11-06-3687af069e68221f.pdf) | [Markdown](markdown/in-focus/IF12047v23-2026-11-06-3687af069e68221f.md) |
