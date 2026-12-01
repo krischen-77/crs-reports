@@ -2,7 +2,7 @@
 
 **UNHEALTHY**
 
-Watchdog checked UTC: 2026-11-30T23:45:06.297013+00:00
+Watchdog checked UTC: 2026-12-01T02:24:15.981153+00:00
 
 Monitor commits are NOT source refreshes. No new reports can be normal; stale verification is not.
 
