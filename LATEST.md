@@ -1,3 +1,5 @@
+**Official-current verification: 65/65. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-24 to 2026-12-01**. Older archived files are retained.
@@ -12,11 +14,14 @@ Publication-date window (inclusive): **2026-11-24 to 2026-12-01**. Older archive
 | 2026-12-01 | IF11991 v40 | The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle | [PDF](pdf/in-focus/IF11991v40-2026-12-01-342ddadf57bbd497.pdf) | [Markdown](markdown/in-focus/IF11991v40-2026-12-01-342ddadf57bbd497.md) |
 | 2026-12-01 | IF10503 v10 | Constituent Services: Overview and Resources | [PDF](pdf/in-focus/IF10503v10-2026-12-01-c2bbefaad6052d38.pdf) | [Markdown](markdown/in-focus/IF10503v10-2026-12-01-c2bbefaad6052d38.md) |
 | 2026-11-30 | R49511 v3 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v3-2026-11-30-30a0fffb24b0f887.pdf) | [Markdown](markdown/reports/R49511v3-2026-11-30-30a0fffb24b0f887.md) |
+| 2026-11-30 | R49511 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v4-2026-11-30-67996a892af3a0ad.pdf) | [Markdown](markdown/reports/R49511v4-2026-11-30-67996a892af3a0ad.md) |
 | 2026-11-30 | R49510 v12 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v12-2026-11-30-bbffa5257058f96b.pdf) | [Markdown](markdown/reports/R49510v12-2026-11-30-bbffa5257058f96b.md) |
 | 2026-11-30 | R49186 v5 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v5-2026-11-30-048ecd0cf26ff5a7.pdf) | [Markdown](markdown/reports/R49186v5-2026-11-30-048ecd0cf26ff5a7.md) |
 | 2026-11-30 | R43159 v22 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v22-2026-11-30-69e1047d72894678.pdf) | [Markdown](markdown/reports/R43159v22-2026-11-30-69e1047d72894678.md) |
 | 2026-11-30 | IN12591 v2 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v2-2026-11-30-60a58f947018aa1b.pdf) | [Markdown](markdown/insights/IN12591v2-2026-11-30-60a58f947018aa1b.md) |
+| 2026-11-30 | IN12591 v3 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v3-2026-11-30-75674d10d4e4c459.pdf) | [Markdown](markdown/insights/IN12591v3-2026-11-30-75674d10d4e4c459.md) |
 | 2026-11-30 | IF11274 v10 | Defense Primer: Active Component Enlisted Retention | [PDF](pdf/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.pdf) | [Markdown](markdown/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.md) |
+| 2026-11-30 | IF11016 v14 | Overview of Trade Policy Functions of the Executive Branch | [PDF](pdf/in-focus/IF11016v14-2026-11-30-2fe96a247ad33337.pdf) | [Markdown](markdown/in-focus/IF11016v14-2026-11-30-2fe96a247ad33337.md) |
 | 2026-11-30 | IF11016 v13 | Overview of Trade Policy Functions of the Executive Branch | [PDF](pdf/in-focus/IF11016v13-2026-11-30-7dde0444dfe8ec98.pdf) | [Markdown](markdown/in-focus/IF11016v13-2026-11-30-7dde0444dfe8ec98.md) |
 | 2026-11-30 | IF10986 v4 | Intellectual Property Law: A Brief Introduction | [PDF](pdf/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.pdf) | [Markdown](markdown/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.md) |
 | 2026-11-27 | IN12759 v1 | The Bipartisan American Affordability and Jobs Act of 2026: Changes to When National Environmental Policy Act Reviews Are Required | [PDF](pdf/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.pdf) | [Markdown](markdown/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.md) |
