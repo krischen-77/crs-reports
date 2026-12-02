@@ -1,3 +1,5 @@
+**Official-current verification: 60/60. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-25 to 2026-12-02**. Older archived files are retained.
@@ -13,6 +15,7 @@ Publication-date window (inclusive): **2026-11-25 to 2026-12-02**. Older archive
 | 2026-12-01 | R49524 v1 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v1-2026-12-01-7b84bbfb7414d215.pdf) | [Markdown](markdown/reports/R49524v1-2026-12-01-7b84bbfb7414d215.md) |
 | 2026-12-01 | R49506 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections | [PDF](pdf/reports/R49506v4-2026-12-01-328d78667bb42429.pdf) | [Markdown](markdown/reports/R49506v4-2026-12-01-328d78667bb42429.md) |
 | 2026-12-01 | R46797 v24 | Finding Medicare Fee-for-Service (FFS) Payment System Rules: Schedules and Resources | [PDF](pdf/reports/R46797v24-2026-12-01-73d7d1bf93c45f42.pdf) | [Markdown](markdown/reports/R46797v24-2026-12-01-73d7d1bf93c45f42.md) |
+| 2026-12-01 | IF13363 v2 | Data on Elective Deferrals in Defined Contribution Plans | [PDF](pdf/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.pdf) | [Markdown](markdown/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.md) |
 | 2026-12-01 | IF13363 v1 | Data on Elective Deferrals in Defined Contribution Plans | [PDF](pdf/in-focus/IF13363v1-2026-12-01-7113f03f5afd0f1a.pdf) | [Markdown](markdown/in-focus/IF13363v1-2026-12-01-7113f03f5afd0f1a.md) |
 | 2026-12-01 | IF12857 v2 | Elections and Voting: Policy and Legal Background for Congress | [PDF](pdf/in-focus/IF12857v2-2026-12-01-ce6a4df17d3979cb.pdf) | [Markdown](markdown/in-focus/IF12857v2-2026-12-01-ce6a4df17d3979cb.md) |
 | 2026-12-01 | IF11991 v40 | The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle | [PDF](pdf/in-focus/IF11991v40-2026-12-01-342ddadf57bbd497.pdf) | [Markdown](markdown/in-focus/IF11991v40-2026-12-01-342ddadf57bbd497.md) |

@@ -1,16 +1,22 @@
 # Official current CRS files
 
-Checked: 2026-12-02T08:20:32.984057+00:00. Official current entries verified: **54/54**.
+Checked: 2026-12-02T17:38:42.421953+00:00. Official current entries verified: **60/60**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-02 | 2026-12-02 | R42037 v57 | SBA Surety Bond Guarantee Program | [PDF](pdf/reports/R42037v57-2026-12-02-26895165d711cd28.pdf) | [Markdown](markdown/reports/R42037v57-2026-12-02-26895165d711cd28.md) |
+| 2026-12-02 | 2026-12-02 | IN12760 v1 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.pdf) | [Markdown](markdown/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.md) |
+| 2026-12-02 | 2026-12-01 | IF13363 v2 | Data on Elective Deferrals in Defined Contribution Plans | [PDF](pdf/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.pdf) | [Markdown](markdown/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.md) |
+| 2026-12-02 | 2026-12-02 | R49526 v1 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v1-2026-12-02-a55f3728732578e3.pdf) | [Markdown](markdown/reports/R49526v1-2026-12-02-a55f3728732578e3.md) |
+| 2026-12-02 | 2026-12-02 | R48946 v6 | National Nuclear Security Administration (NNSA) FY2027 Budget and Policy Issues: In Brief | [PDF](pdf/reports/R48946v6-2026-12-02-8c81c86c7dd0c403.pdf) | [Markdown](markdown/reports/R48946v6-2026-12-02-8c81c86c7dd0c403.md) |
+| 2026-12-02 | 2026-12-02 | LSB11505 v1 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.pdf) | [Markdown](markdown/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.md) |
+| 2026-12-02 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
 | 2026-12-02 | 2026-11-30 | R43159 v24 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v24-2026-11-30-307c7355a62c5393.pdf) | [Markdown](markdown/reports/R43159v24-2026-11-30-307c7355a62c5393.md) |
 | 2026-12-02 | 2026-11-30 | R49186 v6 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v6-2026-11-30-7dd735945dc2090d.pdf) | [Markdown](markdown/reports/R49186v6-2026-11-30-7dd735945dc2090d.md) |
 | 2026-12-02 | 2026-11-27 | IF11007 v19 | Defense Primer: Personnel Tempo (PERSTEMPO) | [PDF](pdf/in-focus/IF11007v19-2026-11-27-04f3a36af7e0ab8d.pdf) | [Markdown](markdown/in-focus/IF11007v19-2026-11-27-04f3a36af7e0ab8d.md) |
 | 2026-12-02 | 2026-11-30 | R49510 v13 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.pdf) | [Markdown](markdown/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.md) |
-| 2026-12-02 | 2026-12-01 | IF13363 v1 | Data on Elective Deferrals in Defined Contribution Plans | [PDF](pdf/in-focus/IF13363v1-2026-12-01-7113f03f5afd0f1a.pdf) | [Markdown](markdown/in-focus/IF13363v1-2026-12-01-7113f03f5afd0f1a.md) |
 | 2026-12-02 | 2026-12-01 | R49525 v1 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v1-2026-12-01-1b094bc94d9f804d.pdf) | [Markdown](markdown/reports/R49525v1-2026-12-01-1b094bc94d9f804d.md) |
 | 2026-12-02 | 2026-10-29 | R49495 v3 | Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress | [PDF](pdf/reports/R49495v3-2026-10-29-c5db96b2179f5924.pdf) | [Markdown](markdown/reports/R49495v3-2026-10-29-c5db96b2179f5924.md) |
 | 2026-12-02 | 2026-11-30 | IN12591 v3 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v3-2026-11-30-75674d10d4e4c459.pdf) | [Markdown](markdown/insights/IN12591v3-2026-11-30-75674d10d4e4c459.md) |
