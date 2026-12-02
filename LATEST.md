@@ -1,3 +1,5 @@
+**Official-current verification: 54/54. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-25 to 2026-12-02**. Older archived files are retained.
@@ -15,7 +17,10 @@ Publication-date window (inclusive): **2026-11-25 to 2026-12-02**. Older archive
 | 2026-11-30 | R49511 v3 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v3-2026-11-30-30a0fffb24b0f887.pdf) | [Markdown](markdown/reports/R49511v3-2026-11-30-30a0fffb24b0f887.md) |
 | 2026-11-30 | R49511 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v4-2026-11-30-67996a892af3a0ad.pdf) | [Markdown](markdown/reports/R49511v4-2026-11-30-67996a892af3a0ad.md) |
 | 2026-11-30 | R49510 v12 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v12-2026-11-30-bbffa5257058f96b.pdf) | [Markdown](markdown/reports/R49510v12-2026-11-30-bbffa5257058f96b.md) |
+| 2026-11-30 | R49510 v13 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.pdf) | [Markdown](markdown/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.md) |
 | 2026-11-30 | R49186 v5 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v5-2026-11-30-048ecd0cf26ff5a7.pdf) | [Markdown](markdown/reports/R49186v5-2026-11-30-048ecd0cf26ff5a7.md) |
+| 2026-11-30 | R49186 v6 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v6-2026-11-30-7dd735945dc2090d.pdf) | [Markdown](markdown/reports/R49186v6-2026-11-30-7dd735945dc2090d.md) |
+| 2026-11-30 | R43159 v24 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v24-2026-11-30-307c7355a62c5393.pdf) | [Markdown](markdown/reports/R43159v24-2026-11-30-307c7355a62c5393.md) |
 | 2026-11-30 | R43159 v22 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v22-2026-11-30-69e1047d72894678.pdf) | [Markdown](markdown/reports/R43159v22-2026-11-30-69e1047d72894678.md) |
 | 2026-11-30 | IN12591 v2 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v2-2026-11-30-60a58f947018aa1b.pdf) | [Markdown](markdown/insights/IN12591v2-2026-11-30-60a58f947018aa1b.md) |
 | 2026-11-30 | IN12591 v3 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v3-2026-11-30-75674d10d4e4c459.pdf) | [Markdown](markdown/insights/IN12591v3-2026-11-30-75674d10d4e4c459.md) |
@@ -31,6 +36,7 @@ Publication-date window (inclusive): **2026-11-25 to 2026-12-02**. Older archive
 | 2026-11-27 | IF12505 v13 | China Primer: China’s Political System | [PDF](pdf/in-focus/IF12505v13-2026-11-27-81b9b76bcb36270d.pdf) | [Markdown](markdown/in-focus/IF12505v13-2026-11-27-81b9b76bcb36270d.md) |
 | 2026-11-27 | IF11235 v12 | Defense Primer: Senior Reserve Officers’ Training Corps | [PDF](pdf/in-focus/IF11235v12-2026-11-27-1c8f78070aca723a.pdf) | [Markdown](markdown/in-focus/IF11235v12-2026-11-27-1c8f78070aca723a.md) |
 | 2026-11-27 | IF11235 v13 | Defense Primer: Senior Reserve Officers’ Training Corps | [PDF](pdf/in-focus/IF11235v13-2026-11-27-9b9040365ae9dab0.pdf) | [Markdown](markdown/in-focus/IF11235v13-2026-11-27-9b9040365ae9dab0.md) |
+| 2026-11-27 | IF11007 v19 | Defense Primer: Personnel Tempo (PERSTEMPO) | [PDF](pdf/in-focus/IF11007v19-2026-11-27-04f3a36af7e0ab8d.pdf) | [Markdown](markdown/in-focus/IF11007v19-2026-11-27-04f3a36af7e0ab8d.md) |
 | 2026-11-27 | IF11007 v18 | Defense Primer: Personnel Tempo (PERSTEMPO) | [PDF](pdf/in-focus/IF11007v18-2026-11-27-1d883e0d363d81d0.pdf) | [Markdown](markdown/in-focus/IF11007v18-2026-11-27-1d883e0d363d81d0.md) |
 | 2026-11-25 | R48295 v13 | The Consumer Financial Protection Bureau Budget: Background, Policy Options, and Legislation in the 119th Congress | [PDF](pdf/reports/R48295v13-2026-11-25-0575cba17182e333.pdf) | [Markdown](markdown/reports/R48295v13-2026-11-25-0575cba17182e333.md) |
 | 2026-11-25 | R48295 v12 | The Consumer Financial Protection Bureau Budget: Background, Policy Options, and Legislation in the 119th Congress | [PDF](pdf/reports/R48295v12-2026-11-25-0aa1b566fe3752dd.pdf) | [Markdown](markdown/reports/R48295v12-2026-11-25-0aa1b566fe3752dd.md) |
