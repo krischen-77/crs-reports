@@ -1,11 +1,14 @@
-**Official-current verification: 54/54. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-25 to 2026-12-02**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-02 | R49526 v1 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v1-2026-12-02-a55f3728732578e3.pdf) | [Markdown](markdown/reports/R49526v1-2026-12-02-a55f3728732578e3.md) |
+| 2026-12-02 | R48946 v6 | National Nuclear Security Administration (NNSA) FY2027 Budget and Policy Issues: In Brief | [PDF](pdf/reports/R48946v6-2026-12-02-8c81c86c7dd0c403.pdf) | [Markdown](markdown/reports/R48946v6-2026-12-02-8c81c86c7dd0c403.md) |
+| 2026-12-02 | R42037 v57 | SBA Surety Bond Guarantee Program | [PDF](pdf/reports/R42037v57-2026-12-02-26895165d711cd28.pdf) | [Markdown](markdown/reports/R42037v57-2026-12-02-26895165d711cd28.md) |
+| 2026-12-02 | LSB11505 v1 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.pdf) | [Markdown](markdown/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.md) |
+| 2026-12-02 | IN12760 v1 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.pdf) | [Markdown](markdown/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.md) |
 | 2026-12-01 | R49525 v1 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v1-2026-12-01-1b094bc94d9f804d.pdf) | [Markdown](markdown/reports/R49525v1-2026-12-01-1b094bc94d9f804d.md) |
 | 2026-12-01 | R49524 v1 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v1-2026-12-01-7b84bbfb7414d215.pdf) | [Markdown](markdown/reports/R49524v1-2026-12-01-7b84bbfb7414d215.md) |
 | 2026-12-01 | R49506 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections | [PDF](pdf/reports/R49506v4-2026-12-01-328d78667bb42429.pdf) | [Markdown](markdown/reports/R49506v4-2026-12-01-328d78667bb42429.md) |
@@ -56,6 +59,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
 | 2026-12-02 | 2026-10-29 | R49495 v3 | Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress | [PDF](pdf/reports/R49495v3-2026-10-29-c5db96b2179f5924.pdf) | [Markdown](markdown/reports/R49495v3-2026-10-29-c5db96b2179f5924.md) |
+| 2026-12-02 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
 | 2026-12-01 | 2026-11-24 | R49492 v6 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions | [PDF](pdf/reports/R49492v6-2026-11-24-f121ae7f41883559.pdf) | [Markdown](markdown/reports/R49492v6-2026-11-24-f121ae7f41883559.md) |
 | 2026-12-01 | 2026-10-22 | R49491 v3 | Federal Government Shutdowns and the Impact on Civil Aviation | [PDF](pdf/reports/R49491v3-2026-10-22-e943e3e51bd19ac1.pdf) | [Markdown](markdown/reports/R49491v3-2026-10-22-e943e3e51bd19ac1.md) |
 | 2026-12-01 | 2026-10-20 | R49489 v6 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v6-2026-10-20-d14ebcacf96287aa.pdf) | [Markdown](markdown/reports/R49489v6-2026-10-20-d14ebcacf96287aa.md) |
