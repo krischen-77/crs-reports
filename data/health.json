@@ -2,51 +2,52 @@
   "result": "unhealthy",
   "errors": [
     "crs-backup.yml: no verified refresh within 26 hours",
+    "coverage-audit.yml: latest run failure",
     "Collector has unresolved required failures"
   ],
-  "checked_at": "2026-12-03T19:35:05.230135+00:00",
+  "checked_at": "2026-12-03T19:44:47.526388+00:00",
   "monitor_result": "completed",
   "notices": [],
   "recovery_stage": "crs-backup.yml",
   "source_times": {
     "crs-backup.yml": "2026-11-16T02:15:21.477049+00:00",
-    "official-reconcile.yml": "2026-12-03T12:59:30.299397+00:00",
+    "official-reconcile.yml": "2026-12-03T19:43:13.068041+00:00",
     "coverage-audit.yml": "2026-12-03T13:02:58.896017+00:00"
   },
   "active_stages": [],
   "latest_runs": {
     "crs-backup.yml": {
-      "id": 47109983638,
+      "id": 47186619643,
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/47109983638",
-      "run_started_at": "2026-12-03T12:52:55Z",
-      "updated_at": "2026-12-03T12:54:26Z"
+      "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/47186619643",
+      "run_started_at": "2026-12-03T19:35:08Z",
+      "updated_at": "2026-12-03T19:37:06Z"
     },
     "official-reconcile.yml": {
-      "id": 47110225583,
+      "id": 47186968769,
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/47110225583",
-      "run_started_at": "2026-12-03T12:54:22Z",
-      "updated_at": "2026-12-03T12:59:56Z"
+      "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/47186968769",
+      "run_started_at": "2026-12-03T19:37:03Z",
+      "updated_at": "2026-12-03T19:43:35Z"
     },
     "coverage-audit.yml": {
-      "id": 47111129630,
+      "id": 47188151628,
       "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/47111129630",
-      "run_started_at": "2026-12-03T12:59:52Z",
-      "updated_at": "2026-12-03T13:03:07Z"
+      "conclusion": "failure",
+      "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/47188151628",
+      "run_started_at": "2026-12-03T19:43:33Z",
+      "updated_at": "2026-12-03T19:44:41Z"
     }
   },
-  "recovery_action": "Dispatched crs-backup.yml; completion is NOT yet verified",
+  "recovery_action": "Retry cooldown/cap active; failure remains visible",
   "daily_delivery": null,
   "notification_severity": "critical",
   "notification_required": true,
   "notification_policy": "Recoverable partial results remain visible and retryable, but do not fail Actions. Alert on integrity loss, disabled/stalled workflows, no successful refresh/verification for 26h, persistent required failures, or once per completed Beijing day with zero new originals.",
   "alert_issue": "https://github.com/krischen-77/crs-reports/issues/1",
-  "github_run_id": "47186579121",
+  "github_run_id": "47188342588",
   "stale_after_hours": 26,
   "recovery_due_hours": 14,
   "retry_cooldown_hours": 6,
