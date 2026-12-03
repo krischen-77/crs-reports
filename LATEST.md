@@ -1,11 +1,12 @@
-**Official-current verification: 55/55. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-26 to 2026-12-03**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-03 | R49528 v1 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v1-2026-12-03-74cec62d6e63fbeb.pdf) | [Markdown](markdown/reports/R49528v1-2026-12-03-74cec62d6e63fbeb.md) |
+| 2026-12-03 | IF13367 v1 | Alternatives to Immigration Removal: Voluntary Departure, Voluntary Return, and Other Options | [PDF](pdf/in-focus/IF13367v1-2026-12-03-c34ce6fc82131c02.pdf) | [Markdown](markdown/in-focus/IF13367v1-2026-12-03-c34ce6fc82131c02.md) |
+| 2026-12-03 | IF13366 v1 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v1-2026-12-03-17f2e5ebaf646148.pdf) | [Markdown](markdown/in-focus/IF13366v1-2026-12-03-17f2e5ebaf646148.md) |
 | 2026-12-02 | RL30959 v24 | Presidential Appointee Positions Requiring Senate Confirmation and Committees Handling Nominations | [PDF](pdf/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.pdf) | [Markdown](markdown/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.md) |
 | 2026-12-02 | R49527 v1 | The United Kingdom: Background and Relations with the United States | [PDF](pdf/reports/R49527v1-2026-12-02-1d8673c90302d831.pdf) | [Markdown](markdown/reports/R49527v1-2026-12-02-1d8673c90302d831.md) |
 | 2026-12-02 | R49526 v1 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v1-2026-12-02-a55f3728732578e3.pdf) | [Markdown](markdown/reports/R49526v1-2026-12-02-a55f3728732578e3.md) |
@@ -64,6 +65,9 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
+| 2026-12-03 | 2026-05-13 | RL31675 v78 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v78-2026-05-13-e905e30dadbb44f4.pdf) | [Markdown](markdown/reports/RL31675v78-2026-05-13-e905e30dadbb44f4.md) |
+| 2026-12-03 | 2026-10-20 | R49490 v1 | Algorithmic Discrimination: Legal Principles | [PDF](pdf/reports/R49490v1-2026-10-20-cce38f0295e594f3.pdf) | [Markdown](markdown/reports/R49490v1-2026-10-20-cce38f0295e594f3.md) |
+| 2026-12-03 | 2026-10-29 | R46236 v13 | Brazil: Background and U.S. Relations | [PDF](pdf/reports/R46236v13-2026-10-29-e48f4c35ce6486ce.pdf) | [Markdown](markdown/reports/R46236v13-2026-10-29-e48f4c35ce6486ce.md) |
 | 2026-12-03 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
 | 2026-12-02 | 2026-10-29 | R49495 v3 | Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress | [PDF](pdf/reports/R49495v3-2026-10-29-c5db96b2179f5924.pdf) | [Markdown](markdown/reports/R49495v3-2026-10-29-c5db96b2179f5924.md) |
 | 2026-12-01 | 2026-11-24 | R49492 v6 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions | [PDF](pdf/reports/R49492v6-2026-11-24-f121ae7f41883559.pdf) | [Markdown](markdown/reports/R49492v6-2026-11-24-f121ae7f41883559.md) |
