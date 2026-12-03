@@ -1,5 +1,3 @@
-**Official-current verification: 55/55. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-26 to 2026-12-03**. Older archived files are retained.
