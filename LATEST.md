@@ -1,3 +1,5 @@
+**Official-current verification: 55/55. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-26 to 2026-12-03**. Older archived files are retained.
@@ -19,8 +21,11 @@ Publication-date window (inclusive): **2026-11-26 to 2026-12-03**. Older archive
 | 2026-12-02 | IF13364 v1 | Social Security Solvency | [PDF](pdf/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.pdf) | [Markdown](markdown/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.md) |
 | 2026-12-02 | IF12023 v9 | Farm Bill Primer: Agricultural Research and Extension | [PDF](pdf/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.pdf) | [Markdown](markdown/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.md) |
 | 2026-12-02 | IF10795 v21 | Global Human Rights: The Department of State’s Country Reports on Human Rights Practices | [PDF](pdf/in-focus/IF10795v21-2026-12-02-3465d26b72764c7b.pdf) | [Markdown](markdown/in-focus/IF10795v21-2026-12-02-3465d26b72764c7b.md) |
+| 2026-12-01 | R49525 v3 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v3-2026-12-01-1390cc0ed8020d51.pdf) | [Markdown](markdown/reports/R49525v3-2026-12-01-1390cc0ed8020d51.md) |
 | 2026-12-01 | R49525 v1 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v1-2026-12-01-1b094bc94d9f804d.pdf) | [Markdown](markdown/reports/R49525v1-2026-12-01-1b094bc94d9f804d.md) |
+| 2026-12-01 | R49524 v2 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.pdf) | [Markdown](markdown/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.md) |
 | 2026-12-01 | R49524 v1 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v1-2026-12-01-7b84bbfb7414d215.pdf) | [Markdown](markdown/reports/R49524v1-2026-12-01-7b84bbfb7414d215.md) |
+| 2026-12-01 | R49506 v5 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections | [PDF](pdf/reports/R49506v5-2026-12-01-1e3349965246f3d8.pdf) | [Markdown](markdown/reports/R49506v5-2026-12-01-1e3349965246f3d8.md) |
 | 2026-12-01 | R49506 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections | [PDF](pdf/reports/R49506v4-2026-12-01-328d78667bb42429.pdf) | [Markdown](markdown/reports/R49506v4-2026-12-01-328d78667bb42429.md) |
 | 2026-12-01 | R46797 v24 | Finding Medicare Fee-for-Service (FFS) Payment System Rules: Schedules and Resources | [PDF](pdf/reports/R46797v24-2026-12-01-73d7d1bf93c45f42.pdf) | [Markdown](markdown/reports/R46797v24-2026-12-01-73d7d1bf93c45f42.md) |
 | 2026-12-01 | IF13363 v2 | Data on Elective Deferrals in Defined Contribution Plans | [PDF](pdf/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.pdf) | [Markdown](markdown/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.md) |
