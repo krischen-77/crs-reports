@@ -1,14 +1,23 @@
 # Official current CRS files
 
-Checked: 2026-12-04T11:11:15.877753+00:00. Official current entries verified: **61/61**.
+Checked: 2026-12-04T19:53:56.476195+00:00. Official current entries verified: **68/68**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-04 | 2026-12-02 | LSB11505 v2 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.pdf) | [Markdown](markdown/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.md) |
+| 2026-12-04 | 2026-12-03 | R49529 v3 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v3-2026-12-03-6a686faeb0396067.pdf) | [Markdown](markdown/reports/R49529v3-2026-12-03-6a686faeb0396067.md) |
+| 2026-12-04 | 2026-12-04 | R47639 v24 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.pdf) | [Markdown](markdown/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.md) |
+| 2026-12-04 | 2026-12-04 | IF13067 v2 | Defense Primer: U.S. Southern Command (SOUTHCOM) | [PDF](pdf/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.pdf) | [Markdown](markdown/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.md) |
+| 2026-12-04 | 2026-12-01 | R49524 v2 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.pdf) | [Markdown](markdown/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.md) |
+| 2026-12-04 | 2026-11-23 | R49523 v3 | U.S. Army Aviation: Background and Issues for Congress | [PDF](pdf/reports/R49523v3-2026-11-23-6f61f85213423ac4.pdf) | [Markdown](markdown/reports/R49523v3-2026-11-23-6f61f85213423ac4.md) |
+| 2026-12-04 | 2025-06-30 | IF13048 v3 | International Trade Administration: Overview and Issues | [PDF](pdf/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.pdf) | [Markdown](markdown/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.md) |
+| 2026-12-04 | 2026-12-04 | R48472 v9 | The Highway Trust Fund’s Highway Account | [PDF](pdf/reports/R48472v9-2026-12-04-bd38bd1050cb9563.pdf) | [Markdown](markdown/reports/R48472v9-2026-12-04-bd38bd1050cb9563.md) |
+| 2026-12-04 | 2023-08-09 | RL33587 v22 | Medicare Secondary Payer: Coordination of Benefits | [PDF](pdf/reports/RL33587v22-2023-08-09-a85624345248dc86.pdf) | [Markdown](markdown/reports/RL33587v22-2023-08-09-a85624345248dc86.md) |
+| 2026-12-04 | 2026-12-04 | IF11032 v6 | Budgetary Decisionmaking in Congress | [PDF](pdf/in-focus/IF11032v6-2026-12-04-110d59a4b1a66779.pdf) | [Markdown](markdown/in-focus/IF11032v6-2026-12-04-110d59a4b1a66779.md) |
 | 2026-12-04 | 2026-12-02 | IF13365 v3 | U.S. Trade Policy and the Role of Congress | [PDF](pdf/in-focus/IF13365v3-2026-12-02-7e809858e15cdc76.pdf) | [Markdown](markdown/in-focus/IF13365v3-2026-12-02-7e809858e15cdc76.md) |
 | 2026-12-04 | 2026-12-03 | R49530 v2 | Federal Research and Development (R&D) Funding: FY2027 Appropriations | [PDF](pdf/reports/R49530v2-2026-12-03-7f53ae89bce040d1.pdf) | [Markdown](markdown/reports/R49530v2-2026-12-03-7f53ae89bce040d1.md) |
-| 2026-12-04 | 2026-12-03 | R49529 v2 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v2-2026-12-03-f17969d329729e11.pdf) | [Markdown](markdown/reports/R49529v2-2026-12-03-f17969d329729e11.md) |
 | 2026-12-04 | 2026-12-02 | R48642 v10 | U.S. Export Controls and China: Advanced Semiconductors | [PDF](pdf/reports/R48642v10-2026-12-02-2438a763f247482c.pdf) | [Markdown](markdown/reports/R48642v10-2026-12-02-2438a763f247482c.md) |
 | 2026-12-04 | 2026-12-02 | R48946 v7 | National Nuclear Security Administration (NNSA) FY2027 Budget and Policy Issues: In Brief | [PDF](pdf/reports/R48946v7-2026-12-02-0cea994104a7ace2.pdf) | [Markdown](markdown/reports/R48946v7-2026-12-02-0cea994104a7ace2.md) |
 | 2026-12-04 | 2026-12-02 | IF10795 v22 | Global Human Rights: The Department of State’s Country Reports on Human Rights Practices | [PDF](pdf/in-focus/IF10795v22-2026-12-02-a6be4fd52b54dec1.pdf) | [Markdown](markdown/in-focus/IF10795v22-2026-12-02-a6be4fd52b54dec1.md) |
@@ -16,7 +25,6 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-04 | 2026-12-03 | IF10247 v60 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v60-2026-12-03-fbc93e5d371e88c8.pdf) | [Markdown](markdown/in-focus/IF10247v60-2026-12-03-fbc93e5d371e88c8.md) |
 | 2026-12-04 | 2026-12-03 | IF10515 v25 | Defense Primer: The NDAA Process | [PDF](pdf/in-focus/IF10515v25-2026-12-03-9b7d1be6d231f350.pdf) | [Markdown](markdown/in-focus/IF10515v25-2026-12-03-9b7d1be6d231f350.md) |
 | 2026-12-04 | 2026-12-02 | R49526 v3 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v3-2026-12-02-3645a03cd156de49.pdf) | [Markdown](markdown/reports/R49526v3-2026-12-02-3645a03cd156de49.md) |
-| 2026-12-04 | 2026-12-02 | LSB11505 v2 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.pdf) | [Markdown](markdown/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.md) |
 | 2026-12-04 | 2026-12-02 | IN12760 v2 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v2-2026-12-02-bf3169ed26273291.pdf) | [Markdown](markdown/insights/IN12760v2-2026-12-02-bf3169ed26273291.md) |
 | 2026-12-04 | 2026-12-03 | IF13367 v1 | Alternatives to Immigration Removal: Voluntary Departure, Voluntary Return, and Other Options | [PDF](pdf/in-focus/IF13367v1-2026-12-03-c34ce6fc82131c02.pdf) | [Markdown](markdown/in-focus/IF13367v1-2026-12-03-c34ce6fc82131c02.md) |
 | 2026-12-04 | 2026-12-02 | IF12070 v5 | China Primer: Hong Kong | [PDF](pdf/in-focus/IF12070v5-2026-12-02-2f9b614e80fea5d9.pdf) | [Markdown](markdown/in-focus/IF12070v5-2026-12-02-2f9b614e80fea5d9.md) |
@@ -32,7 +40,6 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-04 | 2026-11-30 | IN12591 v4 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v4-2026-11-30-a097715da9b9965e.pdf) | [Markdown](markdown/insights/IN12591v4-2026-11-30-a097715da9b9965e.md) |
 | 2026-12-03 | 2026-12-02 | R41330 v52 | National Monuments and the Antiquities Act | [PDF](pdf/reports/R41330v52-2026-12-02-507c8792bf7402c9.pdf) | [Markdown](markdown/reports/R41330v52-2026-12-02-507c8792bf7402c9.md) |
 | 2026-12-03 | 2026-12-02 | RL30959 v24 | Presidential Appointee Positions Requiring Senate Confirmation and Committees Handling Nominations | [PDF](pdf/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.pdf) | [Markdown](markdown/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.md) |
-| 2026-12-03 | 2026-12-01 | R49524 v2 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.pdf) | [Markdown](markdown/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.md) |
 | 2026-12-03 | 2026-12-01 | R49506 v5 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections | [PDF](pdf/reports/R49506v5-2026-12-01-1e3349965246f3d8.pdf) | [Markdown](markdown/reports/R49506v5-2026-12-01-1e3349965246f3d8.md) |
 | 2026-12-03 | 2026-12-02 | IF13364 v1 | Social Security Solvency | [PDF](pdf/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.pdf) | [Markdown](markdown/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.md) |
 | 2026-12-03 | 2026-12-02 | IF12023 v9 | Farm Bill Primer: Agricultural Research and Extension | [PDF](pdf/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.pdf) | [Markdown](markdown/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.md) |

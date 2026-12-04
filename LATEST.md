@@ -1,3 +1,5 @@
+**Official-current verification: 68/68. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-27 to 2026-12-04**. Older archived files are retained.
@@ -10,6 +12,7 @@ Publication-date window (inclusive): **2026-11-27 to 2026-12-04**. Older archive
 | 2026-12-04 | IF11032 v6 | Budgetary Decisionmaking in Congress | [PDF](pdf/in-focus/IF11032v6-2026-12-04-110d59a4b1a66779.pdf) | [Markdown](markdown/in-focus/IF11032v6-2026-12-04-110d59a4b1a66779.md) |
 | 2026-12-03 | RL31675 v80 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v80-2026-12-03-d37423625f3de86d.pdf) | [Markdown](markdown/reports/RL31675v80-2026-12-03-d37423625f3de86d.md) |
 | 2026-12-03 | R49530 v2 | Federal Research and Development (R&D) Funding: FY2027 Appropriations | [PDF](pdf/reports/R49530v2-2026-12-03-7f53ae89bce040d1.pdf) | [Markdown](markdown/reports/R49530v2-2026-12-03-7f53ae89bce040d1.md) |
+| 2026-12-03 | R49529 v3 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v3-2026-12-03-6a686faeb0396067.pdf) | [Markdown](markdown/reports/R49529v3-2026-12-03-6a686faeb0396067.md) |
 | 2026-12-03 | R49529 v2 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v2-2026-12-03-f17969d329729e11.pdf) | [Markdown](markdown/reports/R49529v2-2026-12-03-f17969d329729e11.md) |
 | 2026-12-03 | R49528 v1 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v1-2026-12-03-74cec62d6e63fbeb.pdf) | [Markdown](markdown/reports/R49528v1-2026-12-03-74cec62d6e63fbeb.md) |
 | 2026-12-03 | IN12630 v4 | Claiming Age Clarity Act: Background for Congress | [PDF](pdf/insights/IN12630v4-2026-12-03-3fa13e14905a7e20.pdf) | [Markdown](markdown/insights/IN12630v4-2026-12-03-3fa13e14905a7e20.md) |
@@ -87,11 +90,11 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-04 | 2023-08-09 | RL33587 v17 | Medicare Secondary Payer: Coordination of Benefits | [PDF](pdf/reports/RL33587v17-2023-08-09-47f80f53defd2a98.pdf) | [Markdown](markdown/reports/RL33587v17-2023-08-09-47f80f53defd2a98.md) |
+| 2026-12-04 | 2023-08-09 | RL33587 v22 | Medicare Secondary Payer: Coordination of Benefits | [PDF](pdf/reports/RL33587v22-2023-08-09-a85624345248dc86.pdf) | [Markdown](markdown/reports/RL33587v22-2023-08-09-a85624345248dc86.md) |
 | 2026-12-04 | 2026-11-23 | R49523 v3 | U.S. Army Aviation: Background and Issues for Congress | [PDF](pdf/reports/R49523v3-2026-11-23-6f61f85213423ac4.pdf) | [Markdown](markdown/reports/R49523v3-2026-11-23-6f61f85213423ac4.md) |
 | 2026-12-04 | 2026-10-20 | R49490 v2 | Algorithmic Discrimination: Legal Principles | [PDF](pdf/reports/R49490v2-2026-10-20-12ba7bc6731a007d.pdf) | [Markdown](markdown/reports/R49490v2-2026-10-20-12ba7bc6731a007d.md) |
 | 2026-12-04 | 2026-10-29 | R46236 v14 | Brazil: Background and U.S. Relations | [PDF](pdf/reports/R46236v14-2026-10-29-338538717161c285.pdf) | [Markdown](markdown/reports/R46236v14-2026-10-29-338538717161c285.md) |
-| 2026-12-04 | 2025-06-30 | IF13048 v2 | International Trade Administration: Overview and Issues | [PDF](pdf/in-focus/IF13048v2-2025-06-30-c38ffc10614263b0.pdf) | [Markdown](markdown/in-focus/IF13048v2-2025-06-30-c38ffc10614263b0.md) |
+| 2026-12-04 | 2025-06-30 | IF13048 v3 | International Trade Administration: Overview and Issues | [PDF](pdf/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.pdf) | [Markdown](markdown/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.md) |
 | 2026-12-04 | 2026-11-19 | IF11208 v19 | Pacific Island Countries: Background and Issues for Congress | [PDF](pdf/in-focus/IF11208v19-2026-11-19-dd68ddce60c78afb.pdf) | [Markdown](markdown/in-focus/IF11208v19-2026-11-19-dd68ddce60c78afb.md) |
 | 2026-12-03 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
 | 2026-12-02 | 2026-10-29 | R49495 v3 | Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress | [PDF](pdf/reports/R49495v3-2026-10-29-c5db96b2179f5924.pdf) | [Markdown](markdown/reports/R49495v3-2026-10-29-c5db96b2179f5924.md) |
