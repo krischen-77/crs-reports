@@ -1,3 +1,5 @@
+**Official-current verification: 61/61. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-27 to 2026-12-04**. Older archived files are retained.
@@ -17,20 +19,28 @@ Publication-date window (inclusive): **2026-11-27 to 2026-12-04**. Older archive
 | 2026-12-02 | RL30959 v24 | Presidential Appointee Positions Requiring Senate Confirmation and Committees Handling Nominations | [PDF](pdf/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.pdf) | [Markdown](markdown/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.md) |
 | 2026-12-02 | R49527 v1 | The United Kingdom: Background and Relations with the United States | [PDF](pdf/reports/R49527v1-2026-12-02-1d8673c90302d831.pdf) | [Markdown](markdown/reports/R49527v1-2026-12-02-1d8673c90302d831.md) |
 | 2026-12-02 | R49527 v2 | The United Kingdom: Background and Relations with the United States | [PDF](pdf/reports/R49527v2-2026-12-02-dc3b53b56f642ddc.pdf) | [Markdown](markdown/reports/R49527v2-2026-12-02-dc3b53b56f642ddc.md) |
+| 2026-12-02 | R49526 v3 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v3-2026-12-02-3645a03cd156de49.pdf) | [Markdown](markdown/reports/R49526v3-2026-12-02-3645a03cd156de49.md) |
 | 2026-12-02 | R49526 v1 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v1-2026-12-02-a55f3728732578e3.pdf) | [Markdown](markdown/reports/R49526v1-2026-12-02-a55f3728732578e3.md) |
 | 2026-12-02 | R49526 v2 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v2-2026-12-02-b17cf1606f223729.pdf) | [Markdown](markdown/reports/R49526v2-2026-12-02-b17cf1606f223729.md) |
+| 2026-12-02 | R48946 v7 | National Nuclear Security Administration (NNSA) FY2027 Budget and Policy Issues: In Brief | [PDF](pdf/reports/R48946v7-2026-12-02-0cea994104a7ace2.pdf) | [Markdown](markdown/reports/R48946v7-2026-12-02-0cea994104a7ace2.md) |
 | 2026-12-02 | R48946 v6 | National Nuclear Security Administration (NNSA) FY2027 Budget and Policy Issues: In Brief | [PDF](pdf/reports/R48946v6-2026-12-02-8c81c86c7dd0c403.pdf) | [Markdown](markdown/reports/R48946v6-2026-12-02-8c81c86c7dd0c403.md) |
+| 2026-12-02 | R48642 v10 | U.S. Export Controls and China: Advanced Semiconductors | [PDF](pdf/reports/R48642v10-2026-12-02-2438a763f247482c.pdf) | [Markdown](markdown/reports/R48642v10-2026-12-02-2438a763f247482c.md) |
 | 2026-12-02 | R48642 v9 | U.S. Export Controls and China: Advanced Semiconductors | [PDF](pdf/reports/R48642v9-2026-12-02-5ed54df6bd1d69f5.pdf) | [Markdown](markdown/reports/R48642v9-2026-12-02-5ed54df6bd1d69f5.md) |
 | 2026-12-02 | R42037 v57 | SBA Surety Bond Guarantee Program | [PDF](pdf/reports/R42037v57-2026-12-02-26895165d711cd28.pdf) | [Markdown](markdown/reports/R42037v57-2026-12-02-26895165d711cd28.md) |
+| 2026-12-02 | R42037 v59 | SBA Surety Bond Guarantee Program | [PDF](pdf/reports/R42037v59-2026-12-02-7c1cacbd8e8fd004.pdf) | [Markdown](markdown/reports/R42037v59-2026-12-02-7c1cacbd8e8fd004.md) |
 | 2026-12-02 | R42037 v58 | SBA Surety Bond Guarantee Program | [PDF](pdf/reports/R42037v58-2026-12-02-cdf7f25f32dfacf1.pdf) | [Markdown](markdown/reports/R42037v58-2026-12-02-cdf7f25f32dfacf1.md) |
 | 2026-12-02 | R41330 v52 | National Monuments and the Antiquities Act | [PDF](pdf/reports/R41330v52-2026-12-02-507c8792bf7402c9.pdf) | [Markdown](markdown/reports/R41330v52-2026-12-02-507c8792bf7402c9.md) |
 | 2026-12-02 | LSB11505 v1 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.pdf) | [Markdown](markdown/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.md) |
+| 2026-12-02 | LSB11505 v2 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.pdf) | [Markdown](markdown/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.md) |
+| 2026-12-02 | IN12760 v2 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v2-2026-12-02-bf3169ed26273291.pdf) | [Markdown](markdown/insights/IN12760v2-2026-12-02-bf3169ed26273291.md) |
 | 2026-12-02 | IN12760 v1 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.pdf) | [Markdown](markdown/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.md) |
 | 2026-12-02 | IF13365 v2 | U.S. Trade Policy and the Role of Congress | [PDF](pdf/in-focus/IF13365v2-2026-12-02-4c6ebbf9dfa645ae.pdf) | [Markdown](markdown/in-focus/IF13365v2-2026-12-02-4c6ebbf9dfa645ae.md) |
+| 2026-12-02 | IF13365 v3 | U.S. Trade Policy and the Role of Congress | [PDF](pdf/in-focus/IF13365v3-2026-12-02-7e809858e15cdc76.pdf) | [Markdown](markdown/in-focus/IF13365v3-2026-12-02-7e809858e15cdc76.md) |
 | 2026-12-02 | IF13364 v1 | Social Security Solvency | [PDF](pdf/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.pdf) | [Markdown](markdown/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.md) |
 | 2026-12-02 | IF12070 v5 | China Primer: Hong Kong | [PDF](pdf/in-focus/IF12070v5-2026-12-02-2f9b614e80fea5d9.pdf) | [Markdown](markdown/in-focus/IF12070v5-2026-12-02-2f9b614e80fea5d9.md) |
 | 2026-12-02 | IF12023 v9 | Farm Bill Primer: Agricultural Research and Extension | [PDF](pdf/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.pdf) | [Markdown](markdown/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.md) |
 | 2026-12-02 | IF10795 v21 | Global Human Rights: The Department of State’s Country Reports on Human Rights Practices | [PDF](pdf/in-focus/IF10795v21-2026-12-02-3465d26b72764c7b.pdf) | [Markdown](markdown/in-focus/IF10795v21-2026-12-02-3465d26b72764c7b.md) |
+| 2026-12-02 | IF10795 v22 | Global Human Rights: The Department of State’s Country Reports on Human Rights Practices | [PDF](pdf/in-focus/IF10795v22-2026-12-02-a6be4fd52b54dec1.pdf) | [Markdown](markdown/in-focus/IF10795v22-2026-12-02-a6be4fd52b54dec1.md) |
 | 2026-12-01 | R49525 v3 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v3-2026-12-01-1390cc0ed8020d51.pdf) | [Markdown](markdown/reports/R49525v3-2026-12-01-1390cc0ed8020d51.md) |
 | 2026-12-01 | R49525 v1 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v1-2026-12-01-1b094bc94d9f804d.pdf) | [Markdown](markdown/reports/R49525v1-2026-12-01-1b094bc94d9f804d.md) |
 | 2026-12-01 | R49524 v2 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.pdf) | [Markdown](markdown/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.md) |
@@ -77,7 +87,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 |---|---|---|---|---|---|
 | 2026-12-04 | 2026-10-20 | R49490 v2 | Algorithmic Discrimination: Legal Principles | [PDF](pdf/reports/R49490v2-2026-10-20-12ba7bc6731a007d.pdf) | [Markdown](markdown/reports/R49490v2-2026-10-20-12ba7bc6731a007d.md) |
 | 2026-12-04 | 2026-10-29 | R46236 v14 | Brazil: Background and U.S. Relations | [PDF](pdf/reports/R46236v14-2026-10-29-338538717161c285.pdf) | [Markdown](markdown/reports/R46236v14-2026-10-29-338538717161c285.md) |
-| 2026-12-04 | 2026-11-19 | IF11208 v18 | Pacific Primer: The Pacific Island Countries | [PDF](pdf/in-focus/IF11208v18-2026-11-19-a88fb8de5a000d77.pdf) | [Markdown](markdown/in-focus/IF11208v18-2026-11-19-a88fb8de5a000d77.md) |
+| 2026-12-04 | 2026-11-19 | IF11208 v19 | Pacific Island Countries: Background and Issues for Congress | [PDF](pdf/in-focus/IF11208v19-2026-11-19-dd68ddce60c78afb.pdf) | [Markdown](markdown/in-focus/IF11208v19-2026-11-19-dd68ddce60c78afb.md) |
 | 2026-12-03 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
 | 2026-12-02 | 2026-10-29 | R49495 v3 | Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress | [PDF](pdf/reports/R49495v3-2026-10-29-c5db96b2179f5924.pdf) | [Markdown](markdown/reports/R49495v3-2026-10-29-c5db96b2179f5924.md) |
 | 2026-12-01 | 2026-11-24 | R49492 v6 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions | [PDF](pdf/reports/R49492v6-2026-11-24-f121ae7f41883559.pdf) | [Markdown](markdown/reports/R49492v6-2026-11-24-f121ae7f41883559.md) |
