@@ -1,3 +1,5 @@
+**Official-current verification: 74/74. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-28 to 2026-12-05**. Older archived files are retained.
@@ -13,16 +15,21 @@ Publication-date window (inclusive): **2026-11-28 to 2026-12-05**. Older archive
 | 2026-12-04 | IF12426 v6 | Generative Artificial Intelligence: Overview, Issues, and Considerations for Congress | [PDF](pdf/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.pdf) | [Markdown](markdown/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.md) |
 | 2026-12-04 | IF11032 v6 | Budgetary Decisionmaking in Congress | [PDF](pdf/in-focus/IF11032v6-2026-12-04-110d59a4b1a66779.pdf) | [Markdown](markdown/in-focus/IF11032v6-2026-12-04-110d59a4b1a66779.md) |
 | 2026-12-04 | IF10578 v33 | Evolution of U.S.-Mexico Security Cooperation | [PDF](pdf/in-focus/IF10578v33-2026-12-04-fa153fa257dde684.pdf) | [Markdown](markdown/in-focus/IF10578v33-2026-12-04-fa153fa257dde684.md) |
+| 2026-12-03 | RL31675 v81 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v81-2026-12-03-113c3b881f5836ce.pdf) | [Markdown](markdown/reports/RL31675v81-2026-12-03-113c3b881f5836ce.md) |
 | 2026-12-03 | RL31675 v80 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v80-2026-12-03-d37423625f3de86d.pdf) | [Markdown](markdown/reports/RL31675v80-2026-12-03-d37423625f3de86d.md) |
+| 2026-12-03 | R49530 v3 | Federal Research and Development (R&D) Funding: FY2027 Appropriations | [PDF](pdf/reports/R49530v3-2026-12-03-3ae72ea283d51aa3.pdf) | [Markdown](markdown/reports/R49530v3-2026-12-03-3ae72ea283d51aa3.md) |
 | 2026-12-03 | R49530 v2 | Federal Research and Development (R&D) Funding: FY2027 Appropriations | [PDF](pdf/reports/R49530v2-2026-12-03-7f53ae89bce040d1.pdf) | [Markdown](markdown/reports/R49530v2-2026-12-03-7f53ae89bce040d1.md) |
 | 2026-12-03 | R49529 v3 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v3-2026-12-03-6a686faeb0396067.pdf) | [Markdown](markdown/reports/R49529v3-2026-12-03-6a686faeb0396067.md) |
 | 2026-12-03 | R49529 v2 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v2-2026-12-03-f17969d329729e11.pdf) | [Markdown](markdown/reports/R49529v2-2026-12-03-f17969d329729e11.md) |
+| 2026-12-03 | R49528 v2 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.pdf) | [Markdown](markdown/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.md) |
 | 2026-12-03 | R49528 v1 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v1-2026-12-03-74cec62d6e63fbeb.pdf) | [Markdown](markdown/reports/R49528v1-2026-12-03-74cec62d6e63fbeb.md) |
 | 2026-12-03 | IN12630 v4 | Claiming Age Clarity Act: Background for Congress | [PDF](pdf/insights/IN12630v4-2026-12-03-3fa13e14905a7e20.pdf) | [Markdown](markdown/insights/IN12630v4-2026-12-03-3fa13e14905a7e20.md) |
 | 2026-12-03 | IF13367 v1 | Alternatives to Immigration Removal: Voluntary Departure, Voluntary Return, and Other Options | [PDF](pdf/in-focus/IF13367v1-2026-12-03-c34ce6fc82131c02.pdf) | [Markdown](markdown/in-focus/IF13367v1-2026-12-03-c34ce6fc82131c02.md) |
 | 2026-12-03 | IF13366 v1 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v1-2026-12-03-17f2e5ebaf646148.pdf) | [Markdown](markdown/in-focus/IF13366v1-2026-12-03-17f2e5ebaf646148.md) |
+| 2026-12-03 | IF13366 v2 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.pdf) | [Markdown](markdown/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.md) |
 | 2026-12-03 | IF13277 v4 | U.S. Refugee Admissions Program in FY2025 and FY2026 | [PDF](pdf/in-focus/IF13277v4-2026-12-03-f49faa50668d2690.pdf) | [Markdown](markdown/in-focus/IF13277v4-2026-12-03-f49faa50668d2690.md) |
 | 2026-12-03 | IF10515 v25 | Defense Primer: The NDAA Process | [PDF](pdf/in-focus/IF10515v25-2026-12-03-9b7d1be6d231f350.pdf) | [Markdown](markdown/in-focus/IF10515v25-2026-12-03-9b7d1be6d231f350.md) |
+| 2026-12-03 | IF10247 v61 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.pdf) | [Markdown](markdown/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.md) |
 | 2026-12-03 | IF10247 v60 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v60-2026-12-03-fbc93e5d371e88c8.pdf) | [Markdown](markdown/in-focus/IF10247v60-2026-12-03-fbc93e5d371e88c8.md) |
 | 2026-12-02 | RL30959 v24 | Presidential Appointee Positions Requiring Senate Confirmation and Committees Handling Nominations | [PDF](pdf/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.pdf) | [Markdown](markdown/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.md) |
 | 2026-12-02 | R49527 v1 | The United Kingdom: Background and Relations with the United States | [PDF](pdf/reports/R49527v1-2026-12-02-1d8673c90302d831.pdf) | [Markdown](markdown/reports/R49527v1-2026-12-02-1d8673c90302d831.md) |
@@ -39,6 +46,7 @@ Publication-date window (inclusive): **2026-11-28 to 2026-12-05**. Older archive
 | 2026-12-02 | R42037 v58 | SBA Surety Bond Guarantee Program | [PDF](pdf/reports/R42037v58-2026-12-02-cdf7f25f32dfacf1.pdf) | [Markdown](markdown/reports/R42037v58-2026-12-02-cdf7f25f32dfacf1.md) |
 | 2026-12-02 | R41330 v52 | National Monuments and the Antiquities Act | [PDF](pdf/reports/R41330v52-2026-12-02-507c8792bf7402c9.pdf) | [Markdown](markdown/reports/R41330v52-2026-12-02-507c8792bf7402c9.md) |
 | 2026-12-02 | LSB11505 v1 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.pdf) | [Markdown](markdown/sidebars/LSB11505v1-2026-12-02-0f1c282a09737950.md) |
+| 2026-12-02 | LSB11505 v3 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v3-2026-12-02-60a1536ea7ef71f3.pdf) | [Markdown](markdown/sidebars/LSB11505v3-2026-12-02-60a1536ea7ef71f3.md) |
 | 2026-12-02 | LSB11505 v2 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.pdf) | [Markdown](markdown/sidebars/LSB11505v2-2026-12-02-ef756d9b5b77043e.md) |
 | 2026-12-02 | IN12760 v2 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v2-2026-12-02-bf3169ed26273291.pdf) | [Markdown](markdown/insights/IN12760v2-2026-12-02-bf3169ed26273291.md) |
 | 2026-12-02 | IN12760 v1 | The Recruiting Families Using Data Act | [PDF](pdf/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.pdf) | [Markdown](markdown/insights/IN12760v1-2026-12-02-f41d9573da4f1cfa.md) |
@@ -46,6 +54,7 @@ Publication-date window (inclusive): **2026-11-28 to 2026-12-05**. Older archive
 | 2026-12-02 | IF13365 v3 | U.S. Trade Policy and the Role of Congress | [PDF](pdf/in-focus/IF13365v3-2026-12-02-7e809858e15cdc76.pdf) | [Markdown](markdown/in-focus/IF13365v3-2026-12-02-7e809858e15cdc76.md) |
 | 2026-12-02 | IF13364 v1 | Social Security Solvency | [PDF](pdf/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.pdf) | [Markdown](markdown/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.md) |
 | 2026-12-02 | IF12070 v5 | China Primer: Hong Kong | [PDF](pdf/in-focus/IF12070v5-2026-12-02-2f9b614e80fea5d9.pdf) | [Markdown](markdown/in-focus/IF12070v5-2026-12-02-2f9b614e80fea5d9.md) |
+| 2026-12-02 | IF12070 v6 | China Primer: Hong Kong | [PDF](pdf/in-focus/IF12070v6-2026-12-02-792659fe11c98864.pdf) | [Markdown](markdown/in-focus/IF12070v6-2026-12-02-792659fe11c98864.md) |
 | 2026-12-02 | IF12023 v9 | Farm Bill Primer: Agricultural Research and Extension | [PDF](pdf/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.pdf) | [Markdown](markdown/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.md) |
 | 2026-12-02 | IF10795 v21 | Global Human Rights: The Department of State’s Country Reports on Human Rights Practices | [PDF](pdf/in-focus/IF10795v21-2026-12-02-3465d26b72764c7b.pdf) | [Markdown](markdown/in-focus/IF10795v21-2026-12-02-3465d26b72764c7b.md) |
 | 2026-12-02 | IF10795 v22 | Global Human Rights: The Department of State’s Country Reports on Human Rights Practices | [PDF](pdf/in-focus/IF10795v22-2026-12-02-a6be4fd52b54dec1.pdf) | [Markdown](markdown/in-focus/IF10795v22-2026-12-02-a6be4fd52b54dec1.md) |
