@@ -12,29 +12,24 @@
     "R48956: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
     "R43755: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request"
   ],
-  "finished_at": "2026-12-05T02:31:12.175826+00:00",
+  "finished_at": "2026-12-05T03:42:54.525168+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "47467783368",
-  "historical_new_pdf_versions": 1,
-  "historical_pending_versions": 197,
+  "github_run_id": "47474562017",
+  "historical_new_pdf_versions": 2,
+  "historical_pending_versions": 195,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
   "metadata_only_updates": 75,
-  "new_pdf_versions": 6,
-  "official_current_pending": 0,
-  "official_current_required": 74,
-  "official_current_verified": 74,
-  "official_new_pdf_versions": 7,
-  "official_reconciled_at": "2026-12-05T02:38:49.514383+00:00",
+  "new_pdf_versions": 2,
   "pending_reports": 1,
   "pending_versions": 1,
   "planned_versions": 84,
-  "primary_new_pdf_versions": 5,
+  "primary_new_pdf_versions": 0,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 2,
   "result": "failed",
-  "run_at": "2026-12-05T02:29:56.392595+00:00",
+  "run_at": "2026-12-05T03:41:35.859668+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
@@ -121,10 +116,9 @@
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     }
   ],
-  "total_archived_pdf_versions": 1243,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 927,
-  "total_pdf_bytes": 1002749540,
+  "total_archived_pdf_versions": 1245,
+  "total_html_snapshots": 929,
+  "total_pdf_bytes": 1003803445,
   "warnings": [
     {
       "api_version": 54,
@@ -575,14 +569,7 @@
       ]
     },
     {
-      "id": "R43102",
-      "messages": [
-        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
-      ],
-      "scope": "optional historical backfill"
-    },
-    {
-      "id": "IF12608",
+      "id": "IF13226",
       "messages": [
         "www.congress.gov: Source bytes differ from the catalogued version checksum",
         "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
@@ -590,7 +577,14 @@
       "scope": "optional historical backfill"
     },
     {
-      "historical_backfill_remaining": 197,
+      "id": "R44258",
+      "messages": [
+        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
+      ],
+      "scope": "optional historical backfill"
+    },
+    {
+      "historical_backfill_remaining": 195,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
