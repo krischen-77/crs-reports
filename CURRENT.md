@@ -1,6 +1,6 @@
 # Official current CRS files
 
-Checked: 2026-12-05T19:12:46.930537+00:00. Official current entries verified: **74/74**.
+Checked: 2026-12-06T03:07:28.828190+00:00. Official current entries verified: **71/71**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
@@ -11,8 +11,8 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-05 | 2026-12-03 | R49528 v2 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.pdf) | [Markdown](markdown/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.md) |
 | 2026-12-05 | 2026-12-03 | IF13366 v2 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.pdf) | [Markdown](markdown/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.md) |
 | 2026-12-05 | 2026-12-04 | R45303 v16 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v16-2026-12-04-4ed023810b62a978.pdf) | [Markdown](markdown/reports/R45303v16-2026-12-04-4ed023810b62a978.md) |
-| 2026-12-05 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
 | 2026-12-05 | 2026-12-02 | IF12070 v6 | China Primer: Hong Kong | [PDF](pdf/in-focus/IF12070v6-2026-12-02-792659fe11c98864.pdf) | [Markdown](markdown/in-focus/IF12070v6-2026-12-02-792659fe11c98864.md) |
+| 2026-12-05 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
 | 2026-12-05 | 2026-12-04 | IF13368 v1 | U.S. Department of Agriculture Assistance for U.S. Cattle Processors | [PDF](pdf/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.pdf) | [Markdown](markdown/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.md) |
 | 2026-12-05 | 2026-12-04 | LSB10336 v10 | The Department of Homeland Security’s Authority to Expand Expedited Removal | [PDF](pdf/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.pdf) | [Markdown](markdown/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.md) |
 | 2026-12-05 | 2026-12-04 | IF12426 v6 | Generative Artificial Intelligence: Overview, Issues, and Considerations for Congress | [PDF](pdf/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.pdf) | [Markdown](markdown/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.md) |
@@ -77,6 +77,3 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-01 | 2026-11-27 | IF12556 v3 | The Jackson-Vanik Amendment and Permanent Normal Trade Relations | [PDF](pdf/in-focus/IF12556v3-2026-11-27-c46d956e8f4b17a5.pdf) | [Markdown](markdown/in-focus/IF12556v3-2026-11-27-c46d956e8f4b17a5.md) |
 | 2026-12-01 | 2026-11-30 | IF11274 v10 | Defense Primer: Active Component Enlisted Retention | [PDF](pdf/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.pdf) | [Markdown](markdown/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.md) |
 | 2026-12-01 | 2026-11-23 | IF12831 v5 | Fiji: Background and Issues for Congress | [PDF](pdf/in-focus/IF12831v5-2026-11-23-377625255182ca04.pdf) | [Markdown](markdown/in-focus/IF12831v5-2026-11-23-377625255182ca04.md) |
-| 2026-11-28 | 2026-11-25 | IF10483 v21 | Defense Primer: Military Retirement | [PDF](pdf/in-focus/IF10483v21-2026-11-25-85acf9e37d68c373.pdf) | [Markdown](markdown/in-focus/IF10483v21-2026-11-25-85acf9e37d68c373.md) |
-| 2026-11-28 | 2026-11-24 | LSB11504 v2 | District Court Upholds Civil Service Protections Over Arguments for Executive Power in Comey v. DOJ | [PDF](pdf/sidebars/LSB11504v2-2026-11-24-6858d92ba8df1906.pdf) | [Markdown](markdown/sidebars/LSB11504v2-2026-11-24-6858d92ba8df1906.md) |
-| 2026-11-28 | 2026-11-27 | IN12759 v1 | The Bipartisan American Affordability and Jobs Act of 2026: Changes to When National Environmental Policy Act Reviews Are Required | [PDF](pdf/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.pdf) | [Markdown](markdown/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.md) |
