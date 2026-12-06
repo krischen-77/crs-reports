@@ -1,8 +1,6 @@
-**Official-current verification: 74/74. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
-Publication-date window (inclusive): **2026-11-28 to 2026-12-05**. Older archived files are retained.
+Publication-date window (inclusive): **2026-11-29 to 2026-12-06**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
@@ -114,6 +112,3 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-12-01 | 2026-11-06 | IF12047 v24 | Farm Bill Primer: Overview and Status | [PDF](pdf/in-focus/IF12047v24-2026-11-06-b44ecc146177e898.pdf) | [Markdown](markdown/in-focus/IF12047v24-2026-11-06-b44ecc146177e898.md) |
 | 2026-12-01 | 2026-11-27 | IF11235 v13 | Defense Primer: Senior Reserve Officers’ Training Corps | [PDF](pdf/in-focus/IF11235v13-2026-11-27-9b9040365ae9dab0.pdf) | [Markdown](markdown/in-focus/IF11235v13-2026-11-27-9b9040365ae9dab0.md) |
 | 2026-12-01 | 2026-11-25 | IF10253 v24 | Thailand: Background and U.S. Relations | [PDF](pdf/in-focus/IF10253v24-2026-11-25-4de2191b19b67da5.pdf) | [Markdown](markdown/in-focus/IF10253v24-2026-11-25-4de2191b19b67da5.md) |
-| 2026-11-28 | 2026-11-24 | LSB11504 v2 | District Court Upholds Civil Service Protections Over Arguments for Executive Power in Comey v. DOJ | [PDF](pdf/sidebars/LSB11504v2-2026-11-24-6858d92ba8df1906.pdf) | [Markdown](markdown/sidebars/LSB11504v2-2026-11-24-6858d92ba8df1906.md) |
-| 2026-11-28 | 2026-11-27 | IN12759 v1 | The Bipartisan American Affordability and Jobs Act of 2026: Changes to When National Environmental Policy Act Reviews Are Required | [PDF](pdf/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.pdf) | [Markdown](markdown/insights/IN12759v1-2026-11-27-faed0d90fa9bcce7.md) |
-| 2026-11-28 | 2026-11-25 | IF10483 v21 | Defense Primer: Military Retirement | [PDF](pdf/in-focus/IF10483v21-2026-11-25-85acf9e37d68c373.pdf) | [Markdown](markdown/in-focus/IF10483v21-2026-11-25-85acf9e37d68c373.md) |
