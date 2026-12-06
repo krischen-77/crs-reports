@@ -1,0 +1,1188 @@
+<head><meta charset="utf-8"/></head>
+    &lt;%@ Control Language="C#" ClassName="CRSgov.UI.Product" %&gt;
+    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<script language="C#" runat="server" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+      public string REPORT_HTML_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_HTML_LOCATION"];
+      public string REPORT_PDF_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_PDF_LOCATION"];
+    </script><div class="Report" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+<div class="HeaderLinks">
+<div><a class="pdfico_r" href="&lt;%= REPORT_PDF_LOCATION %&gt;R/PDF/R43426.pdf" target="_top">View/Print PDF</a></div>
+</div>
+<div class="ReportHeader">
+<div class="Title">U.S. Circuit and District Court Judges: Profile of Select Characteristics</div>
+<div class="CoverDate">Updated August 1, 2017
+            (R43426)
+          <br/><a href="#Content">Jump to Main Text of Report</a></div>
+
+</div>
+<hr color="#003399"/>
+<div class="TOC">
+<h1>Contents</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li class="TOC1"><a href="#_Toc489455229"><span class="Hyperlink">Introduction</span></a></li>
+<li class="TOC2"><a href="#_Toc489455230"><span class="Hyperlink">U.S. Circuit Courts</span></a></li>
+<li class="TOC2"><a href="#_Toc489455231"><span class="Hyperlink">U.S. District Courts</span></a></li>
+<li class="TOC2"><a href="#_Toc489455232"><span class="Hyperlink">Congressional Interest in Demographic and Other Background Characteristics of Judges</span></a></li>
+<li class="TOC2"><a href="#_Toc489455233"><span class="Hyperlink">Data Caveats</span></a></li>
+<li class="TOC1"><a href="#_Toc489455234"><span class="Hyperlink">U.S. Circuit Court Judges</span></a></li>
+<li class="TOC2"><a href="#_Toc489455235"><span class="Hyperlink">Gender</span></a></li>
+<li class="TOC2"><a href="#_Toc489455236"><span class="Hyperlink">Race</span></a></li>
+<li class="TOC2"><a href="#_Toc489455237"><span class="Hyperlink">Gender and Race</span></a></li>
+<li class="TOC3"><a href="#_Toc489455238"><span class="Hyperlink">Nontraditional Judges</span></a></li>
+<li class="TOC2"><a href="#_Toc489455239"><span class="Hyperlink">Current Age</span></a></li>
+<li class="TOC3"><a href="#_Toc489455240"><span class="Hyperlink">Age at Time of Appointment</span></a></li>
+<li class="TOC2"><a href="#_Toc489455241"><span class="Hyperlink">Length of Service</span></a></li>
+<li class="TOC2"><a href="#_Toc489455242"><span class="Hyperlink">Occupation at Time of Appointment</span></a></li>
+<li class="TOC1"><a href="#_Toc489455243"><span class="Hyperlink">U.S. District Court Judges</span></a></li>
+<li class="TOC2"><a href="#_Toc489455244"><span class="Hyperlink">Gender</span></a></li>
+<li class="TOC2"><a href="#_Toc489455245"><span class="Hyperlink">Race</span></a></li>
+<li class="TOC2"><a href="#_Toc489455246"><span class="Hyperlink">Gender and Race</span></a></li>
+<li class="TOC3"><a href="#_Toc489455247"><span class="Hyperlink">Nontraditional Judges</span></a></li>
+<li class="TOC2"><a href="#_Toc489455248"><span class="Hyperlink">Current Age</span></a></li>
+<li class="TOC3"><a href="#_Toc489455249"><span class="Hyperlink">Age at Time of Appointment</span></a></li>
+<li class="TOC2"><a href="#_Toc489455250"><span class="Hyperlink">Length of Service</span></a></li>
+<li class="TOC2"><a href="#_Toc489455251"><span class="Hyperlink">Occupation at Time of Appointment</span></a></li>
+</ul>
+<div class="TableOfGeneric">
+<h1>Figures</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc489455213"><span class="Hyperlink">Figure 1. Number of Female U.S. Circuit Court Judges, 1977-2017</span></a></li>
+<li><a href="#_Toc489455214"><span class="Hyperlink">Figure 2. Active African American, Hispanic, and Asian American U.S. Circuit Court Judges by Judicial Circuit</span></a></li>
+<li><a href="#_Toc489455215"><span class="Hyperlink">Figure 3. African American, Hispanic, and Asian American Circuit Court Judges, 1977-2017</span></a></li>
+<li><a href="#_Toc489455216"><span class="Hyperlink">Figure 4. Active U.S. Circuit Court Judges by Gender and Race</span></a></li>
+<li><a href="#_Toc489455217"><span class="Hyperlink">Figure 5. Percentage of All Active and Non-Traditional U.S. Circuit Court Judges Appointed by President Obama Compared to Other Presidents</span></a></li>
+<li><a href="#_Toc489455218"><span class="Hyperlink">Figure 6. Overall Percentage of President's U.S. Circuit Court Appointees Who Were Non-Traditional Appointees (i.e., Percentage Who Were White Women, Non-White Women, and Non-White Men)</span></a></li>
+<li><a href="#_Toc489455219"><span class="Hyperlink">Figure 7. Active U.S. Circuit Court Judges by Current Age and Years of Service</span></a></li>
+<li><a href="#_Toc489455220"><span class="Hyperlink">Figure 8. Occupation or Position of Active U.S. Circuit Court Judges at Time of Appointment</span></a></li>
+<li><a href="#_Toc489455221"><span class="Hyperlink">Figure 9. Number of Female U.S. District Court Judges, 1977-2017</span></a></li>
+<li><a href="#_Toc489455222"><span class="Hyperlink">Figure 10. Active African American, Hispanic, and Asian American U.S. District Court Judges by Judicial District</span></a></li>
+<li><a href="#_Toc489455223"><span class="Hyperlink">Figure 11. African American, Hispanic, and Asian American U.S. District Court Judges, 1977-2017</span></a></li>
+<li><a href="#_Toc489455224"><span class="Hyperlink">Figure 12. Active U.S. District Court Judges by Gender and Race</span></a></li>
+<li><a href="#_Toc489455225"><span class="Hyperlink">Figure 13. Percentage of All Active and Nontraditional U.S. District Court Judges Appointed by President Obama Compared to Other Presidents</span></a></li>
+<li><a href="#_Toc489455226"><span class="Hyperlink">Figure 14. Overall Percentage of President's U.S. District Court Appointees Who Were Nontraditional Appointees (i.e., Percentage Who Were White Women, Non-White Women, or Non-White Men)</span></a></li>
+<li><a href="#_Toc489455227"><span class="Hyperlink">Figure 15. Active U.S. District Court Judges by Current Age and Years of Service</span></a></li>
+<li><a href="#_Toc489455228"><span class="Hyperlink">Figure 16. Occupation or Position of Active U.S. District Court Judges at Time of Appointment</span></a></li>
+</ul>
+</div>
+</div><a name="Summary"></a><div class="ReportSummary">
+<p class="SummaryHeading">Summary</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This report addresses ongoing congressional interest in the demographic characteristics and professional experiences of those individuals nominated and appointed to fill lower federal court judgeships. It focuses on demographic and other background characteristics of active U.S. circuit and district court judges who are currently serving on the federal bench. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Unless otherwise noted, the statistics provided in the report do not reflect all of a particular President's circuit or district court appointments during his time in office—but only active judges appointed by that President. A judge in "active service" works full-time and is appointed to one of the circuit or district court judgeships authorized by Congress. He or she has not taken senior status, retired, or resigned from office. A judge who has assumed senior status continues, on a part-time basis, to perform the duties of his or her office (which can include hearing cases)—but the demographic and background characteristics of these judges are not included in the statistics presented in the main text of the report.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As discussed below, "nontraditional" judges are those judges who belong to demographic groups from which, historically, individuals were not often selected, if at all, for federal judgeships. Specifically, for the purposes of this report, white women, non-white men, and non-white women are considered nontraditional judges.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Some of the report's findings include the following:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">During the Obama presidency, nontraditional judges for the first time in judicial history comprised over 50% of active U.S. circuit court judges. As of June 1, 2017, this remains the case among active circuit court judges—specifically, 54.4% of active judges are white women, non-white women, or non-white men.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">President Obama was the first President for whom nontraditional nominees comprised a majority (69.0%) of all those he appointed as circuit court judges.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A plurality of active U.S. circuit court judges (26.3%) are 70 years or older.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Immediately prior to being appointed as U.S. circuit court judges, a plurality of circuit court judges were either serving as U.S. district court judges (26.9%) or as attorneys in private practice (also 26.9%).</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">During the Obama presidency, nontraditional judges for the first time in judicial history comprised over 50% of active U.S. district court judges. As of June 1, 2017, this remains the case among active district court judges—specifically, 51.0% of active judges are white women, non-white women, or non-white men.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">President Obama was the first President for whom nontraditional nominees comprised a majority (62.0%) of all those he appointed as district court judges.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A plurality of active U.S. district court judges (29.5%) are 60 to 64 years of age.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Immediately prior to being appointed as U.S. district court judges, a plurality of district court judges were working as attorneys in private practice (35.4%) followed by those serving as state or local judges (30.5%).</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<hr color="#003399"/>
+</div><a name="Content"></a><div class="ContentTitle"></div>
+<div class="ReportContent">
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Introduction</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This report provides a profile of select demographic and background characteristics of active judges currently serving on the U.S. courts of appeals and U.S. district courts.<sup><a class="FootnoteLink" href="#fn1" name="ifn1" title='In this report, the U.S. courts of appeals are frequently referred to as "circuit courts" while judges serving on such courts are referred to as "circuit court judges." Note that senior status judges (i.e., judges who on a part-time basis continue to perform the duties of his or her office—which can include hearing cases), are not considered full-time, active judges and, consequently, are not included in the statistics presented throughout the main text of report.'>1</a></sup> Specifically, for active circuit and district court judges serving as of June 1, 2017, this report provides a statistical breakdown of these judges' gender; race; gender and race, combined; current age; age at the time of their appointment to the bench; length of service; and professional occupation or position at the time of their appointment.<sup><a class="FootnoteLink" href="#fn2" name="ifn2" title="The demographic and background data used in this report were acquired by CRS using the Biographical Directory of Federal Judges , a resource provided by the Federal Judicial Center of the Administrative Office of U.S. Courts. Consequently, this section does not provide a discussion of other demographic characteristics that might nonetheless be of interest to Congress. The analysis in the report, for example, does not include the sexual orientation of circuit and district court judges. Preside...">2</a></sup> A statistical breakdown of these select demographic and background characteristics is provided first for active U.S. circuit court judges, followed by the same information for active U.S. district court judges.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732502"></a><a name="_Toc475947238"></a><a name="_Toc475947416"></a><a name="_Toc475947550"></a><a name="_Toc484525773"></a><a name="_Toc484527207"></a><a name="_Toc484601772"></a><a name="_Toc485299819"></a><a name="_Toc485649416"></a><a name="_Toc485741678"></a><a name="_Toc487465633"></a><a name="_Toc487470122"></a><a name="_Toc487470184"></a><a name="_Toc487470246"></a><a name="_Toc487470323"></a><a name="_Toc487471721"></a><a name="_Toc489267230"></a><a name="_Toc489267292"></a><a name="_Toc489345244"></a><a name="_Toc489353515"></a><a name="_Toc489455230"></a>U.S. Circuit Courts</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Circuit courts take appeals from federal district court decisions and are also empowered to review the decisions of many administrative agencies. The court of appeals decision "usually will be the final word in [a] case, unless it sends the case back to the trial court for additional proceedings, or the parties ask the U.S. Supreme Court to review the case" (the Supreme Court, though, is not required to grant review of the circuit court's decision).<sup><a class="FootnoteLink" href="#fn3" name="ifn3" title='"The Appeals Process," Administrative Office of U.S. Courts, available at http://www.uscourts.gov/FederalCourts/UnderstandingtheFederalCourts/HowCourtsWork/TheAppealsProcess.aspx .'>3</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Altogether, 179 circuit court judgeships are currently authorized by law.<sup><a class="FootnoteLink" href="#fn4" name="ifn4" title="Court of appeals and district court judgeships are created, or authorized, by legislation that must be enacted by Congress. Congress last authorized the creation of new circuit court judgeships in 1990 ( P.L. 101-650 , December 1, 1990). The 1990 legislation authorized 11 new circuit court judgeships, including 4 new judgeships for the Fourth Circuit, 2 each for the Third and Tenth Circuits, and 1 apiece for the Fifth, Sixth, and Eighth Circuits. Legislation enacted in 2008 transferred an exis...">4</a></sup> These judgeships are distributed across 13 judicial circuits, 12 of which are geographic in nature (i.e., regional circuits comprised of specific groups of states).<sup><a class="FootnoteLink" href="#fn5" name="ifn5" title="A list of the states that comprise each of the 12 regional circuits is set forth in Section 41 of Title 28 of the U.S. Code. One additional circuit, the U.S. Court of Appeals for the Federal Circuit (which was created in its modern form in 1982), has nationwide jurisdiction and hears certain specialized legal claims related to international trade, government contracts, patents, trademarks, certain money claims against the United States government, federal personnel, veterans' benefits, and pub...">5</a></sup> At present, among the 12 regional circuits, the First Circuit (comprised of Maine, Massachusetts, New Hampshire, Puerto Rico, and Rhode Island) has the fewest number of authorized judgeships, with 6, while the Ninth Circuit (comprised of California, 8 other western states, and 2 U.S. territories) has the greatest number of judgeships, with 29.<sup><a class="FootnoteLink" href="#fn6" name="ifn6" title="In general, the number of judgeships authorized for a circuit reflects the relative population size of that judicial circuit compared to other circuits. For example, the First Circuit (comprised of Maine, Massachusetts, New Hampshire, Puerto Rico, and Rhode Island)—with 6 authorized judgeships—has a population of approximately 13.9 million. In contrast, the Ninth Circuit (comprised of California, 8 other western states, and 2 U.S. territories)—with 29 authorized judgeships—has a population of...">6</a></sup></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732503"></a><a name="_Toc475947239"></a><a name="_Toc475947417"></a><a name="_Toc475947551"></a><a name="_Toc484525774"></a><a name="_Toc484527208"></a><a name="_Toc484601773"></a><a name="_Toc485299820"></a><a name="_Toc485649417"></a><a name="_Toc485741679"></a><a name="_Toc487465634"></a><a name="_Toc487470123"></a><a name="_Toc487470185"></a><a name="_Toc487470247"></a><a name="_Toc487470324"></a><a name="_Toc487471722"></a><a name="_Toc489267231"></a><a name="_Toc489267293"></a><a name="_Toc489345245"></a><a name="_Toc489353516"></a><a name="_Toc489455231"></a>U.S. District Courts</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">U.S. district courts are the federal trial courts of general jurisdiction. Altogether, 673 U.S. district court judgeships, as well as 4 territorial district court judgeships, are currently authorized by law.<sup><a class="FootnoteLink" href="#fn7" name="ifn7" title='The statistics provided in this report do not include the relatively rare nominations made by a President to territorial district court judgeships, established by Congress pursuant to its authority to govern the territories under Article IV of the Constitution. Judges confirmed to these courts serve 10-year terms (rather than "during good Behaviour," which for practical purposes means life tenure for Article III district court judges). But as with U.S. district courts established under Artic...'>7</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The 673 U.S. district court judgeships are distributed across 91 district courts (89 are located in the 50 states, plus one court in the District of Columbia, and one in the Commonwealth of Puerto Rico).<sup><a class="FootnoteLink" href="#fn8" name="ifn8" title='Territorial district court judgeships are authorized for district courts located in the U.S. Virgin Islands (with two judgeships), Guam (one judgeship), and the Northern Mariana Islands (one judgeship). American Samoa, the only other inhabited U.S. territory, has not been incorporated into a federal judicial district (hence, there are no authorized judgeships for the territory). According to at least one observer, a federal district court "was not established on American Samoa for fear that it...'>8</a></sup> Congress has authorized between 1 and 28 judgeships for each district court. The Eastern District of Oklahoma has 1 judgeship (the fewest among Article III district courts), while the Southern District of New York and Central District of California each have 28 judgeships (the most among Article III district courts).<sup><a class="FootnoteLink" href="#fn9" name="ifn9" title='These figures do not include "roving" judgeships (i.e., judgeships shared by two or more federal district courts). As with circuit courts, the difference in the number of authorized district court judgeships generally reflects differences in the relative population size of judicial districts (as well as differences in the relative caseloads of these districts). For example, the Eastern District of Oklahoma—with 1 authorized judgeship—has a population of approximately 745,000. In contrast, the...'>9</a></sup></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732504"></a><a name="_Toc475947240"></a><a name="_Toc475947418"></a><a name="_Toc475947552"></a><a name="_Toc484525775"></a><a name="_Toc484527209"></a><a name="_Toc484601774"></a><a name="_Toc485299821"></a><a name="_Toc485649418"></a><a name="_Toc485741680"></a><a name="_Toc487465635"></a><a name="_Toc487470124"></a><a name="_Toc487470186"></a><a name="_Toc487470248"></a><a name="_Toc487470325"></a><a name="_Toc487471723"></a><a name="_Toc489267232"></a><a name="_Toc489267294"></a><a name="_Toc489345246"></a><a name="_Toc489353517"></a><a name="_Toc489455232"></a>Congressional Interest in Demographic and Other Background Characteristics of Judges</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The demographic characteristics and professional experiences of U.S. circuit and district court judges are of ongoing interest to Congress. Such interest is demonstrated especially at the time circuit and district court nominations are considered by the Senate.<sup><a class="FootnoteLink" href="#fn10" name="ifn10" title='Although Members of the U.S. House of Representatives do not have a formal constitutional role in the confirmation of federal judges, the demographic characteristics of judicial nominees are also of interest to Members of the House. See, for example, Rep. Mike Honda, "Asian Pacific American Heritage Month," Remarks in the House, Congressional Record , daily edition, May 19, 2010, p. H3652 (stating that the President has "demonstrated commitment to judicial diversity through the nomination of...'>10</a></sup> For example, floor statements by Senators in support of circuit or district court nominees frequently emphasize the particular demographic characteristics of nominees that would enhance the diversity of the federal judiciary, as well as emphasize judicial nominees' professional qualifications.<sup><a class="FootnoteLink" href="#fn11" name="ifn11" title='For recent examples, see Sen. Lisa Murkowski, "Executive Session," Remarks in the Senate, Congressional Record , daily edition, November 15, 2011, p. S7426; Sen. Ben Cardin, "Executive Session," Remarks in the Senate, Congressional Record , daily edition, April 4, 2011, p. S2079; Sen. Roger Wicker, "Executive Session," Remarks in the Senate, Congressional Record , daily edition, November 4, 2013, p. S7791; Sen. Pat Toomey, "Executive Session," Remarks in the Senate, Congressional Rec...'>11</a></sup></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732505"></a><a name="_Toc475947241"></a><a name="_Toc475947419"></a><a name="_Toc475947553"></a><a name="_Toc484525776"></a><a name="_Toc484527210"></a><a name="_Toc484601775"></a><a name="_Toc485299822"></a><a name="_Toc485649419"></a><a name="_Toc485741681"></a><a name="_Toc487465636"></a><a name="_Toc487470125"></a><a name="_Toc487470187"></a><a name="_Toc487470249"></a><a name="_Toc487470326"></a><a name="_Toc487471724"></a><a name="_Toc489267233"></a><a name="_Toc489267295"></a><a name="_Toc489345247"></a><a name="_Toc489353518"></a><a name="_Toc489455233"></a>Data Caveats</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The statistics included in this report are based upon the demographic and background characteristics of individuals serving, as of June 1, 2017, as circuit or district court judges, and, consequently, do not include a President's circuit or district court appointees who are no longer serving as active judges.<sup><a class="FootnoteLink" href="#fn12" name="ifn12" title="An &quot;active&quot; judge is a judge who currently holds, on a full-time basis, one of the U.S. circuit or district court judgeships authorized by Congress. Consequently, this group of judges does not include judges who have assumed &quot;senior status,&quot; i.e., judges who have stepped down from active service but continue on a part-time basis to perform some of the duties of their office (which might include hearing cases). Senior status eligibility is based upon a judge's age as well as his or her length o...">12</a></sup> Consequently, unless otherwise noted, the statistics reported below do not reflect all of the circuit or district court appointments made by a President during his tenure in office.<sup><a class="FootnoteLink" href="#fn13" name="ifn13" title="President Obama, for example, appointed a combined total of 318 circuit and district court judges. Of the 318, 315 continue to serve, as of June 1, 2017, as active judges. Unless otherwise noted, the three judges who stepped down, i.e., retired or assumed senior status, prior to June 1, 2017, are not included in the statistics presented throughout this report.">13</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Additionally, the statistics presented below do not include those individuals whose nominations to circuit or district court judgeships were unsuccessful or whose nominations are currently pending in the Senate.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were 160 active circuit court judges and 19 vacant circuit court judgeships (for a total of 179 circuit court judgeships). The denominator used for the statistics presented throughout this report, unless otherwise noted, is based upon the number of active circuit court judges (160) and does not include, as of this writing, the 19 vacant judgeships. Note that, because many circuit courts have a relatively small number of authorized judgeships, small changes in the demographic characteristics of the particular judges serving on an appellate court can produce changes in the statistics reported below. Such changes might occur, for example, as vacancies that existed on June 1, 2017, are filled by new appointees.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Similarly, as of June 1, 2017, there were 570 active district court judges and 103 vacant district court judgeships (for a total of 673 district court judgeships). The denominator used for the statistics presented throughout this report, unless otherwise noted, is based upon the number of active district court judges (570) and does not include, as of this writing, the 103 vacant judgeships.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732506"></a><a name="_Toc475947242"></a><a name="_Toc475947420"></a><a name="_Toc475947554"></a><a name="_Toc484525777"></a><a name="_Toc484527211"></a><a name="_Toc484601776"></a><a name="_Toc485299823"></a><a name="_Toc485649420"></a><a name="_Toc485741682"></a><a name="_Toc487465637"></a><a name="_Toc487470126"></a><a name="_Toc487470188"></a><a name="_Toc487470250"></a><a name="_Toc487470327"></a><a name="_Toc487471725"></a><a name="_Toc489267234"></a><a name="_Toc489267296"></a><a name="_Toc489345248"></a><a name="_Toc489353519"></a><a name="_Toc489455234"></a>U.S. Circuit Court Judges</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section provides statistics and information related to select demographic characteristics and professional experiences of active U.S. circuit court judges.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484601777"></a><a name="_Toc485299824"></a><a name="_Toc485649421"></a><a name="_Toc485741683"></a><a name="_Toc487465638"></a><a name="_Toc487470127"></a><a name="_Toc487470189"></a><a name="_Toc487470251"></a><a name="_Toc487470328"></a><a name="_Toc487471726"></a><a name="_Toc489267235"></a><a name="_Toc489267297"></a><a name="_Toc489345249"></a><a name="_Toc489353520"></a><a name="_Toc489455235"></a>Gender</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, a total of 59 women were serving as U.S. circuit court judges,<sup><a class="FootnoteLink" href="#fn14" name="ifn14" title="Of the 59 active female circuit court judges serving on June 1, 2017, the greatest number were appointed by President Obama (24, or 41%, of 59 judges)—followed by Presidents G.W. Bush (16 of 59); Clinton (14); G.H.W. Bush (3); and Reagan (2).">14</a></sup> representing 37% of all active circuit court judges (men comprised 63%).<sup><a class="FootnoteLink" href="#fn15" name="ifn15" title="When taking the 19 vacancies that existed on June 1, 2017, into account, women were appointed to 33% of the 179 U.S. circuit court judgeships currently authorized by Congress.">15</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were active female judges serving on each of the nation's 13 appellate courts, with the greatest number of women serving on the Ninth Circuit (11), and the fewest number on the Eighth Circuit (1).<sup><a class="FootnoteLink" href="#fn16" name="ifn16" title="The Ninth Circuit is comprised of Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, and two U.S. territories (Guam and the Northern Mariana Islands). The Eighth Circuit is comprised of Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota, and South Dakota.">16</a></sup> In terms of the percentage of active judges in each circuit who are women, the Sixth Circuit has the highest percentage (with women being 7, or 47%, of 15 active judges),<sup><a class="FootnoteLink" href="#fn17" name="ifn17" title="The Sixth Circuit is comprised of Kentucky, Michigan, Ohio, and Tennessee.">17</a></sup> while the Eighth Circuit has the lowest percentage (with women being 1, or 11%, of 9 active judges).<sup><a class="FootnoteLink" href="#fn18" name="ifn18" title="There are six judicial circuits where the percentage of active judges who are women is higher than the national percentage (i.e., higher than 37%). These circuits include the Sixth (47%); D.C. (45%); Eleventh (45%); Seventh (44%); Ninth (44%); and the Federal Circuit (42%).">18</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref489345560"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 1</strong><strong></strong> shows the number of active female U.S. circuit court judges serving on the bench during each calendar year from 1977 to 2017.<sup><a class="FootnoteLink" href="#fn19" name="ifn19" title="The numbers reported in Figure 1 for each calendar year represent the number of women who served as active judges for either all or just part of a particular year (and does not necessarily mean that all of the women serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any women retired, resigned, took senior status, or died while in office during the calendar year prior to the appointment of any new...">19</a></sup> Overall, during this period, the number of female circuit court judges increased from 1 to 59.<sup><a class="FootnoteLink" href="#fn20" name="ifn20" title="The first female U.S. circuit court judge, Judge Florence E. Allen, was appointed to the Sixth Circuit by President Franklin D. Roosevelt in 1934. She assumed senior status in 1959. The second female U.S. circuit court judge appointed to the bench, Judge Shirley Ann Mount Hufstedler, was appointed to the Ninth Circuit by President Lyndon Johnson in 1968. She remained the sole female circuit court judge until 1979, when 9 additional female circuit court judges were appointed to the bench by Pre...">20</a></sup> The number of female circuit court judges serving, thus, far, in 2017 (59 judges) is slightly lower than the all-time high number of female judges (61 judges) that were serving in 2015 (also shown in <strong><a class="InternalLink" href="#_Ref489454812"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 1</strong><strong></strong>), during the seventh year of the Obama presidency.</p>
+<p class="Figure" style="padding-left:-126.25pt;padding-right:-126.25pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487470105"></a><a name="_Toc487470167"></a><a name="_Toc487470229"></a><a name="_Toc487470306"></a><a name="_Toc487471704"></a><a name="_Toc489267213"></a><a name="_Ref489345560"></a><a name="_Ref489454812"></a><a name="_Ref489454901"></a><a name="_Toc489267275"></a><a name="_Toc489345227"></a><a name="_Toc489353498"></a><a name="_Toc489455213"></a>Figure 1. Number of Female U.S. Circuit Court Judges, 1977-2017</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image3.png" class="Figure" src="R43426_files/0.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows, by calendar year, the number of active female U.S. circuit court judges from 1977 to 2017 (as of June 1). During this period, the all-time high of 61 female judges occurred in 2015.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484601778"></a><a name="_Toc485299825"></a><a name="_Toc485649422"></a><a name="_Toc485741684"></a><a name="_Toc487465639"></a><a name="_Toc487470128"></a><a name="_Toc487470190"></a><a name="_Toc487470252"></a><a name="_Toc487470329"></a><a name="_Toc487471727"></a><a name="_Toc489267236"></a><a name="_Toc489267298"></a><a name="_Toc489345250"></a><a name="_Toc489353521"></a><a name="_Toc489455236"></a>Race<sup><a class="FootnoteLink" href="#fn21" name="ifn21" title='The racial categories used in this report "generally reflect a social definition of race recognized in this country and [are] not an attempt" by CRS "to define race biologically, anthropologically, or genetically." See http://www.census.gov/population/race . For the purposes of this report, the Hispanic category is treated as a non-white category. Note, though, that individuals who identify as Hispanic or Latino may be of any race. Ibid.'>21</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 160 active U.S. circuit court judges serving on June 1, 2017, 120 (75%) were white, 21 (13%) were African American,<sup><a class="FootnoteLink" href="#fn22" name="ifn22" title="Of the 21 active African American circuit court judges serving on June 1, 2017, the greatest number were appointed by President Clinton (9, or 43%, of 21 judges)—followed by Presidents Obama (8 of 21) and G.W. Bush (4).">22</a></sup> 14 (9%) were Hispanic,<sup><a class="FootnoteLink" href="#fn23" name="ifn23" title="Of the 14 active Hispanic circuit court judges serving on June 1, 2017, the greatest number were appointed by President Obama (6, or 43%, of 14 judges)—followed by Presidents Clinton (4 of 14); G.W. Bush (3); and Reagan (1).">23</a></sup> and 5 (3%) were Asian American.<sup><a class="FootnoteLink" href="#fn24" name="ifn24" title="Of the five active Asian American circuit court judges serving on June 1, 2017, the greatest number were appointed by President Obama (4, or 80%, of 5 judges)—followed by President Trump (1 of 5).">24</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As shown by <strong><a class="InternalLink" href="#_Ref489345576"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 2</strong><strong></strong>, as of June 1, 2017, there were African American judges serving on 12 of the nation's 13 appellate courts (all except for the Federal Circuit); Hispanic judges serving on 9 appellate courts;<sup><a class="FootnoteLink" href="#fn25" name="ifn25" title="Active Hispanic judges were serving on the First, Second, Third, Fourth, Fifth, Ninth, Tenth, Eleventh, and Federal Circuits.">25</a></sup> and Asian American judges serving on 5 appellate courts.<sup><a class="FootnoteLink" href="#fn26" name="ifn26" title="Active Asian American judges were serving on the Second, Sixth, Ninth, DC, and Federal Circuits.">26</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were two circuit courts, the Ninth and Second,<sup><a class="FootnoteLink" href="#fn27" name="ifn27" title="The Ninth Circuit is comprised of Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, and two U.S. territories (Guam and the Northern Mariana Islands). The Second Circuit is comprised of Connecticut, New York, and Vermont.">27</a></sup> with at least one active judge from each of the three groups (i.e., there was as at least one African American, Hispanic, and Asian American judge serving on the court).</p>
+<p class="Figure" style="text-align:left;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465620"></a><a name="_Toc487470106"></a><a name="_Toc487470168"></a><a name="_Toc487470230"></a><a name="_Toc487470307"></a><a name="_Toc487471705"></a><a name="_Toc489267214"></a><a name="_Ref489345576"></a><a name="_Toc489267276"></a><a name="_Toc489345228"></a><a name="_Toc489353499"></a><a name="_Toc489455214"></a>Figure 2. Active African American, Hispanic, and Asian American U.S. Circuit Court Judges by Judicial Circuit</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image4.png" class="Figure" src="R43426_files/1.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the judicial circuits (shaded in darker color) where active African American, Hispanic, and Asian American circuit court judges are serving on the bench.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were six U.S. circuit courts with more than one active African American judge (the Third, Fourth, Fifth, Sixth, Ninth, and D.C. Circuits). Each of the other circuits (with the exception of the Federal Circuit) had a single active African American judge, including the Eleventh Circuit (comprised of Alabama, Georgia, and Florida), a circuit with the largest African American population in the country.<sup><a class="FootnoteLink" href="#fn28" name="ifn28" title="According to the CRS calculations using recent census data, the African American population of the Eleventh Circuit is approximately 7.6 million (or 22.3% of the circuit's total population). Based on the percentage of a circuit's population that is African American, the Eleventh Circuit has the third largest percentage of residents that are African American (22.3%)—compared to 22.7% for the Fourth Circuit (with 3 active African American judges) and 50.1% for the D.C. Circuit (also with 3 activ...">28</a></sup> The greatest number of active African American judges were serving on the Fourth, Sixth, and D.C. Circuits, each with three judges.<sup><a class="FootnoteLink" href="#fn29" name="ifn29" title="The Fourth Circuit is comprised of Maryland, North Carolina, South Carolina, Virginia, and West Virginia. The Sixth Circuit is comprised of Kentucky, Michigan, Ohio, and Tennessee. The D.C. Circuit is comprised solely of the District of Columbia.">29</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were two U.S. circuit courts with more than one active Hispanic judge (the Ninth and Federal Circuits). The greatest number of active Hispanic judges were serving on the Ninth Circuit (with five).<sup><a class="FootnoteLink" href="#fn30" name="ifn30" title="The Ninth Circuit is comprised of Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, and two U.S. territories (Guam and the Northern Mariana Islands).">30</a></sup> As of June 1, 2017, there were no circuit courts with active Asian American judges on which more than one active Asian American judge was serving.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref489345587"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 3</strong><strong></strong> shows the number of active African American, Hispanic, and Asian American U.S. circuit court judges serving on the bench during each calendar year from 1977 to 2017.<sup><a class="FootnoteLink" href="#fn31" name="ifn31" title="The numbers reported in Figure 3 for each calendar year represent the number of African American, Hispanic, or Asian American individuals who served as active judges for either all or part of a particular year (and does not necessarily mean that all of the individuals serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any individuals retired, resigned, took senior status, or died while in office du...">31</a></sup> Overall, during this period, the number of African American circuit court judges increased from 4 to 21;<sup><a class="FootnoteLink" href="#fn32" name="ifn32" title="The first African American U.S. circuit court judge, Judge William H. Hastie, was appointed to the Third Circuit by President Truman in 1949. Prior to 1977, three other African Americans were appointed as U.S. circuit court judgeships. The first female African American U.S. circuit court judge, Judge Amalya L. Kearse, was appointed to the Second Circuit by President Carter in 1979.">32</a></sup> the number of Hispanic circuit court judges increased from 0 to 14;<sup><a class="FootnoteLink" href="#fn33" name="ifn33" title="The first Hispanic U.S. circuit court judge, Judge Reynaldo G. Garza, was appointed to the Fifth Circuit by President Carter in 1979. The first female Hispanic U.S. circuit court judge, Judge Kim McLane Wardlaw, was appointed to the Ninth Circuit by President Clinton in 1998.">33</a></sup> and the number of Asian American circuit court judges increased from 2 to 5.<sup><a class="FootnoteLink" href="#fn34" name="ifn34" title="The first Asian American U.S. circuit court judge, Judge Herbert Young Cho Choy, was appointed to the Ninth Circuit by President Nixon in 1971. Prior to 1977, he remained the sole Asian American appointed to a circuit court judgeship. The first female Asian American U.S. circuit court judge, Judge Jacqueline Hong-Ngoc Nguyen, was appointed to the Ninth Circuit by President Obama in 2012.">34</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc489267215"></a><a name="_Ref489345587"></a><a name="_Ref489347186"></a><a name="_Toc489267277"></a><a name="_Toc489345229"></a><a name="_Toc489353500"></a><a name="_Toc489455215"></a>Figure 3. African American, Hispanic, and Asian American Circuit Court Judges, 1977-2017</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image5.png" class="Figure" src="R43426_files/2.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows, by calendar year, the number of active African American, Hispanic, and Asian American circuit court judges from 1977 to 2017 (as of June 1). During this period, the all-time high of 22 African American judges occurred in 2014; the all-time high of 15 Hispanic judges occurred in 2012 and 2016; and the all-time high of 5 Asian American judges occurred in 2017.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732510"></a><a name="_Toc475947246"></a><a name="_Toc475947424"></a><a name="_Toc475947558"></a><a name="_Toc484525778"></a><a name="_Toc484527212"></a><a name="_Toc484601779"></a><a name="_Toc485299826"></a><a name="_Toc485649423"></a><a name="_Toc485741685"></a><a name="_Toc487465640"></a><a name="_Toc487470129"></a><a name="_Toc487470191"></a><a name="_Toc487470253"></a><a name="_Toc487470330"></a><a name="_Toc487471728"></a><a name="_Toc489267237"></a><a name="_Toc489267299"></a><a name="_Toc489345251"></a><a name="_Toc489353522"></a><a name="_Toc489455237"></a>Gender and Race</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section provides a percentage breakdown of the 160 active U.S. circuit court judges by gender and race. As shown by <strong><a class="InternalLink" href="#_Ref489345602"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 4</strong><strong></strong>, white men represent 45.6% of federal appellate court judges;<sup><a class="FootnoteLink" href="#fn35" name="ifn35" title="Of the 73 white men serving as active U.S. circuit court judges, a plurality (27, or 37%, of 73) were appointed by President G.W. Bush, followed by Presidents Obama (16 judges), Clinton (13); Reagan (9), G.H.W. Bush (6), and Carter and Ford, with 1 judge apiece.">35</a></sup> white women represent 29.4%;<sup><a class="FootnoteLink" href="#fn36" name="ifn36" title="Of the 47 white women serving as active U.S. circuit court judges, a plurality (19, or 40%, of 47) were appointed by President Obama, followed by Presidents G.W. Bush (13 judges), Clinton (10), G.H.W. Bush (3), and Reagan (2).">36</a></sup> African American men represent 8.7%;<sup><a class="FootnoteLink" href="#fn37" name="ifn37" title="Of the 14 African American men serving as active U.S. circuit court judges, Presidents Obama and Clinton each appointed 6 judges, followed by President G.W. Bush (2 judges).">37</a></sup> African American women represent 4.4%;<sup><a class="FootnoteLink" href="#fn38" name="ifn38" title="Of the 7 African American women serving as active U.S. circuit court judges, President Clinton appointed 3 (43%), and Presidents Obama and G.W. Bush appointed 2 judges apiece.">38</a></sup> Hispanic men represent 6.2%;<sup><a class="FootnoteLink" href="#fn39" name="ifn39" title="Of the 10 Hispanic men serving as active U.S. circuit court judges, a plurality (4, or 40%, of 10) were appointed by President Obama, followed by Presidents Clinton (3 judges), G.W. Bush (2), and Reagan (1).">39</a></sup> Hispanic women represent 2.5%;<sup><a class="FootnoteLink" href="#fn40" name="ifn40" title="Of the 4 Hispanic women serving as active U.S. circuit court judges, President Obama appointed 2 (50%) and Presidents G.W. Bush and Clinton appointed 1 judge apiece.">40</a></sup> Asian American men represent 2.5%;<sup><a class="FootnoteLink" href="#fn41" name="ifn41" title="President Obama appointed three of the four Asian American men currently serving as active U.S. circuit court judges (the other judge was appointed by President Trump).">41</a></sup> and Asian American women represent 0.6%.<sup><a class="FootnoteLink" href="#fn42" name="ifn42" title="President Obama appointed the sole Asian American woman currently serving as an active U.S. circuit court judge.">42</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465621"></a><a name="_Toc487470108"></a><a name="_Toc487470170"></a><a name="_Toc487470232"></a><a name="_Toc487470309"></a><a name="_Toc487471707"></a><a name="_Toc489267216"></a><a name="_Ref489345602"></a><a name="_Toc489267278"></a><a name="_Toc489345230"></a><a name="_Toc489353501"></a><a name="_Toc489455216"></a>Figure 4. Active U.S. Circuit Court Judges by Gender and Race</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image6.png" class="Figure" src="R43426_files/3.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the percentage of active U.S. circuit court judges by gender and race. The percentages reported in the figure might not add to 100 due to rounding. The white racial category refers to non-Hispanic white judges.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484601780"></a><a name="_Toc485299827"></a><a name="_Toc485649424"></a><a name="_Toc485741686"></a><a name="_Toc487465641"></a><a name="_Toc487470130"></a><a name="_Toc487470192"></a><a name="_Toc487470254"></a><a name="_Toc487470331"></a><a name="_Toc487471729"></a><a name="_Toc489267238"></a><a name="_Toc489267300"></a><a name="_Toc489345252"></a><a name="_Toc489353523"></a><a name="_Toc489455238"></a>Nontraditional Judges</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As defined previously by CRS, "nontraditional" judges are those judges belonging to certain demographic groups from which individuals, historically, were not often, if ever, selected for federal judgeships.<sup><a class="FootnoteLink" href="#fn43" name="ifn43" title="See CRS In Focus IF10147, U.S. Circuit and District Court Judges: Profile of Select Demographic Characteristics , by Barry J. McMillion . As used in this report, the term nontraditional refers only to judges belonging to one of the three broad demographic groups identified in the text (white women, non-white women, and non-white men) and does not refer to judicial decisionmaking or judicial philosophy.">43</a></sup> Consequently, this group includes white women, non-white women, and non-white men. For example, of the 74 white women to ever serve as U.S. circuit court judges, 72 (or 97%) were appointed to the bench between 1977 and 2017 (i.e., 2 were appointed prior to 1977). Of the 14 non-white women to ever serve as circuit court judges, all 14 were appointed to the bench at some point between 1977 and 2017. Of the 55 non-white men to ever serve as a circuit court judge, 49 (or 89%) were appointed to the bench between 1977 and 2017. In contrast, of the 600 white men to ever serve as U.S. circuit court judges, 232 (or 39%) were appointed to the bench between 1977 and 2017.<sup><a class="FootnoteLink" href="#fn44" name="ifn44" title="This, of course, reflects not only the priority that a particular President places on appointing women and persons of color as federal judges but also the changing demographics of law school graduates (which affects the pool of qualified individuals from which a President can select potential judicial nominees). For example, from the 1980-81 academic year to the 2010-11 academic year, the number of female law school graduates, of all races, increased from 11,693 to 21,043, an 80% increase. Add...">44</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CRS noted previously that, during the Obama presidency, nontraditional judges for the first time in judicial history comprised over 50% of active federal appellate court judges (this occurred with the appointment of Pamela Harris of Maryland to the Fourth Circuit).<sup><a class="FootnoteLink" href="#fn45" name="ifn45" title="See CRS Insight, Demographic Diversity on the U.S. Courts of Appeals: An Update (August 18, 2014), by Barry J. McMillion (available to congressional clients from the author upon request).">45</a></sup> As of June 1, 2017, this remains the case among active U.S. circuit court judges—specifically, 87, or 54.4%, of 160 active U<a name="_GoBack"></a>.S. circuit court judges are white women, non-white women, or non-white men. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The change in the gender and racial composition of those serving as U.S. circuit court judges is due, in part, to the effort by President Obama and many Senators to select and support nontraditional nominees for vacant judgeships. So, for example, as shown by <strong><a class="InternalLink" href="#_Ref489345625"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 5</strong><strong></strong>, President Obama's nontraditional circuit court appointees represent a larger percentage of all active nontraditional appellate court judges on the bench (42.5%) than do his appointees among all active appellate court judges (33.1%).</p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465622"></a><a name="_Toc487470109"></a><a name="_Toc487470171"></a><a name="_Toc487470233"></a><a name="_Toc487470310"></a><a name="_Toc487471708"></a><a name="_Toc489267217"></a><a name="_Ref489345625"></a><a name="_Toc489267279"></a><a name="_Toc489345231"></a><a name="_Toc489353502"></a><a name="_Toc489455217"></a>Figure 5. Percentage of All Active and Non-Traditional U.S. Circuit Court Judges Appointed by President Obama Compared to Other Presidents</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image7.png" class="Figure" src="R43426_files/4.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the percentage of all active U.S. circuit court judges appointed by President Obama (compared to other Presidents), as well as the percentage of all active "nontraditional" U.S. circuit court judges appointed by President Obama (compared to other Presidents).</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The change in the gender and racial composition of those serving as circuit court judges is further explained by <strong><a class="InternalLink" href="#_Ref489345639"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 6</strong><strong></strong>—which shows, across presidencies, the percentage breakdown across each of the four groups for <em>all </em>circuit court judges appointed by each President (i.e., the percentages reflect all of a President's appointees and not just those individuals who are currently serving as active judges).<sup><a class="FootnoteLink" href="#fn46" name="ifn46" title="The percentages reported in Figure 6 do not include a President's nominees who were not confirmed by the Senate.">46</a></sup> So, for example, of all the appellate court judges appointed by President Carter, 61.0% were white men; 18.6% were white women; 18.6% were non-white men; and 1.7% were non-white women.<sup><a class="FootnoteLink" href="#fn47" name="ifn47" title="President Carter was the first President to emphasize demographic diversity as a key consideration of his judicial selection process. As shown by Figure 6 , 38.9% of President Carter's U.S. circuit court appointees were &quot;nontraditional&quot; (compared to 3.5% of all U.S. circuit court nominees appointed from the Truman presidency through the Ford presidency). During the Carter presidency, the number of white female circuit court judges increased from 1 to 11; the number of non-white female judges...">47</a></sup> </p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc489267218"></a><a name="_Ref489345639"></a><a name="_Ref489345656"></a><a name="_Ref489347410"></a><a name="_Ref489454953"></a><a name="_Toc489267280"></a><a name="_Toc489345232"></a><a name="_Toc489353503"></a><a name="_Toc489455218"></a>Figure 6. Overall Percentage of President's U.S. Circuit Court Appointees Who Were Non-Traditional Appointees (i.e., Percentage Who Were White Women, Non-White Women, and Non-White Men)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image8.png" class="Figure" src="R43426_files/5.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows, by presidency, the percentage of all U.S. circuit court appointees who were white men, white women, non-white men, and non-white women. The percentages reported in the figure show the overall percentage of a President's circuit court appointees who were "nontraditional," i.e., who were white women, non-white men, or non-white women.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Notably, as shown by <strong><a class="InternalLink" href="#_Ref489345656"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 6</strong><strong></strong>, President Obama was the first President for whom nontraditional nominees (i.e., white women, non-white women, and non-white men) comprised a majority of all those he appointed as federal appellate court judges. Specifically, nearly 70% of President Obama's circuit court nominees who were confirmed by the Senate were nontraditional nominees. Consequently, the Obama presidency was the first time a majority or plurality of any President's appellate court appointees were not white men; instead, a plurality (34.5%) of President Obama's appointees to the nation's federal appellate courts were white women (compared to 30.9% of his appointees being white men).<sup><a class="FootnoteLink" href="#fn48" name="ifn48" title="Additionally, of President Obama's circuit court appointees, 25.4% were non-white men and 9.1% were non-white women.">48</a></sup></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732511"></a><a name="_Toc475947247"></a><a name="_Toc475947425"></a><a name="_Toc475947559"></a><a name="_Toc484525779"></a><a name="_Toc484527213"></a><a name="_Toc484601781"></a><a name="_Toc485299828"></a><a name="_Toc485649425"></a><a name="_Toc485741687"></a><a name="_Toc487465642"></a><a name="_Toc487470131"></a><a name="_Toc487470193"></a><a name="_Toc487470255"></a><a name="_Toc487470332"></a><a name="_Toc487471730"></a><a name="_Toc489267239"></a><a name="_Toc489267301"></a><a name="_Toc489345253"></a><a name="_Toc489353524"></a><a name="_Toc489455239"></a>Current Age</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average age, as of June 1, 2017, of active U.S. circuit court judges is 64.7 years (the median age is 65.3).<sup><a class="FootnoteLink" href="#fn49" name="ifn49" title='The mean is equivalent to the arithmetic average ("mean" and "average" are used interchangeably throughout this report). The mean or average is calculated by adding a group of numbers and then dividing that value by how many numbers there are, while the median is the middle value for a particular set of numbers (i.e., half of the numbers are above the median and half of the numbers are below it). Although the average or mean is a more commonly used measure, the median is less affected by outli...'>49</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 160 active circuit court judges:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">2 (1.2%) are 40-44 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">8 (5.0%) are 45-49 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">9 (11.9%) are 50-54 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">21 (13.1%) are 55-59 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">29 (18.1%) are 60-64 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">39 (24.4%) are 65-69 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">42 (26.3%) are 70 years of age or older </li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 160 active judges, a plurality (26.3%) are 70 years or older. Combining the two age groups with the greatest number of active judges (the 65-69 and 70+ groups) reveals that 81 (or 50.7%) of all active federal appellate court judges are 65 years or older.</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484525780"></a><a name="_Toc484527214"></a><a name="_Toc484601782"></a><a name="_Toc485299829"></a><a name="_Toc485649426"></a><a name="_Toc485741688"></a><a name="_Toc487465643"></a><a name="_Toc487470132"></a><a name="_Toc487470194"></a><a name="_Toc487470256"></a><a name="_Toc487470333"></a><a name="_Toc487471731"></a><a name="_Toc489267240"></a><a name="_Toc489267302"></a><a name="_Toc489345254"></a><a name="_Toc489353525"></a><a name="_Toc489455240"></a>Age at Time of Appointment</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average age at the time appointment to the bench of active U.S. circuit court judges was 50.6 (the median age was 50.4).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 160 active circuit court judges,</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">5 (3.1%) were appointed between the ages of 35 and 39,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">26 (16.2%) were appointed between the ages of 40 and 44,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">40 (25.0%) were appointed between the ages of 45 and 49,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">54 (33.7%) were appointed between the ages of 50 and 54,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">27 (16.9%) were appointed between the ages of 55 and 59,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">7 (4.4%) were appointed between the ages of 60 and 64, and</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">1 (0.6%) was appointed between the ages of 65 and 69. </li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Altogether, 94 (or 58.7%) of all active federal appellate court judges were appointed between the ages of 45 and 54.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 20 active circuit court judges who were appointed at the youngest ages (each under the age of 44 at the time of appointment) of all 160 active judges, 16 (or 80%) were appointed by Republican Presidents—including the three youngest at the time of appointment being appointed by President Reagan.<sup><a class="FootnoteLink" href="#fn50" name="ifn50" title="The three are Judges Frank H. Easterbrook (serving on the Seventh Circuit), Edith H. Jones (Fifth Circuit), and Alex Kozinski (Ninth Circuit).">50</a></sup> In contrast, of the 20 active circuit court judges who were appointed at the oldest ages (each over the age of 57 at the time of appointment), 15 (or 75%) were appointed by Democratic Presidents.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average and median difference, however, in the age at the time of appointment between Democratic and Republican appointees is relatively smaller among the entire group of 160 active circuit court judges. For Democratic appointees, the average age at the time of appointment was 51.8 years (with a median age of 50.8 years). For Republican appointees, the average age at the time of appointment was 49.0 years (with a median age of 49.6 years).</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475947248"></a><a name="_Toc475947426"></a><a name="_Toc475947560"></a><a name="_Toc484525781"></a><a name="_Toc484527215"></a><a name="_Toc484601783"></a><a name="_Toc485299830"></a><a name="_Toc485649427"></a><a name="_Toc485741689"></a><a name="_Toc487465644"></a><a name="_Toc487470133"></a><a name="_Toc487470195"></a><a name="_Toc487470257"></a><a name="_Toc487470334"></a><a name="_Toc487471732"></a><a name="_Toc489267241"></a><a name="_Toc489267303"></a><a name="_Toc489345255"></a><a name="_Toc489353526"></a><a name="_Toc489455241"></a>Length of Service</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The length of service for each active judge is calculated as the number of years from when the judge received his or her commission to June 1, 2017 (which, for the purposes of this report, is the cut-off date used for this calculation). So, for example, the length of service for Judge Gerald B. Tjoflat (the longest-serving circuit court judge) is calculated as 41.6 years (the period of time from November 21, 1975, when Judge Tjoflat received his commission after his confirmation by the Senate, to June 1, 2017).<sup><a class="FootnoteLink" href="#fn51" name="ifn51" title="Prior to his appointment as a circuit court judge, Judge Tjoflat served as a U.S. district court judge for the Middle District of Florida. That service is not included in the length of service calculation (which is based on an individual's service as a particular type of judge, i.e., an appellate court judge, and not on an individual's entire federal judicial service). Note that Judge Tjoflat was initially appointed to the Fifth Circuit (prior to the creation of the Eleventh Circuit) but was r...">51</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average length of service of active U.S. circuit court judges is 14.1 years (while the median, represented by the reference line in <strong><a class="InternalLink" href="#_Ref489345713"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 7</strong><strong></strong>, is 12.9 years).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As expected, and as shown by the figure, there is a positive relationship between a judge's current age and the length of time he or she has served as a judge. <strong><a class="InternalLink" href="#_Ref489345739"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 7</strong><strong></strong> also shows the clustering of each President's cohort of appointed circuit court nominees by length of service and current age.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Overall, of 160 active circuit court judges as of June 1, 2017, President Obama appointed a plurality (33.0%) of circuit court judges with a median length of service of 5.0 years and a median age of 56.9 years, followed by Presidents G.W. Bush (29.4% of active judges with a median length of service of 12.9 years and median age of 64.4 years); Clinton (22.5% of active judges with a median length of service of 19.4 years and a median age of 69.2 years; Reagan (7.5% of active judges with a median length of service of 32.4 years and a median age of 78.5 years); and G.H.W. Bush (5.6% of active judges with a median length of service of 25.5 years and a median age of 76.2 years). The remaining judges were appointed by Presidents Ford, Carter, and Trump (each with one).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465624"></a><a name="_Toc487470111"></a><a name="_Toc487470173"></a><a name="_Toc487470235"></a><a name="_Toc487470312"></a><a name="_Toc487471710"></a><a name="_Toc489267219"></a><a name="_Ref489345713"></a><a name="_Ref489345739"></a><a name="_Toc489267281"></a><a name="_Toc489345233"></a><a name="_Toc489353504"></a><a name="_Toc489455219"></a>Figure 7. Active U.S. Circuit Court Judges by Current Age and Years of Service</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image9.png" class="Figure" src="R43426_files/6.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the relationship between the current age and length of service of active U.S. circuit court judges. It also identifies the appointing President of judges currently serving on the bench.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732512"></a><a name="_Toc475947249"></a><a name="_Toc475947427"></a><a name="_Toc475947561"></a><a name="_Toc484525782"></a><a name="_Toc484527216"></a><a name="_Toc484601784"></a><a name="_Toc485299831"></a><a name="_Toc485649428"></a><a name="_Toc485741690"></a><a name="_Toc487465645"></a><a name="_Toc487470134"></a><a name="_Toc487470196"></a><a name="_Toc487470258"></a><a name="_Toc487470335"></a><a name="_Toc487471733"></a><a name="_Toc489267242"></a><a name="_Toc489267304"></a><a name="_Toc489345256"></a><a name="_Toc489353527"></a><a name="_Toc489455242"></a>Occupation at Time of Appointment</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section provides data related to the occupation or professional background of active U.S. circuit court judges at the time of their appointment to the bench.<sup><a class="FootnoteLink" href="#fn52" name="ifn52" title="Consequently, it does not provide a full record of a nominee's professional positions or experiences prior to being appointed as a circuit court judge (and most nominees held multiple positions over the course of their professional careers prior to being appointed). It also does not provide information as to the length of time a nominee held a particular position or was engaged in a particular profession immediately prior to being appointed.">52</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As shown by <strong><a class="InternalLink" href="#_Ref489345768"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 8</strong><strong></strong>, most active U.S. circuit court judges were either serving as U.S. district court judges or working as attorneys in private practice immediately prior to being appointed to the bench (each accounting for 26.9% of active judges). Altogether, 53.8% of all active circuit court judges were either serving as district court judges or attorneys in private practice immediately prior to being appointed to the bench.<sup><a class="FootnoteLink" href="#fn53" name="ifn53" title="The lack of a nominee's experience in a traditional legal occupation (such as an attorney in private practice) has, in some cases, led some Senators to oppose the nominee's nomination. For example, J. Harvie Wilkinson III was nominated by President Reagan to the Fourth Circuit on January 30, 1984. At the time, Senator Edward M. Kennedy stated, during the debate to invoke cloture on the nomination, that the nominee was &quot;the least qualified nominee ever submitted for an appellate court vacancy.&quot;...">53</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc489267220"></a><a name="_Ref489345768"></a><a name="_Ref489345889"></a><a name="_Toc489267282"></a><a name="_Toc489345234"></a><a name="_Toc489353505"></a><a name="_Toc489455220"></a>Figure 8. Occupation or Position of Active U.S. Circuit Court Judges at Time of Appointment</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image10.png" class="Figure" src="R43426_files/7.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the percentage of active U.S. circuit court judges who were engaged in a particular occupation or held a particular position immediately prior to being nominated and appointed to the bench. The summary percentages report the percentage of active U.S. circuit court judges who were serving as a judge (at the federal or state level); were serving in the executive or legislative branch (federal or state); and the overall percentage of judges who were serving in government (federal or state, any branch).</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The third most common occupation or position immediately prior to appointment was working as an official or staff member in the executive branch of the federal government. These positions include several types of positions with the U.S. Department of Justice (e.g., U.S. attorney; assistant U.S. attorney; assistant attorney general) as well as positions in other executive branch departments or agencies (e.g., deputy general counsel in the U.S. Department of Homeland Security; deputy general counsel in the U.S. Patent and Trademark Office).<sup><a class="FootnoteLink" href="#fn54" name="ifn54" title='Some organizations have called for broadening the professional diversity of judges serving on the federal bench. The Alliance for Justice, for example, has called upon the President to nominate individuals with experience working as attorneys for public interest organizations. Alliance for Justice, "Broadening the Bench: Professional Diversity and Judicial Nominations," February 6, 2014, available at http://www.afj.org/wp-content/uploads/2014/02/prof-diversity-report-3.2.2014-FINAL-Upda...'>54</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref489345889"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 8</strong><strong></strong> also provides summary statistics taking into account whether active circuit court judges, immediately prior to being appointed to the bench, were serving as judges (either at the federal or state level)<sup><a class="FootnoteLink" href="#fn55" name="ifn55" title="This includes individuals who, immediately prior to being appointed as U.S. circuit court judges, had been working as U.S. district court judges; U.S. magistrate judges; other types of federal judges (e.g., bankruptcy judges); and state or local judges.">55</a></sup> or in the executive or legislative branch of government (federal or state level). Nearly half of active U.S. circuit court judges (49.4%) were serving as a federal or state judge, while 13.7% were serving as an official or staff in the executive or legislative branch at the federal or state level. Altogether, 63.1% of active U.S. circuit court judges were serving in either federal or state government immediately prior to being appointed to the bench.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732513"></a><a name="_Toc475947250"></a><a name="_Toc475947428"></a><a name="_Toc475947562"></a><a name="_Toc484525783"></a><a name="_Toc484527217"></a><a name="_Toc484601785"></a><a name="_Toc485299832"></a><a name="_Toc485649429"></a><a name="_Toc485741691"></a><a name="_Toc487465646"></a><a name="_Toc487470135"></a><a name="_Toc487470197"></a><a name="_Toc487470259"></a><a name="_Toc487470336"></a><a name="_Toc487471734"></a><a name="_Toc489267243"></a><a name="_Toc489267305"></a><a name="_Toc489345257"></a><a name="_Toc489353528"></a><a name="_Toc489455243"></a>U.S. District Court Judges</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section provides statistics and information related to select demographic characteristics and professional experiences of active U.S. district court judges.<sup><a class="FootnoteLink" href="#fn56" name="ifn56" title='For the purposes of this report, the term "judicial district" is used interchangeably with "U.S. district court"—but note that, within each judicial district, a U.S. district court may have several locations where judges appointed to the district court sit to hear cases. For example, in the Central District of California (i.e., referred to as a "U.S. district court" in this report), judges hear cases in three locations—Los Angeles, Riverside, and Santa Ana.'>56</a></sup></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484601786"></a><a name="_Toc485299833"></a><a name="_Toc485649430"></a><a name="_Toc485741692"></a><a name="_Toc487465647"></a><a name="_Toc487470136"></a><a name="_Toc487470198"></a><a name="_Toc487470260"></a><a name="_Toc487470337"></a><a name="_Toc487471735"></a><a name="_Toc489267244"></a><a name="_Toc489267306"></a><a name="_Toc489345258"></a><a name="_Toc489353529"></a><a name="_Toc489455244"></a>Gender</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, a total of 194 women were serving as U.S. district court judges,<sup><a class="FootnoteLink" href="#fn57" name="ifn57" title="Of the 194 active female district court judges serving on June 1, 2017, the greatest number were appointed by President Obama (108, or 56%, of 194 judges)—followed by Presidents G.W. Bush (49 of 194); Clinton (27); G.H.W. Bush (7); and Reagan and Carter, each with one a piece.">57</a></sup> representing 34% of all active district court judges (men comprised 66%).<sup><a class="FootnoteLink" href="#fn58" name="ifn58" title="When taking the 103 vacancies that existed on June 1, 2017, into account, women were appointed to 29% of the 673 U.S. district court judgeships currently authorized by Congress.">58</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were active female judges serving on 80, or 88%, of the nation's 91 U.S. district courts,<sup><a class="FootnoteLink" href="#fn59" name="ifn59" title="As of June 1, 2017, there were no active female judges serving on 11 U.S. district courts. These include the Middle District of Alabama (3 authorized judgeships); Delaware (4 authorized judgeships); Idaho (2 authorized judgeships); Western District of Kentucky (4 authorized judgeships); Southern District of Mississippi (6 authorized judgeships); Western District of North Carolina (5 authorized judgeships); North Dakota (2 authorized judgeships); Eastern District of Oklahoma (1 authorized judge...">59</a></sup> with the greatest number of women serving as judges for the Southern District of New York (10, or 38%, of 26 active judges) and the Eastern District of New York (8, or 73%, of 11 active judges), and a single woman serving as an active judge on 37 U.S. district courts (representing 29% of the 129 active judges serving on the 37 district courts).<sup><a class="FootnoteLink" href="#fn60" name="ifn60" title="Overall, there is more than one woman serving as an active judge on 43, or 54%, of the 80 U.S. district courts with female judges. Note that, just as the number of authorized judgeships varies across U.S. circuit courts, the number of authorized judgeships also varies across U.S. district courts (ranging from a maximum of 28 authorized judgeships for the Central District of California to a minimum of 1 authorized judgeship for the Eastern District of Oklahoma). Given the relatively greater num...">60</a></sup> </p>
+<p class="Figure" style="padding-left:-0.5pt;padding-right:-0.5pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487470113"></a><a name="_Toc487470175"></a><a name="_Toc487470237"></a><a name="_Toc487470314"></a><a name="_Toc487471712"></a><a name="_Toc489267221"></a><a name="_Ref489345904"></a><a name="_Ref489345954"></a><a name="_Ref489347491"></a><a name="_Toc489267283"></a><a name="_Toc489345235"></a><a name="_Toc489353506"></a><a name="_Toc489455221"></a>Figure 9. Number of Female U.S. District Court Judges, 1977-2017</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image11.png" class="Figure" src="R43426_files/8.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows, by calendar year, the number of active female U.S. district court judges from 1977 to 2017 (as of June 1). During this period, the all-time high of 219 female judges occurred in 2014.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref489345904"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 9</strong><strong></strong> shows the number of active female U.S. district court judges serving on the bench during each calendar year from 1977 to 2017.<sup><a class="FootnoteLink" href="#fn61" name="ifn61" title="The numbers reported in Figure 9 for each calendar year represent the number of women who served as active judges for either all or just part of a particular year (and does not necessarily mean that all of the women serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any women retired, resigned, took senior status, or died while in office during the calendar year prior to the appointment of any new...">61</a></sup> Overall, during this period, the number of female district court judges increased from 5 to 194.<sup><a class="FootnoteLink" href="#fn62" name="ifn62" title="The first female U.S. district court judge, Judge Burnita Shelton Matthews, was appointed to the U.S. District Court for the District of Columbia by President Truman in 1949.">62</a></sup> The number of female district court judges serving, thus far, in 2017 (194 judges) is lower than the all-time high number of female judges (219) that were serving in 2014 (also shown in <strong><a class="InternalLink" href="#_Ref489345954"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 9</strong><strong></strong>), during the sixth year of the Obama presidency.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484601787"></a><a name="_Toc485299834"></a><a name="_Toc485649431"></a><a name="_Toc485741693"></a><a name="_Toc487465648"></a><a name="_Toc487470137"></a><a name="_Toc487470199"></a><a name="_Toc487470261"></a><a name="_Toc487470338"></a><a name="_Toc487471736"></a><a name="_Toc489267245"></a><a name="_Toc489267307"></a><a name="_Toc489345259"></a><a name="_Toc489353530"></a><a name="_Toc489455245"></a>Race<sup><a class="FootnoteLink" href="#fn63" name="ifn63" title='The racial categories used in this report "generally reflect a social definition of race recognized in this country and [are] not an attempt" by CRS "to define race biologically, anthropologically, or genetically." See http://www.census.gov/population/race . For the purposes of this report, the Hispanic category is treated as a non-white category. Note, though, that individuals who identify as Hispanic or Latino may be of any race. Ibid.'>63</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 570 active U.S. district court judges serving on June 1, 2017, 406 (71%) were white, 81 (14%) were African American,<sup><a class="FootnoteLink" href="#fn64" name="ifn64" title="Of the 81 active African American district court judges serving on June 1, 2017, the greatest number were appointed by President Obama (49, or 60%, of 81 judges)—followed b y Presidents Clinton (16 of 81) , G.W. Bush (14), and G.H.W. Bush and Reagan, with 1 apiece.">64</a></sup> 58 (10%) were Hispanic,<sup><a class="FootnoteLink" href="#fn65" name="ifn65" title="Of the 58 active Hispanic district court judges serving on June 1, 2017, the greatest number were appointed by President G.W. Bush (25, or 43%, of 58 judges)—followed by Presidents Obama (24 of 58); Clinton (5); and Johnson, Carter, G.H.W. Bush, and Reagan, with 1 apiece.">65</a></sup> 16 (3%) were Asian American,<sup><a class="FootnoteLink" href="#fn66" name="ifn66" title="Of the 16 active Asian American district court judges serving on June 1, 2017, the greatest number were appointed by President Obama (13, or 81%, of 16 judges)—followed by President G.W. Bush (3 of 16).">66</a></sup> 1 (0.2%) was American Indian,<sup><a class="FootnoteLink" href="#fn67" name="ifn67" title="President Obama appointed the sole active American Indian U.S. district court judge currently serving on the bench.">67</a></sup> and 8 (1.4%) were multiracial.<sup><a class="FootnoteLink" href="#fn68" name="ifn68" title="President Obama appointed each of the eight active multiracial U.S. district court judges.">68</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As shown by <strong><a class="InternalLink" href="#_Ref489346019"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 10</strong><strong></strong>, as of June 1, 2017, there were African American judges serving on 44, or 48%, of the nation's 91 U.S. district courts; Hispanic judges serving on 24 (26%) of the courts; and Asian American judges serving on 12 (13%) of the courts.<sup><a class="FootnoteLink" href="#fn69" name="ifn69" title="The sole American Indian district court judge was appointed to the U.S. district court for Arizona. The 8 active multiracial district court judges were appointed to 7 (8%) of the nation's 91 district courts (more than one multiracial judge is currently serving on the U.S. District Court for the Southern District of New York).">69</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, there were 7 U.S. district courts with at least one active judge from each of the three groups (i.e., there was as at least one active African American, Hispanic, and Asian American judge serving on the court): the Northern District of California; Eastern District of California; Southern District of California; Northern District of Illinois; District of Nevada; Eastern District of New York; and Southern District of New York.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, of the 44 district courts with active African American judges, 21 (48%) had more than one active African American judge (with the greatest number serving on U.S. district courts for the District of Columbia, Eastern District of Michigan, Eastern District of Missouri, and Southern District of New York, each with 4 judges). </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Each of the remaining 23 district courts had a single active African American judge. As calculated previously by CRS,<sup><a class="FootnoteLink" href="#fn70" name="ifn70" title="See CRS Insight, Appointment of African American U.S. Circuit and District Court Judges: Historical Overview and Current Data , by Barry J. McMillion (available to congressional clients from the author upon request).">70</a></sup> of the 10 judicial districts with the greatest percentage of population that is African American (each with an African American population that is over 33%), there are no African Americans currently serving as active U.S. district court judges in 4 of the districts: the Southern District of Alabama; Middle District of Alabama; Southern District of Georgia; and the Western District of Louisiana.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, of the 24 district courts with active Hispanic judges, 13 (54%) had more than one active Hispanic judge (with the greatest number serving on U.S. district courts for the Southern District of Texas and Western District of Texas, each with 7 judges). Altogether, 40 (69%) of the 58 active Hispanic judges were serving, as of June 1, 2017, on U.S. district courts in California (10 judges), Florida (6), New Mexico (4), Texas (14), or Puerto Rico (6).<sup><a class="FootnoteLink" href="#fn71" name="ifn71" title="Two of the five states with the largest percentage of the population that is Hispanic (according to census data) each have a single active Hispanic U.S. district court judge. Specifically, in Arizona (a state with a population that is 31% Hispanic), 1 of 11 active district court judges is Hispanic (and there are currently 2 vacancies). In Nevada (a state with a population that is 28% Hispanic), one of six active district court judges is Hispanic (and there is currently one vacancy).">71</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465626"></a><a name="_Toc487470114"></a><a name="_Toc487470176"></a><a name="_Toc487470238"></a><a name="_Toc487470315"></a><a name="_Toc487471713"></a><a name="_Toc489267222"></a><a name="_Ref489346019"></a><a name="_Toc489267284"></a><a name="_Toc489345236"></a><a name="_Toc489353507"></a><a name="_Toc489455222"></a>Figure 10. Active African American, Hispanic, and Asian American U.S. District Court Judges by Judicial District</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image12.png" class="Figure" src="R43426_files/9.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the judicial districts (shaded in darker color) where active African American, Hispanic, and Asian American district court judges are serving on the bench.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As of June 1, 2017, of the 12 district courts with active Asian American judges, 4 (33%) had more than one active Asian American judge (with the greatest number serving on U.S. district courts for the Northern District of California and Northern District of Illinois, each with 3 judges). Altogether, 12 (75%) of the 16 active Asian American judges were serving, as of June 1, 2017, on U.S. district courts in California (6 judges), Illinois (3), or New York (3).<sup><a class="FootnoteLink" href="#fn72" name="ifn72" title="Hawaii, the state with the largest percentage of its population that is Asian American (roughly 37% according to census data), has one of three active U.S. district court judges that are Asian American (with one vacancy). New Jersey, the state with the third largest percentage of its population that is Asian American (approximately 9.5% according to census data), has no Asian American judges among the state's 14 active U.S. district court judges (there are currently 3 vacancies).">72</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref489346187"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 11</strong><strong></strong> shows the number of active African American, Hispanic, and Asian American U.S. district court judges serving on the bench during each calendar year from 1977 to 2017.<sup><a class="FootnoteLink" href="#fn73" name="ifn73" title="The numbers reported in Figure 11 for each calendar year represent the number of African American, Hispanic, or Asian American individuals who served as active judges for either all or part of a particular year (and does not necessarily mean that all of the individuals serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any individuals retired, resigned, took senior status, or died while in office a...">73</a></sup> Overall, during this period, the number of African American district court judges increased from 16 to 85;<sup><a class="FootnoteLink" href="#fn74" name="ifn74" title="The first African American U.S. district court judge, Judge James B. Parsons, was appointed to the U.S. District Court for the Northern District of Illinois by President Kennedy in 1961. The first female African American U.S. district court judge, Judge Constance Baker Motley, was appointed to the U.S. District Court for the Southern District of New York by President Johnson in 1966.">74</a></sup> the number of Hispanic district court judges increased from 5 to 64;<sup><a class="FootnoteLink" href="#fn75" name="ifn75" title="The first Hispanic U.S. district court judge, Judge Reynaldo G. Garza, was appointed to the U.S. District Court for the Southern District of Texas by President Kennedy in 1961. The first female Hispanic U.S. district court judge, Judge Carmen C. Cerezo, was appointed to the U.S. District Court for the District of Puerto Rico by President Carter in 1980.">75</a></sup> and the number of Asian American district court judges increased from 3 to 20.<sup><a class="FootnoteLink" href="#fn76" name="ifn76" title="The first Asian American U.S. district court judge, Judge Dick Yin Wong, was appointed to the U.S. District Court for the District of Hawaii by President Ford in 1975. The first female Asian American U.S. district court judge, Judge Susan Oki Mollway, was appointed to the U.S. District Court for the District of Hawaii by President Clinton in 1998.">76</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487470115"></a><a name="_Toc487470177"></a><a name="_Toc487470239"></a><a name="_Toc487470316"></a><a name="_Toc487471714"></a><a name="_Toc489267223"></a><a name="_Ref489346187"></a><a name="_Ref489346298"></a><a name="_Ref489347530"></a><a name="_Toc489267285"></a><a name="_Toc489345237"></a><a name="_Toc489353508"></a><a name="_Toc489455223"></a>Figure 11. African American, Hispanic, and Asian American U.S. District Court Judges, 1977-2017</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image13.png" class="Figure" src="R43426_files/10.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows, by calendar year, the number of active African American, Hispanic, and Asian American district court judges from 1977 to 2017 (as of June 1). During this period, the all-time high of 94 African American judges occurred in 2014; the all-time high of 67 Hispanic judges occurred in 2016; and the all-time high of 22 Asian American judges occurred in 2014 and 2015.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The current number of active African American district court judges, 85, is lower than the all-time high number of African American judges (94) that were serving in 2014 (also shown in <strong><a class="InternalLink" href="#_Ref489346298"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 11</strong><strong></strong>), during the sixth year of the Obama presidency.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The current number of active Hispanic circuit court judges, 64, is lower than the all-time high number of Hispanic judges (67) that were serving in 2016, during the eighth year of the Obama presidency.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The current number of active Asian American district court judges, 20, is lower than the all-time high number of Asian American judges (22) that were serving in 2014 and 2015, during the sixth and seventh years of the Obama presidency.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732517"></a><a name="_Toc475947254"></a><a name="_Toc475947432"></a><a name="_Toc475947566"></a><a name="_Toc484525784"></a><a name="_Toc484527218"></a><a name="_Toc484601788"></a><a name="_Toc485299835"></a><a name="_Toc485649432"></a><a name="_Toc485741694"></a><a name="_Toc487465649"></a><a name="_Toc487470138"></a><a name="_Toc487470200"></a><a name="_Toc487470262"></a><a name="_Toc487470339"></a><a name="_Toc487471737"></a><a name="_Toc489267246"></a><a name="_Toc489267308"></a><a name="_Toc489345260"></a><a name="_Toc489353531"></a><a name="_Toc489455246"></a>Gender and Race</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section provides a percentage breakdown of the 570 active U.S. district court judges by gender and race. As shown by <strong><a class="InternalLink" href="#_Ref489346599"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 12</strong><strong></strong>, white men represent 49.3% of federal district court judges;<sup><a class="FootnoteLink" href="#fn77" name="ifn77" title="Of the 281 white men serving as active U.S. district court judges, a plurality (127, or 45%. of 281) were appointed by President G.W. Bush, followed by Presidents Obama (100 judges), Clinton (35); Reagan (11), G.H.W. Bush (7), and Ford (1).">77</a></sup> white women represent 21.9%;<sup><a class="FootnoteLink" href="#fn78" name="ifn78" title="Of the 125 white women serving as active U.S. district court judges, a majority (67, or 54%, of 125) were appointed by President Obama, followed by Presidents G.W. Bush (32 judges), Clinton (19); G.H.W. Bush (6), and Reagan (1).">78</a></sup> African American men represent 8.1%;<sup><a class="FootnoteLink" href="#fn79" name="ifn79" title="Of the 46 African American men serving as active U.S. district court judges, a majority (27, or 59%, of 46) were appointed by Obama, followed by Presidents G.W. Bush and Clinton (9 judge apiece) and Reagan (1).">79</a></sup> African American women represent 6.1%;<sup><a class="FootnoteLink" href="#fn80" name="ifn80" title="Of the 35 African Americans serving as active U.S. district court judges, a majority (22, or 63%, of 35) were appointed by President Obama, followed by Presidents Clinton (7 judges), G.W. Bush (5), and G.H.W. Bush (1).">80</a></sup> Hispanic men represent 6.5%;<sup><a class="FootnoteLink" href="#fn81" name="ifn81" title="Of the 37 Hispanic men serving as active U.S. district court judges, a plurality (16, or 43%, of 37) were appointed by President Obama, followed by Presidents G.W. Bush (14 judges), Clinton (4), and G.H.W. Bush, Reagan, and Johnson (each with 1 judge).">81</a></sup> Hispanic women represent 3.7%;<sup><a class="FootnoteLink" href="#fn82" name="ifn82" title="Of the 21 Hispanic women serving as active U.S. district court judges, a majority (11, or 52%, of 21) were appointed by President G.W. Bush, followed by Presidents Obama (8 judges) and Clinton and Carter, each with 1 judge apiece.">82</a></sup> Asian American men represent 1.6%;<sup><a class="FootnoteLink" href="#fn83" name="ifn83" title="Of the 9 Asian American men serving as active U.S. district court judges, a majority (7, or 78%, of 9) were appointed by President Obama, followed by President G.W. Bush (2 judges).">83</a></sup> and Asian American women represent 1.2%.<sup><a class="FootnoteLink" href="#fn84" name="ifn84" title="Of the 7 Asian American women serving as active U.S. district court judges, a majority (6, or 86%, of 7) were appointed by President Obama, followed by President G.W. Bush (1 judge).">84</a></sup> Additionally, there is one American Indian female U.S. district court judge and eight multiracial district court judges (four men and four women).<sup><a class="FootnoteLink" href="#fn85" name="ifn85" title="President Obama appointed the sole American Indian woman serving as an active U.S. district court judge, as well as each of the eight multiracial active district court judges (4 men and 4 women).">85</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465627"></a><a name="_Toc487470116"></a><a name="_Toc487470178"></a><a name="_Toc487470240"></a><a name="_Toc487470317"></a><a name="_Toc487471715"></a><a name="_Toc489267224"></a><a name="_Ref489346599"></a><a name="_Toc489267286"></a><a name="_Toc489345238"></a><a name="_Toc489353509"></a><a name="_Toc489455224"></a>Figure 12. Active U.S. District Court Judges by Gender and Race</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image14.png" class="Figure" src="R43426_files/11.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the percentage of active U.S. district court judges by gender and race. The percentages reported in the figure might not add to 100 due to rounding. The white racial category refers to non-Hispanic white judges.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484601789"></a><a name="_Toc485299836"></a><a name="_Toc485649433"></a><a name="_Toc485741695"></a><a name="_Toc487465650"></a><a name="_Toc487470139"></a><a name="_Toc487470201"></a><a name="_Toc487470263"></a><a name="_Toc487470340"></a><a name="_Toc487471738"></a><a name="_Toc489267247"></a><a name="_Toc489267309"></a><a name="_Toc489345261"></a><a name="_Toc489353532"></a><a name="_Toc489455247"></a>Nontraditional Judges</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As discussed above, "nontraditional" judges are those belonging to certain demographic groups from which individuals, historically, were not often, if ever, selected for federal judgeships. Consequently, this group includes white women, non-white women, and non-white men. So, for example, of the 247 white women to ever serve as U.S. district court judges, 242 (or 98%) were appointed to the bench between 1977 and 2016 (i.e., 5 were appointed prior to 1977). Of the 93 non-white women to ever serve as a district court judge, 92 (or 99%) were appointed to the bench at some point between 1977 and 2016. And of the 240 non-white men to ever serve as a district court judge, 213 (or 89%) were appointed to the bench between 1977 and 2016. In contrast, of the 2,334 white men to ever serve as U.S. district court judges, 928 (or 40%) were appointed to the bench between 1977 and 2016.<sup><a class="FootnoteLink" href="#fn86" name="ifn86" title="As discussed in the section providing these statistics for U.S. circuit court judges, the demographic changes among U.S. district court judges reflects not only the priority that a particular President places on appointing women and persons of colors as federal judges but also changing demographics of law school graduates and, consequently, licensed attorneys (which affects the pool of qualified individuals from which a President can select potential nominees).">86</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As with circuit court appointees during the Obama presidency, nontraditional judges for the first time in judicial history comprised over 50% of active federal district court judges. As of June 1, 2017, this remains the case among active U.S. district court judges—specifically, 289, or 51%, of 570 active U.S. district court judges are white women, non-white women, or non-white men.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The change in the gender and racial composition of those serving as U.S. district court judges is due, in part, to the effort by President Obama and many Senators to select and support nontraditional nominees for vacant judgeships. So, for example, as shown by <strong><a class="InternalLink" href="#_Ref489346727"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 13</strong><strong></strong>, President Obama's nontraditional district court appointees represent a larger percentage of all active nontraditional district court judges on the bench (56.1%) than do his appointees among all active district court judges (46.0%).</p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465628"></a><a name="_Toc487470117"></a><a name="_Toc487470179"></a><a name="_Toc487470241"></a><a name="_Toc487470318"></a><a name="_Toc487471716"></a><a name="_Toc489267225"></a><a name="_Ref489346727"></a><a name="_Toc489267287"></a><a name="_Toc489345239"></a><a name="_Toc489353510"></a><a name="_Toc489455225"></a>Figure 13. Percentage of All Active and Nontraditional U.S. District Court Judges Appointed by President Obama Compared to Other Presidents</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image15.png" class="Figure" src="R43426_files/12.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the percentage of all active U.S. district court judges appointed by President Obama (compared to other Presidents), as well as the percentage of all active "nontraditional" U.S. district court judges appointed by President Obama (compared to other Presidents).</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The change in the gender and racial composition of those serving as district court judges is further explained by <strong><a class="InternalLink" href="#_Ref489346746"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 14</strong><strong></strong>—which shows, across presidencies, the percentage breakdown across each of the four groups for <em>all </em>district court judges appointed by each President (i.e., the percentages reflect all of a President's appointees and not just those individuals who are currently serving as active judges).<sup><a class="FootnoteLink" href="#fn87" name="ifn87" title="The percentages reported in Figure 14 do not include a President's nominees who were not confirmed by the Senate.">87</a></sup> So, for example, of all the district court judges appointed by President Carter, 67% were white men; 11% were white women; 19% were non-white men; and 3% were non-white women.<sup><a class="FootnoteLink" href="#fn88" name="ifn88" title="As discussed in the section providing these statistics for U.S. circuit court judges, President Carter's judicial appointments were notable because it was the first time a President emphasized gender and racial diversity in the judicial selection and appointment process. Overall, 33% (or 1 in 3) of President Carter's appointees were &quot;non-traditional&quot; compared to 5% of all appointees from the Truman through the Ford presidencies. During the Carter presidency, the number of white female distric...">88</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Notably, as shown by the figure (and as with his circuit court appointees), President Obama was the first President for whom nontraditional nominees (i.e., white women, non-white women, and non-white men) comprised a majority of all those he appointed as U.S. district court judges. Specifically, 62% of President Obama's district court nominees who were confirmed by the Senate were nontraditional nominees. While a plurality of President Obama's district court appointees were white men (38.1%), a greater percentage of his district court appointees were white women, non-white women, and non-white men (25.4%, 15.7%, and 20.9%, respectively) than any of his predecessors.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Another notable change during the Obama presidency was the increase in the number of non-white women who were appointed as district court judges. While this group represented the smallest percentage (15.7%) of the four groups (i.e., white men, white women, non-white men, and non-white women) appointed by President Obama, he nonetheless appointed 42 (or 45%) of the 93 non-white women to ever serve as U.S. district court judges. Among Asian American women specifically, President Obama appointed 7 (78%) of 9 to ever serve as federal district court judges. He also appointed each of the four multiracial women to ever serve as district court judges.</p>
+<p class="Figure" style="padding-left:-0.25pt;padding-right:-0.25pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465629"></a><a name="_Toc487470118"></a><a name="_Toc487470180"></a><a name="_Toc487470242"></a><a name="_Toc487470319"></a><a name="_Toc487471717"></a><a name="_Toc489267226"></a><a name="_Ref489346746"></a><a name="_Ref489347577"></a><a name="_Toc489267288"></a><a name="_Toc489345240"></a><a name="_Toc489353511"></a><a name="_Toc489455226"></a>Figure 14. Overall Percentage of President's U.S. District Court Appointees Who Were Nontraditional Appointees (i.e., Percentage Who Were White Women, Non-White Women, or Non-White Men)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image16.png" class="Figure" src="R43426_files/13.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows, by presidency, the percentage of all U.S. district court appointees who were white men, white women, non-white men, and non-white women. The percentages reported in the figure show the overall percentage of a President's district court appointees who were "nontraditional," i.e., who were white women, non-white men, or non-white women.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732518"></a><a name="_Toc475947255"></a><a name="_Toc475947433"></a><a name="_Toc475947567"></a><a name="_Toc484525785"></a><a name="_Toc484527219"></a><a name="_Toc484601790"></a><a name="_Toc485299837"></a><a name="_Toc485649434"></a><a name="_Toc485741696"></a><a name="_Toc487465651"></a><a name="_Toc487470140"></a><a name="_Toc487470202"></a><a name="_Toc487470264"></a><a name="_Toc487470341"></a><a name="_Toc487471739"></a><a name="_Toc489267248"></a><a name="_Toc489267310"></a><a name="_Toc489345262"></a><a name="_Toc489353533"></a><a name="_Toc489455248"></a>Current Age</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average age, as of June 1, 2017, of active U.S. district court judges is 60.8 years (the median age is 61.3).<sup><a class="FootnoteLink" href="#fn89" name="ifn89" title='The mean is equivalent to the arithmetic average ("mean" and "average" are used interchangeably throughout this report). The mean or average is calculated by adding a group of numbers and then dividing that value by how many numbers there are, while the median is the middle value for a particular set of numbers (i.e., half of the numbers are above the median and half of the numbers are below it). Although the average or mean is a more commonly used measure, the median is less affected by outli...'>89</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 570 active district court judges:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">8 (1.4%) are 40-44 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">44 (7.7%) are 45-49 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">96 (16.8%) are 50-54 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">100 (17.5%) are 55-59 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">168 (29.5%) are 60-64 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">101 (17.7%) are 65-69 years old</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">53 (9.3%) are 70 years of age or older</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 570 active judges, a plurality (29.5%) are 60-64 years old. Combining the two age groups with the greatest number of active judges (the 60-64 and 65-69 age groups) reveals that 269 (or 47.2%) of all active federal district court judges are between the ages of 60 and 69.</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc484525786"></a><a name="_Toc484527220"></a><a name="_Toc484601791"></a><a name="_Toc485299838"></a><a name="_Toc485649435"></a><a name="_Toc485741697"></a><a name="_Toc487465652"></a><a name="_Toc487470141"></a><a name="_Toc487470203"></a><a name="_Toc487470265"></a><a name="_Toc487470342"></a><a name="_Toc487471740"></a><a name="_Toc489267249"></a><a name="_Toc489267311"></a><a name="_Toc489345263"></a><a name="_Toc489353534"></a><a name="_Toc489455249"></a>Age at Time of Appointment</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average age at the time appointment to the bench of active U.S. district court judges was 50.0 (the median age was 49.8).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 570 active district court judges:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">2 (0.3%) were appointed under the age of 35</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">20 (3.5%) were appointed between the ages of 35 and 39</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">108 (18.9%) were appointed between the ages of 40 and 44</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">163 (28.6%) were appointed between the ages of 45 and 49</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">147 (25.8%) were appointed between the ages of 50 and 54</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">93 (16.3%) were appointed between the ages of 55 and 59</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">36 (6.3%) were appointed between the ages of 60 and 64</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">1 (0.2%) was appointed between the ages of 65 and 69 </li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Altogether, 310 (or 54.4%) of all active federal district court judges were appointed between the ages of 45 and 54.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the 20 active district court judges who were appointed at the youngest ages (each under the age of 40 at the time of appointment) of all 570 active judges,<sup><a class="FootnoteLink" href="#fn90" name="ifn90" title="Note that these 20 judges are a subset of the 22 active judges who were appointed at age 39 or younger.">90</a></sup> 13 (or 65%) were appointed by Republican Presidents—including the two youngest at the time of appointment being appointed by President Reagan.<sup><a class="FootnoteLink" href="#fn91" name="ifn91" title="The two are Judges Sidney A. Fitzwater (serving on the Northern District of Texas) and Ricardo H. Hinojosa (serving on the Southern District of Texas).">91</a></sup> In contrast, of the 20 active circuit court judges who were appointed at the oldest ages (each over the age of 61 at the time of appointment), 13 (or 65%) were appointed by Democratic Presidents.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average and median differences, though, in the age at the time of appointment between Democratic and Republican appointees is relatively small among the entire group of 570 active district court judges. For Democratic appointees, the average age at the time of appointment was 50.7 years (with a median age of 50.3 years). For Republican appointees, the average age at the time of appointment was 49.0 years (with a median age of 49.2 years).</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475947256"></a><a name="_Toc475947434"></a><a name="_Toc475947568"></a><a name="_Toc484525787"></a><a name="_Toc484527221"></a><a name="_Toc484601792"></a><a name="_Toc485299839"></a><a name="_Toc485649436"></a><a name="_Toc485741698"></a><a name="_Toc487465653"></a><a name="_Toc487470142"></a><a name="_Toc487470204"></a><a name="_Toc487470266"></a><a name="_Toc487470343"></a><a name="_Toc487471741"></a><a name="_Toc489267250"></a><a name="_Toc489267312"></a><a name="_Toc489345264"></a><a name="_Toc489353535"></a><a name="_Toc489455250"></a>Length of Service</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The length of service for each active judge is calculated as the number of years from when the judge received his or her commission to June 1, 2017 (which, for the purposes of this report, is the cut-off date used for this calculation). So, for example, the length of service for Judge Manuel L. Real (the longest-serving district court judge) is calculated as 50.6 years (the period of time from November 3, 1966, when Judge Real received his commission after his confirmation by the Senate, to June 1, 2017).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The average length of service of active U.S. district court judges is 10.8 years (while the median, represented by the reference line in <strong><a class="InternalLink" href="#_Ref489346813"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 15</strong><strong></strong>, is 9.1 years).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As expected, and as shown by the figure, there is a positive relationship between a judge's current age and the length of time he or she has served as a judge. <strong><a class="InternalLink" href="#_Ref489454863"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 15</strong><strong></strong> also shows the clustering of each President's cohort of appointed circuit court nominees by length of service and current age.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Overall, of 570 active district court judges as of June 1, 2017, President Obama appointed a plurality (46.0%) of district court judges, with a median length of service of 4.4 years and a median age of 55.9 years, followed by Presidents G.W. Bush (35.3% of active judges, with a median length of service of 13.0 years and median age of 62.9 years); Clinton (13.2% of active judges, with a median length of service of 19.6 years and a median age of 65.4 years); G.H.W. Bush (2.6% of active judges, with a median length of service of 25.3 years and a median age of 67.0 years); and Reagan (2.5% of active judges, with a median length of service of 31.6 years and a median age of 75.8 years). The remaining judges were appointed by Presidents Carter, Ford, and Johnson (each with one judge).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc487465630"></a><a name="_Toc487470119"></a><a name="_Toc487470181"></a><a name="_Toc487470243"></a><a name="_Toc487470320"></a><a name="_Toc487471718"></a><a name="_Toc489267227"></a><a name="_Ref489346813"></a><a name="_Ref489454863"></a><a name="_Toc489267289"></a><a name="_Toc489345241"></a><a name="_Toc489353512"></a><a name="_Toc489455227"></a>Figure 15. Active U.S. District Court Judges by Current Age and Years of Service</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image17.png" class="Figure" src="R43426_files/14.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the relationship between the current age and length of service of active U.S. district court judges. It also identifies the appointing President of judges currently serving on the bench.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc475732519"></a><a name="_Toc475947257"></a><a name="_Toc475947435"></a><a name="_Toc475947569"></a><a name="_Toc484525788"></a><a name="_Toc484527222"></a><a name="_Toc484601793"></a><a name="_Toc485299840"></a><a name="_Toc485649437"></a><a name="_Toc485741699"></a><a name="_Toc487465654"></a><a name="_Toc487470143"></a><a name="_Toc487470205"></a><a name="_Toc487470267"></a><a name="_Toc487470344"></a><a name="_Toc487471742"></a><a name="_Toc489267251"></a><a name="_Toc489267313"></a><a name="_Toc489345265"></a><a name="_Toc489353536"></a><a name="_Toc489455251"></a>Occupation at Time of Appointment</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section provides data related to the occupation or professional background of active U.S. district court judges at the time of their appointment to the bench.<sup><a class="FootnoteLink" href="#fn92" name="ifn92" title="Consequently, it does not provide a full record of a nominee's professional experiences or qualifications prior to being appointed as a district court judge (and most nominees held multiple positions prior to being appointed). It also does not provide information as to the length of time a nominee held a particular position or was engaged in a particular profession immediately prior to being appointed.">92</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As shown by <strong><a class="InternalLink" href="#_Ref489346959"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 16</strong><strong></strong>, a plurality of U.S. district court judges, immediately prior to appointment, were working as attorneys in private practice (35.4% of all active judges). The second most common type of professional experience immediately prior to being appointed was serving as a state or local judge (30.5% of all active judges),<sup><a class="FootnoteLink" href="#fn93" name="ifn93" title="Examples of state or local judicial positions held by active U.S. district court judges immediately prior to appointment include Judge, Summit County [Ohio] Court of Common Pleas; Justice of the Supreme Court of Virginia; Judge, Oregon Circuit Court, Lane County; Judge, Illinois Circuit Court, Cook County; and Judge of the Superior Court of California, County of San Diego.">93</a></sup> followed by serving as a U.S. magistrate judge (14.6%).<sup><a class="FootnoteLink" href="#fn94" name="ifn94" title='U.S. magistrate judges are federal judges who are appointed through a merit selection process for renewable, eight-year terms. Additionally, "Although their precise duties may change from district to district, Magistrate Judges often conduct mediations, resolve discovery disputes, and decide a wid e variety of motions; determine whether criminal defendants will be detained or released on a bond; appoint counsel for such defendants (and, in the misdemeanor context, hold trials and sentence d...'>94</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref489347055"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 16</strong><strong></strong> also provides summary statistics taking into account whether active district court judges, immediately prior to being appointed to the bench, were serving as judges (either at the federal or state level)<sup><a class="FootnoteLink" href="#fn95" name="ifn95" title="This includes individuals who, immediately prior to being appointed as U.S. district court judges, had been working as U.S. magistrate judges; other types of federal judges (e.g., bankruptcy judges); and state or local judges.">95</a></sup> or in the executive or legislative branch of government (federal or state level). Overall, 46.1% of active district court judges were serving as a federal or state judge, while 16.5% were serving as an official or staff in the executive or legislative branch at the federal or state level. Altogether, 62.6% of active U.S. district court judges were serving in either federal or state government immediately prior to being appointed to the bench.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Toc489267228"></a><a name="_Ref489346959"></a><a name="_Ref489347055"></a><a name="_Toc489267290"></a><a name="_Toc489345242"></a><a name="_Toc489353513"></a><a name="_Toc489455228"></a>Figure 16. Occupation or Position of Active U.S. District Court Judges at Time of Appointment</p>
+<p class="FigureSubTitle">(As of June 1, 2017)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image18.png" class="Figure" src="R43426_files/15.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>Congressional Research Service</p>
+<p class="FigureNote"><strong>Notes:</strong> This figure shows the percentage of active U.S. district court judges who were engaged in a particular occupation or held a particular position immediately prior to being nominated and appointed to the bench. The summary percentages report the percentage of active U.S. district court judges who were serving as a judge (at the federal or state level); were serving in the executive or legislative branch (federal or state); and the overall percentage of judges who were serving in government (federal or state, any branch).</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+</div>
+<div class="Acknowledgments">
+<a name="contactauthors"></a><br/><a name="acknowledgments"></a>
+<p class="EndTextAcknowledgments" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The author thanks Amber Wilhelm, Graphics Specialist in the Publishing and Editorial Resources Section of CRS, for her work on the figures included in this report.</p>
+</div>
+<div class="Footnotes">
+<h1>Footnotes</h1>
+<table border="0" cellpadding="0" cellspacing="5" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn1" name="fn1">1</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In this report, the U.S. courts of appeals are frequently referred to as "circuit courts" while judges serving on such courts are referred to as "circuit court judges." Note that senior status judges (i.e., judges who on a part-time basis continue to perform the duties of his or her office—which can include hearing cases), are not considered full-time, active judges and, consequently, are not included in the statistics presented throughout the main text of report.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn2" name="fn2">2</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The demographic and background data used in this report were acquired by CRS using the <em>Biographical Directory of Federal Judges</em>, a resource provided by the Federal Judicial Center of the Administrative Office of U.S. Courts. Consequently, this section does not provide a discussion of other demographic characteristics that might nonetheless be of interest to Congress. The analysis in the report, for example, does not include the sexual orientation of circuit and district court judges. President Obama appointed the first openly gay individual to a circuit court judgeship. Todd M. Hughes was nominated by President Obama to the Federal Circuit on February 7, 2013, and confirmed by the Senate on September 24, 2013. See Juliet Eilperin, "Senate confirms Todd M. Hughes as first openly gay federal appeals judge," <span class="Emphasis">Washington Post</span>, September 24, 2013, online at <a class="ExternalLink" href="http://www.washingtonpost.com/politics/senate-confirms-todd-m-hughes-as-first-openly-gay-federal-appeals-judge/2013/09/24/c63c25fc-252b-11e3-ad0d-b7c8d2a594b9_story.html"><span class="Hyperlink">http://www.washingtonpost.com/politics/senate-confirms-todd-m-hughes-as-first-openly-gay-federal-appeals-judge/2013/09/24/c63c25fc-252b-11e3-ad0d-b7c8d2a594b9_story.html</span></a>. Deborah A. Batts was the first openly gay district court appointee. Judge Batts was nominated to the U.S. District Court for the Southern District of New York by President Clinton on January 27, 1994, and confirmed by the Senate on May 6, 1994. See <a class="ExternalLink" href="http://www.politico.com/story/2014/01/president-obama-nominates-black-lesbian-judge-102277.html"><span class="Hyperlink">http://www.politico.com/story/2014/01/president-obama-nominates-black-lesbian-judge-102277.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn3" name="fn3">3</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> "The Appeals Process," Administrative Office of U.S. Courts, available at <a class="ExternalLink" href="http://www.uscourts.gov/FederalCourts/UnderstandingtheFederalCourts/HowCourtsWork/TheAppealsProcess.aspx"><span class="Hyperlink">http://www.uscourts.gov/FederalCourts/UnderstandingtheFederalCourts/HowCourtsWork/TheAppealsProcess.aspx</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn4" name="fn4">4</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Court of appeals and district court judgeships are created, or authorized, by legislation that must be enacted by Congress. Congress last authorized the creation of new circuit court judgeships in 1990 (<a class="ExternalLink" href="http://www.congress.gov/cgi-lis/bdquery/R?d101:FLD002:@1(101+650)"><span class="Hyperlink">P.L. 101-650</span></a>, December 1, 1990). The 1990 legislation authorized 11 new circuit court judgeships, including 4 new judgeships for the Fourth Circuit, 2 each for the Third and Tenth Circuits, and 1 apiece for the Fifth, Sixth, and Eighth Circuits. Legislation enacted in 2008 transferred an existing circuit court judgeship from the D.C. Circuit to the Ninth Circuit but did not create a new judgeship (<a class="ExternalLink" href="http://www.congress.gov/cgi-lis/bdquery/R?d110:FLD002:@1(110+177)"><span class="Hyperlink">P.L. 110-177</span></a>, January 7, 2008). As for district courts, Congress last authorized new judgeships in 2002 (<a class="ExternalLink" href="http://www.congress.gov/cgi-lis/bdquery/R?d107:FLD002:@1(107+273)"><span class="Hyperlink">P.L. 107-273</span></a><span class="Hyperlink">, November 2, 2002</span>). This legislation authorized eight new permanent judgeships for district courts located in California, North Carolina, and Texas; converted four temporary judgeships to permanent ones for district courts in Illinois, New York, and Virginia; and created seven new temporary judgeships for district courts located in Alabama, Arizona, California, Florida, New Mexico, North Carolina, and Texas. Congress also extended a temporary judgeship for a district court in Ohio.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn5" name="fn5">5</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> A list of the states that comprise each of the 12 regional circuits is set forth in Section 41 of Title 28 of the U.S. Code. One additional circuit, the U.S. Court of Appeals for the Federal Circuit (which was created in its modern form in 1982), has nationwide jurisdiction and hears certain specialized legal claims related to international trade, government contracts, patents, trademarks, certain money claims against the United States government, federal personnel, veterans' benefits, and public safety officers' benefits claims. At present, there are 12 authorized judgeships for the U.S. Court of Appeals for the Federal Circuit.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn6" name="fn6">6</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In general, the number of judgeships authorized for a circuit reflects the relative population size of that judicial circuit compared to other circuits. For example, the First Circuit (comprised of Maine, Massachusetts, New Hampshire, Puerto Rico, and Rhode Island)—with 6 authorized judgeships—has a population of approximately 13.9 million. In contrast, the Ninth Circuit (comprised of California, 8 other western states, and 2 U.S. territories)—with 29 authorized judgeships—has a population of approximately 65.4 million.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn7" name="fn7">7</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The statistics provided in this report do not include the relatively rare nominations made by a President to territorial district court judgeships, established by Congress pursuant to its authority to govern the territories under Article IV of the Constitution. Judges confirmed to these courts serve 10-year terms (rather than "during good Behaviour," which for practical purposes means life tenure for Article III district court judges). But as with U.S. district courts established under Article III of the Constitution, territorial courts hear cases arising out of federal law, their decisions may be appealed to a U.S. circuit court of appeals, and their judicial nominations are referred to the Senate Judiciary Committee.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn8" name="fn8">8</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Territorial district court judgeships are authorized for district courts located in the U.S. Virgin Islands (with two judgeships), Guam (one judgeship), and the Northern Mariana Islands (one judgeship). American Samoa, the only other inhabited U.S. territory, has not been incorporated into a federal judicial district (hence, there are no authorized judgeships for the territory). According to at least one observer, a federal district court "was not established on American Samoa for fear that it may harm <em>Fa'a Samoa</em>," an aspect of the Samoan way of life that is "rooted in communal land ownership and the <em>matai </em>title system of American Samoa." See "Federal Court Options for American Samoa," Statement of Stephen Sander, Acting Directory, Office of Insular Affairs, Department of the Interior, before the Subcommittee on Insular Affairs, House Committee on Natural Resources, September 18, 2008, available at <a class="ExternalLink" href="https://www.doi.gov/ocl/hearings/110/AmericanSamoaFedCourt_091808"><span class="Hyperlink">https://www.doi.gov/ocl/hearings/110/AmericanSamoaFedCourt_091808</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn9" name="fn9">9</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> These figures do not include "roving" judgeships (i.e., judgeships shared by two or more federal district courts). As with circuit courts, the difference in the number of authorized district court judgeships generally reflects differences in the relative population size of judicial districts (as well as differences in the relative caseloads of these districts). For example, the Eastern District of Oklahoma—with 1 authorized judgeship—has a population of approximately 745,000. In contrast, the Central District of California—with 28 authorized judgeships—has a population of approximately 18.9 million.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn10" name="fn10">10</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Although Members of the U.S. House of Representatives do not have a formal constitutional role in the confirmation of federal judges, the demographic characteristics of judicial nominees are also of interest to Members of the House. See, for example, Rep. Mike Honda, "Asian Pacific American Heritage Month," Remarks in the House, <em>Congressional Record</em>, daily edition, May 19, 2010, p. H3652 (stating that the President has "demonstrated commitment to judicial diversity through the nomination of high caliber Asian American and other minority jurists at all levels of the Federal bench"). See also Rep. Charlie Gonzalez, "Nomination of Miguel Estrada," Remarks in the House, <em>Congressional Record</em>, daily edition, February 13, 2003, p. H685 (stating that the Congressional Hispanic Caucus "will actively work to identify and recommend qualified Hispanic candidates to fill Federal court vacancies"). Additionally, in 2014, the Congressional Black Caucus released a letter to urge President Obama to appoint a greater number of African American judges, particularly to certain judicial districts (e.g., the three judicial districts located in Alabama). For the text of the letter, see <a class="ExternalLink" href="https://www.documentcloud.org/documents/1009668-cbc-judges-letter-to-the-president.html"><span class="Hyperlink">https://www.documentcloud.org/documents/1009668-cbc-judges-letter-to-the-president.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn11" name="fn11">11</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For recent examples, see Sen. Lisa Murkowski, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, November 15, 2011, p. S7426; Sen. Ben Cardin, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, April 4, 2011, p. S2079; Sen. Roger Wicker, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, November 4, 2013, p. S7791; Sen. Pat Toomey, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, January 11, 2016; Sen. Amy Klobuchar, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, January 19, 2016, p. S84; and Sen. Cory Booker, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, January 27, 2016, p. S242.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn12" name="fn12">12</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> An "active" judge is a judge who currently holds, on a full-time basis, one of the U.S. circuit or district court judgeships authorized by Congress. Consequently, this group of judges does not include judges who have assumed "senior status," i.e., judges who have stepped down from active service but continue on a part-time basis to perform some of the duties of their office (which might include hearing cases). Senior status eligibility is based upon a judge's age as well as his or her length of service as an Article III judge. Specifically, beginning at age 65, a judge may outright retire from office or take senior status after performing 15 years of active service as an Article III judge. A sliding scale of increasing age and decreasing service results in eligibility for retirement compensation at age 70 with a minimum 10 years of service.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn13" name="fn13">13</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Obama, for example, appointed a combined total of 318 circuit and district court judges. Of the 318, 315 continue to serve, as of June 1, 2017, as active judges. Unless otherwise noted, the three judges who stepped down, i.e., retired or assumed senior status, prior to June 1, 2017, are not included in the statistics presented throughout this report.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn14" name="fn14">14</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 59 active female circuit court judges serving on June 1, 2017, the greatest number were appointed by President Obama (24, or 41%, of 59 judges)—followed by Presidents G.W. Bush (16 of 59); Clinton (14); G.H.W. Bush (3); and Reagan (2).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn15" name="fn15">15</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> When taking the 19 vacancies that existed on June 1, 2017, into account, women were appointed to 33% of the 179 U.S. circuit court judgeships currently authorized by Congress. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn16" name="fn16">16</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Ninth Circuit is comprised of Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, and two U.S. territories (Guam and the Northern Mariana Islands). The Eighth Circuit is comprised of Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota, and South Dakota.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn17" name="fn17">17</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Sixth Circuit is comprised of Kentucky, Michigan, Ohio, and Tennessee.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn18" name="fn18">18</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> There are six judicial circuits where the percentage of active judges who are women is higher than the national percentage (i.e., higher than 37%). These circuits include the Sixth (47%); D.C. (45%); Eleventh (45%); Seventh (44%); Ninth (44%); and the Federal Circuit (42%).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn19" name="fn19">19</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The numbers reported in <strong><a class="InternalLink" href="#_Ref489454901"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 1</strong><strong></strong><strong> </strong>for each calendar year represent the number of women who served as active judges for either all or just part of a particular year (and does not necessarily mean that all of the women serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any women retired, resigned, took senior status, or died while in office during the calendar year prior to the appointment of any new female judges during that same year). </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn20" name="fn20">20</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first female U.S. circuit court judge, Judge Florence E. Allen, was appointed to the Sixth Circuit by President Franklin D. Roosevelt in 1934. She assumed senior status in 1959. The second female U.S. circuit court judge appointed to the bench, Judge Shirley Ann Mount Hufstedler, was appointed to the Ninth Circuit by President Lyndon Johnson in 1968. She remained the sole female circuit court judge until 1979, when 9 additional female circuit court judges were appointed to the bench by President Carter.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn21" name="fn21">21</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The racial categories used in this report "generally reflect a social definition of race recognized in this country and [are] not an attempt" by CRS "to define race biologically, anthropologically, or genetically." See <a class="ExternalLink" href="http://www.census.gov/population/race"><span class="Hyperlink">http://www.census.gov/population/race</span></a>. For the purposes of this report, the Hispanic category is treated as a non-white category. Note, though, that individuals who identify as Hispanic or Latino may be of any race. Ibid.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn22" name="fn22">22</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 21 active African American circuit court judges serving on June 1, 2017, the greatest number were appointed by President Clinton (9, or 43%, of 21 judges)—followed by Presidents Obama (8 of 21) and G.W. Bush (4).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn23" name="fn23">23</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 14 active Hispanic circuit court judges serving on June 1, 2017, the greatest number were appointed by President Obama (6, or 43%, of 14 judges)—followed by Presidents Clinton (4 of 14); G.W. Bush (3); and Reagan (1).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn24" name="fn24">24</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the five active Asian American circuit court judges serving on June 1, 2017, the greatest number were appointed by President Obama (4, or 80%, of 5 judges)—followed by President Trump (1 of 5).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn25" name="fn25">25</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Active Hispanic judges were serving on the First, Second, Third, Fourth, Fifth, Ninth, Tenth, Eleventh, and Federal Circuits.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn26" name="fn26">26</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Active Asian American judges were serving on the Second, Sixth, Ninth, DC, and Federal Circuits.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn27" name="fn27">27</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Ninth Circuit is comprised of Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, and two U.S. territories (Guam and the Northern Mariana Islands). The Second Circuit is comprised of Connecticut, New York, and Vermont.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn28" name="fn28">28</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> According to the CRS calculations using recent census data, the African American population of the Eleventh Circuit is approximately 7.6 million (or 22.3% of the circuit's total population). Based on the percentage of a circuit's population that is African American, the Eleventh Circuit has the third largest percentage of residents that are African American (22.3%)—compared to 22.7% for the Fourth Circuit (with 3 active African American judges) and 50.1% for the D.C. Circuit (also with 3 active African American judges).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn29" name="fn29">29</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Fourth Circuit is comprised of Maryland, North Carolina, South Carolina, Virginia, and West Virginia. The Sixth Circuit is comprised of Kentucky, Michigan, Ohio, and Tennessee. The D.C. Circuit is comprised solely of the District of Columbia.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn30" name="fn30">30</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Ninth Circuit is comprised of Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, and two U.S. territories (Guam and the Northern Mariana Islands). </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn31" name="fn31">31</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The numbers reported in <strong><a class="InternalLink" href="#_Ref489347186"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 3</strong><strong></strong><strong> </strong>for each calendar year represent the number of African American, Hispanic, or Asian American individuals who served as active judges for either all or part of a particular year (and does not necessarily mean that all of the individuals serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any individuals retired, resigned, took senior status, or died while in office during the calendar year prior to the appointment of any judges from the same demographic group during that same year).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn32" name="fn32">32</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first African American U.S. circuit court judge, Judge William H. Hastie, was appointed to the Third Circuit by President Truman in 1949. Prior to 1977, three other African Americans were appointed as U.S. circuit court judgeships. The first female African American U.S. circuit court judge, Judge Amalya L. Kearse, was appointed to the Second Circuit by President Carter in 1979.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn33" name="fn33">33</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first Hispanic U.S. circuit court judge, Judge Reynaldo G. Garza, was appointed to the Fifth Circuit by President Carter in 1979. The first female Hispanic U.S. circuit court judge, Judge Kim McLane Wardlaw, was appointed to the Ninth Circuit by President Clinton in 1998.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn34" name="fn34">34</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first Asian American U.S. circuit court judge, Judge Herbert Young Cho Choy, was appointed to the Ninth Circuit by President Nixon in 1971. Prior to 1977, he remained the sole Asian American appointed to a circuit court judgeship. The first female Asian American U.S. circuit court judge, Judge Jacqueline Hong-Ngoc Nguyen, was appointed to the Ninth Circuit by President Obama in 2012.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn35" name="fn35">35</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 73 white men serving as active U.S. circuit court judges, a plurality (27, or 37%, of 73) were appointed by President G.W. Bush, followed by Presidents Obama (16 judges), Clinton (13); Reagan (9), G.H.W. Bush (6), and Carter and Ford, with 1 judge apiece.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn36" name="fn36">36</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 47 white women serving as active U.S. circuit court judges, a plurality (19, or 40%, of 47) were appointed by President Obama, followed by Presidents G.W. Bush (13 judges), Clinton (10), G.H.W. Bush (3), and Reagan (2). </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn37" name="fn37">37</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 14 African American men serving as active U.S. circuit court judges, Presidents Obama and Clinton each appointed 6 judges, followed by President G.W. Bush (2 judges).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn38" name="fn38">38</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 7 African American women serving as active U.S. circuit court judges, President Clinton appointed 3 (43%), and Presidents Obama and G.W. Bush appointed 2 judges apiece.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn39" name="fn39">39</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 10 Hispanic men serving as active U.S. circuit court judges, a plurality (4, or 40%, of 10) were appointed by President Obama, followed by Presidents Clinton (3 judges), G.W. Bush (2), and Reagan (1).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn40" name="fn40">40</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 4 Hispanic women serving as active U.S. circuit court judges, President Obama appointed 2 (50%) and Presidents G.W. Bush and Clinton appointed 1 judge apiece.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn41" name="fn41">41</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Obama appointed three of the four Asian American men currently serving as active U.S. circuit court judges (the other judge was appointed by President Trump).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn42" name="fn42">42</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Obama appointed the sole Asian American woman currently serving as an active U.S. circuit court judge.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn43" name="fn43">43</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See CRS In Focus IF10147, <a class="ExternalLink" href="http://www.crs.gov/Reports/IF10147"><em><span class="Hyperlink">U.S. Circuit and District Court Judges: Profile of Select Demographic Characteristics</span></em></a>, by Barry J. McMillion. As used in this report, the term nontraditional refers only to judges belonging to one of the three broad demographic groups identified in the text (white women, non-white women, and non-white men) and does not refer to judicial decisionmaking or judicial philosophy.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn44" name="fn44">44</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> This, of course, reflects not only the priority that a particular President places on appointing women and persons of color as federal judges but also the changing demographics of law school graduates (which affects the pool of qualified individuals from which a President can select potential judicial nominees). For example, from the 1980-81 academic year to the 2010-11 academic year, the number of female law school graduates, of all races, increased from 11,693 to 21,043, an 80% increase. Additionally, women increased from 32.8% of all graduates in 1980-81 to 47.3% of all graduates in 2010-11. See American Bar Association, Section of Legal Education and Admissions to the Bar, Statistics, at <a class="ExternalLink" href="https://www.americanbar.org/groups/legal_education/resources/statistics.html"><span class="Hyperlink">https://www.americanbar.org/groups/legal_education/resources/statistics.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn45" name="fn45">45</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See CRS Insight, <em>Demographic Diversity on the U.S. Courts of Appeals: An Update</em> (August 18, 2014), by Barry J. McMillion (available to congressional clients from the author upon request).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn46" name="fn46">46</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The percentages reported in <strong><a class="InternalLink" href="#_Ref489347410"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 6</strong><strong></strong> do not include a President's nominees who were not confirmed by the Senate.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn47" name="fn47">47</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Carter was the first President to emphasize demographic diversity as a key consideration of his judicial selection process. As shown by <strong><a class="InternalLink" href="#_Ref489454953"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 6</strong><strong></strong>, 38.9% of President Carter's U.S. circuit court appointees were "nontraditional" (compared to 3.5% of all U.S. circuit court nominees appointed from the Truman presidency through the Ford presidency). During the Carter presidency, the number of white female circuit court judges increased from 1 to 11; the number of non-white female judges increased from 0 to 1; and the number of non-white male judges increased from 6 to 13. President Carter was the first President to appoint an African American woman, or any woman of color, as a U.S. circuit court judge (in 1979); and the first to appoint an Hispanic man as a circuit court judge (also in 1979).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn48" name="fn48">48</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Additionally, of President Obama's circuit court appointees, 25.4% were non-white men and 9.1% were non-white women.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn49" name="fn49">49</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The mean is equivalent to the arithmetic average ("mean" and "average" are used interchangeably throughout this report). The mean or average is calculated by adding a group of numbers and then dividing that value by how many numbers there are, while the median is the middle value for a particular set of numbers (i.e., half of the numbers are above the median and half of the numbers are below it). Although the average or mean is a more commonly used measure, the median is less affected by outliers or extreme cases (e.g., nominees who were appointed at relatively much younger or older ages than the typical nominee). Consequently, the median might be a better measure of central tendency.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn50" name="fn50">50</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The three are Judges Frank H. Easterbrook (serving on the Seventh Circuit), Edith H. Jones (Fifth Circuit), and Alex Kozinski (Ninth Circuit).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn51" name="fn51">51</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Prior to his appointment as a circuit court judge, Judge Tjoflat served as a U.S. district court judge for the Middle District of Florida. That service is not included in the length of service calculation (which is based on an individual's service as a particular type of judge, i.e., an appellate court judge, and not on an individual's entire federal judicial service). Note that Judge Tjoflat was initially appointed to the Fifth Circuit (prior to the creation of the Eleventh Circuit) but was reassigned on October 1, 1981, to a new seat authorized by Congress after the creation of the Eleventh Circuit. Because Judge Tjoflat's service on the Fifth Circuit was as a federal appellate court judge, that service (as well as his service on the Eleventh Circuit) is included in the length-of-service calculation.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn52" name="fn52">52</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Consequently, it does not provide a full record of a nominee's professional positions or experiences prior to being appointed as a circuit court judge (and most nominees held multiple positions over the course of their professional careers prior to being appointed). It also does not provide information as to the length of time a nominee held a particular position or was engaged in a particular profession immediately prior to being appointed.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn53" name="fn53">53</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The lack of a nominee's experience in a traditional legal occupation (such as an attorney in private practice) has, in some cases, led some Senators to oppose the nominee's nomination. For example, J. Harvie Wilkinson III was nominated by President Reagan to the Fourth Circuit on January 30, 1984. At the time, Senator Edward M. Kennedy stated, during the debate to invoke cloture on the nomination, that the nominee was "the least qualified nominee ever submitted for an appellate court vacancy." Senators' opposition to the nomination were based, in part, on the nominee's relatively young age (he was 39) and the fact that he had never practiced law. When nominated, Judge Wilkinson was a law professor at the University of Virginia and he had previously worked for a year as a Deputy Assistant Attorney General during the Reagan presidency. Linda Greenhouse, "Reagan Names 6 To Federal Appeals Courts," <span class="Emphasis">New York Times</span>, August 2, 1984, available at <a class="ExternalLink" href="http://www.nytimes.com/1984/08/02/us/reagan-names-6-to-federal-appeals-courts.html"><span class="Hyperlink">http://www.nytimes.com/1984/08/02/us/reagan-names-6-to-federal-appeals-courts.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn54" name="fn54">54</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Some organizations have called for broadening the professional diversity of judges serving on the federal bench. The Alliance for Justice, for example, has called upon the President to nominate individuals with experience working as attorneys for public interest organizations. Alliance for Justice, "Broadening the Bench: Professional Diversity and Judicial Nominations," February 6, 2014, available at <a class="ExternalLink" href="http://www.afj.org/wp-content/uploads/2014/02/prof-diversity-report-3.2.2014-FINAL-Updated-with-Noms-Through-2.6.14.pdf"><span class="Hyperlink">http://www.afj.org/wp-content/uploads/2014/02/prof-diversity-report-3.2.2014-FINAL-Updated-with-Noms-Through-2.6.14.pdf</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn55" name="fn55">55</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> This includes individuals who, immediately prior to being appointed as U.S. circuit court judges, had been working as U.S. district court judges; U.S. magistrate judges; other types of federal judges (e.g., bankruptcy judges); and state or local judges.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn56" name="fn56">56</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For the purposes of this report, the term "judicial district" is used interchangeably with "U.S. district court"—but note that, within each judicial district, a U.S. district court may have several locations where judges appointed to the district court sit to hear cases. For example, in the Central District of California (i.e., referred to as a "U.S. district court" in this report), judges hear cases in three locations—Los Angeles, Riverside, and Santa Ana.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn57" name="fn57">57</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 194 active female district court judges serving on June 1, 2017, the greatest number were appointed by President Obama (108, or 56%, of 194 judges)—followed by Presidents G.W. Bush (49 of 194); Clinton (27); G.H.W. Bush (7); and Reagan and Carter, each with one a piece.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn58" name="fn58">58</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> When taking the 103 vacancies that existed on June 1, 2017, into account, women were appointed to 29% of the 673 U.S. district court judgeships currently authorized by Congress. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn59" name="fn59">59</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> As of June 1, 2017, there were no active female judges serving on 11 U.S. district courts. These include the Middle District of Alabama (3 authorized judgeships); Delaware (4 authorized judgeships); Idaho (2 authorized judgeships); Western District of Kentucky (4 authorized judgeships); Southern District of Mississippi (6 authorized judgeships); Western District of North Carolina (5 authorized judgeships); North Dakota (2 authorized judgeships); Eastern District of Oklahoma (1 authorized judgeship); Rhode Island (3 authorized judgeships); Western District of Washington (7 authorized judgeships); and the Western District of Wisconsin (2 authorized judgeships). </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn60" name="fn60">60</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Overall, there is more than one woman serving as an active judge on 43, or 54%, of the 80 U.S. district courts with female judges. Note that, just as the number of authorized judgeships varies across U.S. circuit courts, the number of authorized judgeships also varies across U.S. district courts (ranging from a maximum of 28 authorized judgeships for the Central District of California to a minimum of 1 authorized judgeship for the Eastern District of Oklahoma). Given the relatively greater number of judicial districts than judicial circuits (91 versus 13), and the greater variation in authorized judgeships across these districts, the percentage of active female judges serving on each of the 91 U.S. district courts is not calculated for this report.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn61" name="fn61">61</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The numbers reported in <strong><a class="InternalLink" href="#_Ref489347491"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 9</strong><strong></strong><strong> </strong>for each calendar year represent the number of women who served as active judges for either all or just part of a particular year (and does not necessarily mean that all of the women serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any women retired, resigned, took senior status, or died while in office during the calendar year prior to the appointment of any new female judges during that same year).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn62" name="fn62">62</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first female U.S. district court judge, Judge Burnita Shelton Matthews, was appointed to the U.S. District Court for the District of Columbia by President Truman in 1949.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn63" name="fn63">63</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The racial categories used in this report "generally reflect a social definition of race recognized in this country and [are] not an attempt" by CRS "to define race biologically, anthropologically, or genetically." See <a class="ExternalLink" href="http://www.census.gov/population/race"><span class="Hyperlink">http://www.census.gov/population/race</span></a>. For the purposes of this report, the Hispanic category is treated as a non-white category. Note, though, that individuals who identify as Hispanic or Latino may be of any race. Ibid.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn64" name="fn64">64</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 81 active African American district court judges serving on June 1, 2017, the greatest number were appointed by President Obama (49, or 60%, of 81 judges)—followed by Presidents Clinton (16 of 81), G.W. Bush (14), and G.H.W. Bush and Reagan, with 1 apiece.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn65" name="fn65">65</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 58 active Hispanic district court judges serving on June 1, 2017, the greatest number were appointed by President G.W. Bush (25, or 43%, of 58 judges)—followed by Presidents Obama (24 of 58); Clinton (5); and Johnson, Carter, G.H.W. Bush, and Reagan, with 1 apiece. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn66" name="fn66">66</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 16 active Asian American district court judges serving on June 1, 2017, the greatest number were appointed by President Obama (13, or 81%, of 16 judges)—followed by President G.W. Bush (3 of 16).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn67" name="fn67">67</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Obama appointed the sole active American Indian U.S. district court judge currently serving on the bench.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn68" name="fn68">68</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Obama appointed each of the eight active multiracial U.S. district court judges.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn69" name="fn69">69</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The sole American Indian district court judge was appointed to the U.S. district court for Arizona. The 8 active multiracial district court judges were appointed to 7 (8%) of the nation's 91 district courts (more than one multiracial judge is currently serving on the U.S. District Court for the Southern District of New York).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn70" name="fn70">70</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See CRS Insight, <em>Appointment of African American U.S. Circuit and District Court Judges: Historical Overview and Current Data</em>, by Barry J. McMillion (available to congressional clients from the author upon request).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn71" name="fn71">71</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Two of the five states with the largest percentage of the population that is Hispanic (according to census data) each have a single active Hispanic U.S. district court judge. Specifically, in Arizona (a state with a population that is 31% Hispanic), 1 of 11 active district court judges is Hispanic (and there are currently 2 vacancies). In Nevada (a state with a population that is 28% Hispanic), one of six active district court judges is Hispanic (and there is currently one vacancy).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn72" name="fn72">72</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Hawaii, the state with the largest percentage of its population that is Asian American (roughly 37% according to census data), has one of three active U.S. district court judges that are Asian American (with one vacancy). New Jersey, the state with the third largest percentage of its population that is Asian American (approximately 9.5% according to census data), has no Asian American judges among the state's 14 active U.S. district court judges (there are currently 3 vacancies).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn73" name="fn73">73</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The numbers reported in <strong><a class="InternalLink" href="#_Ref489347530"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 11</strong><strong></strong><strong> </strong>for each calendar year represent the number of African American, Hispanic, or Asian American individuals who served as active judges for either all or part of a particular year (and does not necessarily mean that all of the individuals serving during a particular year were serving as active judges at the same time, i.e., their service as active judges may not have overlapped if any individuals retired, resigned, took senior status, or died while in office at some point during the calendar year prior to the appointment of any judges from the same demographic group during that same year).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn74" name="fn74">74</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first African American U.S. district court judge, Judge James B. Parsons, was appointed to the U.S. District Court for the Northern District of Illinois by President Kennedy in 1961. The first female African American U.S. district court judge, Judge Constance Baker Motley, was appointed to the U.S. District Court for the Southern District of New York by President Johnson in 1966.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn75" name="fn75">75</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first Hispanic U.S. district court judge, Judge Reynaldo G. Garza, was appointed to the U.S. District Court for the Southern District of Texas by President Kennedy in 1961. The first female Hispanic U.S. district court judge, Judge Carmen C. Cerezo, was appointed to the U.S. District Court for the District of Puerto Rico by President Carter in 1980.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn76" name="fn76">76</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The first Asian American U.S. district court judge, Judge Dick Yin Wong, was appointed to the U.S. District Court for the District of Hawaii by President Ford in 1975. The first female Asian American U.S. district court judge, Judge Susan Oki Mollway, was appointed to the U.S. District Court for the District of Hawaii by President Clinton in 1998.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn77" name="fn77">77</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 281 white men serving as active U.S. district court judges, a plurality (127, or 45%. of 281) were appointed by President G.W. Bush, followed by Presidents Obama (100 judges), Clinton (35); Reagan (11), G.H.W. Bush (7), and Ford (1).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn78" name="fn78">78</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 125 white women serving as active U.S. district court judges, a majority (67, or 54%, of 125) were appointed by President Obama, followed by Presidents G.W. Bush (32 judges), Clinton (19); G.H.W. Bush (6), and Reagan (1).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn79" name="fn79">79</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 46 African American men serving as active U.S. district court judges, a majority (27, or 59%, of 46) were appointed by Obama, followed by Presidents G.W. Bush and Clinton (9 judge apiece) and Reagan (1).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn80" name="fn80">80</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 35 African Americans serving as active U.S. district court judges, a majority (22, or 63%, of 35) were appointed by President Obama, followed by Presidents Clinton (7 judges), G.W. Bush (5), and G.H.W. Bush (1).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn81" name="fn81">81</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 37 Hispanic men serving as active U.S. district court judges, a plurality (16, or 43%, of 37) were appointed by President Obama, followed by Presidents G.W. Bush (14 judges), Clinton (4), and G.H.W. Bush, Reagan, and Johnson (each with 1 judge).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn82" name="fn82">82</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 21 Hispanic women serving as active U.S. district court judges, a majority (11, or 52%, of 21) were appointed by President G.W. Bush, followed by Presidents Obama (8 judges) and Clinton and Carter, each with 1 judge apiece.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn83" name="fn83">83</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 9 Asian American men serving as active U.S. district court judges, a majority (7, or 78%, of 9) were appointed by President Obama, followed by President G.W. Bush (2 judges).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn84" name="fn84">84</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 7 Asian American women serving as active U.S. district court judges, a majority (6, or 86%, of 7) were appointed by President Obama, followed by President G.W. Bush (1 judge).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn85" name="fn85">85</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> President Obama appointed the sole American Indian woman serving as an active U.S. district court judge, as well as each of the eight multiracial active district court judges (4 men and 4 women).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn86" name="fn86">86</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> As discussed in the section providing these statistics for U.S. circuit court judges, the demographic changes among U.S. district court judges reflects not only the priority that a particular President places on appointing women and persons of colors as federal judges but also changing demographics of law school graduates and, consequently, licensed attorneys (which affects the pool of qualified individuals from which a President can select potential nominees).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn87" name="fn87">87</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The percentages reported in <strong><a class="InternalLink" href="#_Ref489347577"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 14</strong><strong></strong><strong> </strong>do not include a President's nominees who were not confirmed by the Senate.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn88" name="fn88">88</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> As discussed in the section providing these statistics for U.S. circuit court judges, President Carter's judicial appointments were notable because it was the first time a President emphasized gender and racial diversity in the judicial selection and appointment process. Overall, 33% (or 1 in 3) of President Carter's appointees were "non-traditional" compared to 5% of all appointees from the Truman through the Ford presidencies. During the Carter presidency, the number of white female district court judges increased from 3 to 24; the number of non-white female judges increased from 1 to 8; and the number of non-white male judges increased from 23 to 55. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn89" name="fn89">89</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The mean is equivalent to the arithmetic average ("mean" and "average" are used interchangeably throughout this report). The mean or average is calculated by adding a group of numbers and then dividing that value by how many numbers there are, while the median is the middle value for a particular set of numbers (i.e., half of the numbers are above the median and half of the numbers are below it). Although the average or mean is a more commonly used measure, the median is less affected by outliers or extreme cases (e.g., nominees who were appointed at relatively much younger or older ages than the typical nominee). Consequently, the median might be a better measure of central tendency.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn90" name="fn90">90</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Note that these 20 judges are a subset of the 22 active judges who were appointed at age 39 or younger.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn91" name="fn91">91</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The two are Judges Sidney A. Fitzwater (serving on the Northern District of Texas) and Ricardo H. Hinojosa (serving on the Southern District of Texas).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn92" name="fn92">92</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Consequently, it does not provide a full record of a nominee's professional experiences or qualifications prior to being appointed as a district court judge (and most nominees held multiple positions prior to being appointed). It also does not provide information as to the length of time a nominee held a particular position or was engaged in a particular profession immediately prior to being appointed.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn93" name="fn93">93</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Examples of state or local judicial positions held by active U.S. district court judges immediately prior to appointment include Judge, Summit County [Ohio] Court of Common Pleas; Justice of the Supreme Court of Virginia; Judge, Oregon Circuit Court, Lane County; Judge, Illinois Circuit Court, Cook County; and Judge of the Superior Court of California, County of San Diego.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn94" name="fn94">94</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> U.S. magistrate judges are federal judges who are appointed through a merit selection process for renewable, eight-year terms. Additionally, "Although their precise duties may change from district to district, Magistrate Judges often </p>
+<p class="FootnoteText" style="">conduct mediations, resolve discovery disputes, and decide a wide variety of motions; determine whether criminal defendants will be detained or released on a bond; appoint counsel for such defendants (and, in the misdemeanor context, hold trials and sentence defendants); and make recommendations regarding whether a party should win a case on summary judgment, whether a Social Security claimant should receive a disability award, whether a habeas petitioner should prevail, and whether a case merits dismissal. When both sides to a civil case consent, Magistrate Judges hear the entire dispute, rule on all motions, and preside at trial." See Peter G. McCabe, Esq., A Guide to the Federal Magistrate Judge System, August 2014, available online at <a class="ExternalLink" href="http://www.fedbar.org/PDFs/A-Guide-to-the-Federal-Magistrate-Judge-System.aspx"><span class="Hyperlink">http://www.fedbar.org/PDFs/A-Guide-to-the-Federal-Magistrate-Judge-System.aspx</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn95" name="fn95">95</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> This includes individuals who, immediately prior to being appointed as U.S. district court judges, had been working as U.S. magistrate judges; other types of federal judges (e.g., bankruptcy judges); and state or local judges.</p>
+</td>
+</tr>
+</table>
+</div>
+</div>

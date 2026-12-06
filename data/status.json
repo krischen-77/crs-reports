@@ -1,8 +1,8 @@
 {
   "active_update_candidates": 71,
   "active_updates_with_older_publication": 22,
-  "api_remaining_quota": 6,
-  "api_requests": 4,
+  "api_remaining_quota": 1,
+  "api_requests": 9,
   "archive_start_inclusive": "2026-09-17",
   "attempted_versions": 74,
   "candidate_reports": 72,
@@ -11,20 +11,15 @@
   "errors": [
     "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
   ],
-  "finished_at": "2026-12-06T12:07:16.647132+00:00",
+  "finished_at": "2026-12-06T18:55:28.408169+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "47647201318",
-  "historical_new_pdf_versions": 1,
-  "historical_pending_versions": 184,
+  "github_run_id": "47687180947",
+  "historical_new_pdf_versions": 2,
+  "historical_pending_versions": 182,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
   "metadata_only_updates": 75,
-  "new_pdf_versions": 1,
-  "official_current_pending": 0,
-  "official_current_required": 71,
-  "official_current_verified": 71,
-  "official_new_pdf_versions": 0,
-  "official_reconciled_at": "2026-12-06T12:14:47.008757+00:00",
+  "new_pdf_versions": 2,
   "pending_reports": 0,
   "pending_versions": 1,
   "planned_versions": 74,
@@ -33,7 +28,7 @@
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 1,
   "result": "failed",
-  "run_at": "2026-12-06T12:05:43.614595+00:00",
+  "run_at": "2026-12-06T18:46:19.099100+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
@@ -54,10 +49,9 @@
     }
   },
   "successful_versions": 73,
-  "total_archived_pdf_versions": 1251,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 941,
-  "total_pdf_bytes": 1009874099,
+  "total_archived_pdf_versions": 1253,
+  "total_html_snapshots": 943,
+  "total_pdf_bytes": 1012546573,
   "warnings": [
     {
       "api_version": 54,
@@ -516,19 +510,21 @@
       ]
     },
     {
-      "error": "Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum",
-      "id": "96-548",
-      "scope": "optional historical backfill"
-    },
-    {
-      "id": "R44263",
+      "id": "R43426",
       "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
+        "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "historical_backfill_remaining": 184,
+      "id": "R43477",
+      "messages": [
+        "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
+      ],
+      "scope": "optional historical backfill"
+    },
+    {
+      "historical_backfill_remaining": 182,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
