@@ -1,45 +1,40 @@
 {
-  "active_update_candidates": 72,
-  "active_updates_with_older_publication": 22,
-  "api_remaining_quota": 6,
-  "api_requests": 4,
+  "active_update_candidates": 76,
+  "active_updates_with_older_publication": 25,
+  "api_remaining_quota": 5,
+  "api_requests": 5,
   "archive_start_inclusive": "2026-09-17",
-  "attempted_versions": 75,
-  "candidate_reports": 73,
-  "catalog_reports": 23670,
+  "attempted_versions": 79,
+  "candidate_reports": 77,
+  "catalog_reports": 23671,
   "deferred_official_format_ids": [],
   "errors": [
     "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
   ],
-  "finished_at": "2026-12-07T13:42:47.871012+00:00",
+  "finished_at": "2026-12-07T23:54:06.024827+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "47833216489",
+  "github_run_id": "47948443058",
   "historical_new_pdf_versions": 2,
-  "historical_pending_versions": 174,
+  "historical_pending_versions": 172,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
   "metadata_only_updates": 75,
-  "new_pdf_versions": 3,
-  "official_current_pending": 0,
-  "official_current_required": 72,
-  "official_current_verified": 72,
-  "official_new_pdf_versions": 0,
-  "official_reconciled_at": "2026-12-07T13:50:16.430155+00:00",
+  "new_pdf_versions": 5,
   "pending_reports": 0,
   "pending_versions": 1,
-  "planned_versions": 75,
-  "primary_new_pdf_versions": 1,
+  "planned_versions": 79,
+  "primary_new_pdf_versions": 3,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 1,
   "result": "failed",
-  "run_at": "2026-12-07T13:42:06.197094+00:00",
+  "run_at": "2026-12-07T23:53:05.250503+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
       "ok": true,
-      "reported_count": 147,
-      "reports": 147,
+      "reported_count": 151,
+      "reports": 151,
       "scope": "update-date window"
     },
     "everycrsreport": {
@@ -53,11 +48,10 @@
       "scope": "supplement only; feed is not the complete catalog"
     }
   },
-  "successful_versions": 74,
-  "total_archived_pdf_versions": 1261,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 951,
-  "total_pdf_bytes": 1017579941,
+  "successful_versions": 78,
+  "total_archived_pdf_versions": 1266,
+  "total_html_snapshots": 956,
+  "total_pdf_bytes": 1020185977,
   "warnings": [
     {
       "api_version": 54,
@@ -89,6 +83,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "25"
+      ]
+    },
+    {
+      "api_version": 25,
+      "id": "IF10519",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "30"
       ]
     },
     {
@@ -445,6 +447,14 @@
     },
     {
       "api_version": 1,
+      "id": "R49498",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "4"
+      ]
+    },
+    {
+      "api_version": 1,
       "id": "R49506",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
@@ -516,14 +526,21 @@
       ]
     },
     {
-      "id": "IF12218",
+      "id": "R48953",
       "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
-      ],
-      "scope": "optional historical backfill"
+        "www.congress.gov: Source bytes differ from the catalogued version checksum",
+        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
+      ]
     },
     {
-      "id": "IF12452",
+      "id": "IF10519",
+      "messages": [
+        "www.congress.gov: Source bytes differ from the catalogued version checksum",
+        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
+      ]
+    },
+    {
+      "id": "IF12466",
       "messages": [
         "www.congress.gov: Source bytes differ from the catalogued version checksum",
         "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
@@ -531,7 +548,15 @@
       "scope": "optional historical backfill"
     },
     {
-      "historical_backfill_remaining": 174,
+      "id": "IF10544",
+      "messages": [
+        "www.congress.gov: Source bytes differ from the catalogued version checksum",
+        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
+      ],
+      "scope": "optional historical backfill"
+    },
+    {
+      "historical_backfill_remaining": 172,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],

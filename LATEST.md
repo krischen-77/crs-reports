@@ -1,11 +1,10 @@
-**Official-current verification: 72/72. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-30 to 2026-12-07**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
 | 2026-12-04 | R48472 v9 | The Highway Trust Fund’s Highway Account | [PDF](pdf/reports/R48472v9-2026-12-04-bd38bd1050cb9563.pdf) | [Markdown](markdown/reports/R48472v9-2026-12-04-bd38bd1050cb9563.md) |
 | 2026-12-04 | R47639 v24 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.pdf) | [Markdown](markdown/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.md) |
@@ -94,6 +93,9 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
+| 2026-12-07 | 2026-10-30 | R49498 v6 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions | [PDF](pdf/reports/R49498v6-2026-10-30-96aacb5b8fef0b3b.pdf) | [Markdown](markdown/reports/R49498v6-2026-10-30-96aacb5b8fef0b3b.md) |
+| 2026-12-07 | 2026-05-21 | R48953 v1 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v1-2026-05-21-e779f2e113664fd3.pdf) | [Markdown](markdown/reports/R48953v1-2026-05-21-e779f2e113664fd3.md) |
+| 2026-12-07 | 2026-04-01 | IF10519 v30 | Defense Primer: Strategic Nuclear Forces | [PDF](pdf/in-focus/IF10519v30-2026-04-01-3adf041f2c747c85.pdf) | [Markdown](markdown/in-focus/IF10519v30-2026-04-01-3adf041f2c747c85.md) |
 | 2026-12-05 | 2023-08-09 | RL33587 v22 | Medicare Secondary Payer: Coordination of Benefits | [PDF](pdf/reports/RL33587v22-2023-08-09-a85624345248dc86.pdf) | [Markdown](markdown/reports/RL33587v22-2023-08-09-a85624345248dc86.md) |
 | 2026-12-05 | 2026-11-23 | R49523 v3 | U.S. Army Aviation: Background and Issues for Congress | [PDF](pdf/reports/R49523v3-2026-11-23-6f61f85213423ac4.pdf) | [Markdown](markdown/reports/R49523v3-2026-11-23-6f61f85213423ac4.md) |
 | 2026-12-05 | 2025-06-30 | IF13048 v3 | International Trade Administration: Overview and Issues | [PDF](pdf/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.pdf) | [Markdown](markdown/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.md) |
