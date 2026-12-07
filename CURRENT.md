@@ -1,11 +1,12 @@
 # Official current CRS files
 
-Checked: 2026-12-07T03:50:51.676293+00:00. Official current entries verified: **71/71**.
+Checked: 2026-12-07T13:50:16.430155+00:00. Official current entries verified: **72/72**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-07 | 2026-12-04 | IF13369 v1 | Country-of-Origin Labeling (COOL) Requirements for Beef Products | [PDF](pdf/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.pdf) | [Markdown](markdown/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.md) |
 | 2026-12-05 | 2026-12-03 | IF10247 v61 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.pdf) | [Markdown](markdown/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.md) |
 | 2026-12-05 | 2026-12-03 | RL31675 v81 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v81-2026-12-03-113c3b881f5836ce.pdf) | [Markdown](markdown/reports/RL31675v81-2026-12-03-113c3b881f5836ce.md) |
 | 2026-12-05 | 2026-12-03 | R49528 v2 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.pdf) | [Markdown](markdown/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.md) |
