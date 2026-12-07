@@ -1,5 +1,3 @@
-**Official-current verification: 71/71. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-11-30 to 2026-12-07**. Older archived files are retained.
@@ -11,6 +9,7 @@ Publication-date window (inclusive): **2026-11-30 to 2026-12-07**. Older archive
 | 2026-12-04 | R47639 v24 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.pdf) | [Markdown](markdown/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.md) |
 | 2026-12-04 | R45303 v16 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v16-2026-12-04-4ed023810b62a978.pdf) | [Markdown](markdown/reports/R45303v16-2026-12-04-4ed023810b62a978.md) |
 | 2026-12-04 | LSB10336 v10 | The Department of Homeland Security’s Authority to Expand Expedited Removal | [PDF](pdf/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.pdf) | [Markdown](markdown/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.md) |
+| 2026-12-04 | IF13369 v1 | Country-of-Origin Labeling (COOL) Requirements for Beef Products | [PDF](pdf/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.pdf) | [Markdown](markdown/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.md) |
 | 2026-12-04 | IF13368 v1 | U.S. Department of Agriculture Assistance for U.S. Cattle Processors | [PDF](pdf/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.pdf) | [Markdown](markdown/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.md) |
 | 2026-12-04 | IF13067 v2 | Defense Primer: U.S. Southern Command (SOUTHCOM) | [PDF](pdf/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.pdf) | [Markdown](markdown/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.md) |
 | 2026-12-04 | IF12426 v6 | Generative Artificial Intelligence: Overview, Issues, and Considerations for Congress | [PDF](pdf/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.pdf) | [Markdown](markdown/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.md) |
