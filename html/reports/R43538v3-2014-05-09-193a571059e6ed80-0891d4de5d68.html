@@ -1,0 +1,353 @@
+<head><meta charset="utf-8"/></head>
+    &lt;%@ Control Language="C#" ClassName="CRSgov.UI.Product" %&gt;
+    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<script language="C#" runat="server" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+      public string REPORT_HTML_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_HTML_LOCATION"];
+      public string REPORT_PDF_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_PDF_LOCATION"];
+    </script><div class="Report" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+<div class="HeaderLinks">
+<div><a class="pdfico_r" href="&lt;%= REPORT_PDF_LOCATION %&gt;R/PDF/R43538.pdf" target="_top">View/Print PDF</a></div>
+</div>
+<div class="ReportHeader">
+<div class="Title"><a name="_GoBack" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a>U.S. Circuit Court Judges: Profile of Professional Experiences Prior to Appointment </div>
+<div class="CoverDate">Updated May 9, 2014
+            (R43538)
+          <br/><a href="#Content">Jump to Main Text of Report</a></div>
+
+</div>
+<hr color="#003399"/>
+<div class="TOC">
+<h1>Contents</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li class="TOC1"><a href="#_Toc1468513"><span class="Hyperlink">Introduction</span></a></li>
+<li class="TOC1"><a href="#_Toc1468514"><span class="Hyperlink">Data Caveats</span></a></li>
+<li class="TOC1"><a href="#_Toc1468515"><span class="Hyperlink">Most Common Types of Professional Experiences</span></a></li>
+<li class="TOC1"><a href="#_Toc1468516"><span class="Hyperlink">Professional Position Immediately Prior to Appointment</span></a></li>
+<li class="TOC1"><a href="#_Toc1468517"><span class="Hyperlink">Conclusion</span></a></li>
+</ul>
+<div class="TableOfGeneric">
+<h1>Figures</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc1468511"><span class="Hyperlink">Figure 1. Percentage of Active U.S. Circuit Court Judges with Judicial Experience and Private Practice Experience</span></a></li>
+<li><a href="#_Toc1468512"><span class="Hyperlink">Figure 2. Percentage of Active U.S. Circuit Court Judges by Type of Professional Position Immediately Prior to Appointment</span></a></li>
+</ul>
+</div>
+</div><a name="Summary"></a><div class="ReportSummary">
+<p class="SummaryHeading">Summary</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This report provides an analysis of the professional qualifications and experiences of U.S. circuit court judges who are currently serving on the federal bench. Interest in the professional qualifications of those nominated to the federal judiciary has been demonstrated by Congress and others. Congressional interest in the professional experiences of those nominated by a President to the federal courts reflects, in part, the evaluative role of Congress in examining the qualifications of those who are nominated to life-tenure positions. Other organizations, such as the American Bar Association (ABA), also have an ongoing interest in the professional qualifications of those appointed to the federal judiciary. Additionally, scholars have demonstrated an interest in this topic by examining whether a relationship exists between the professional or career experiences of judges and judicial decision making.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The analysis in this report focuses on the professional experiences of 163 active U.S. circuit court judges who were serving as of February 1, 2014. Active judges are those who have not taken senior status, retired, or resigned. Consequently, the statistics provided do not necessarily reflect all circuit court judges who are <em>sitting </em>on the bench (which include judges who have assumed senior status). </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Some of this report's findings include the following:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A majority, 54.6%, of active circuit court judges had prior judicial experience at some point before being appointed as circuit court judges (and 45.4% had no such experience). </li>
+<li class="ListBullet2" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of the judges with prior judicial experience, 22.7% served solely as another type of federal judge (e.g., a U.S. district court judge), while 20.9% served solely as a state judge and another 11.0% had both prior federal and state judicial experience.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A majority, 84.7%, of active circuit court judges had at least some prior experience as an attorney in private practice at some point prior to their appointment as a circuit judge. </li>
+<li class="ListBullet2" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of active circuit court judges with private practice experience, a plurality (26.4%) had 15 or more years of experience as an attorney in private practice.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">While 45.4% of active circuit judges do not have prior judicial experience, a much smaller percentage, 15.3%, have no prior experience in private practice.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Circuit court judges without either prior judicial experience or experience as an attorney in private practice had other professional experiences such as working as an attorney for the federal government or as a law professor.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><em>Immediately prior</em> to their appointment to the appellate bench, most circuit court judges were either serving as another type of judge or had been engaged in private practice for at least 10 years.</li>
+<li class="ListBullet2" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Approximately half, 50.3%, of all active circuit judges were serving as another type of judge immediately prior to their appointment (i.e., serving as a district court judge, another type of federal judge such as a bankruptcy judge, or a state judge).</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Approximately one quarter, 25.8%, of active circuit court judges were working as attorneys in private practice immediately prior to being appointed as a circuit judge (with 22.1% having worked in private practice for 10 years or more).</li></ul><hr color="#003399"/>
+</div><a name="Content"></a><div class="ContentTitle"></div>
+<div class="ReportContent">
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Introduction</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This report provides an analytic overview of the professional experiences and qualifications of those individuals who are currently serving as active U.S. circuit court judges.<sup><a class="FootnoteLink" href="#fn1" name="ifn1" title="The analysis in this section provides statistics for active U.S. circuit court judges only (i.e., the professional experiences and qualifications of senior circuit court judges are not included in the analysis). Additionally, as of this writing, such statistics have not been calculated by CRS for active or senior U.S. district court judges.">1</a></sup> Ongoing congressional interest in the professional experiences of judicial nominees reflects, in part, the evaluative role of Congress in examining the qualifications of those who are nominated by the President to life-tenure positions.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Senators, when giving floor speeches supporting circuit court nominations, routinely highlight certain professional experiences or qualifications often considered important to serving as a federal judge. Examples of such statements include the following: </p>
+<p class="BlockText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A Senator noting that a nominee to the Fourth Circuit Court of Appeals had 22 years of prior judicial experience "at the State courts and the Federal courts." The Senator stated that the nominee "has not only served as a distinguished judge, but also he came to the courts as an experienced prosecutor. He was with the Civil Rights Division at the Department of Justice and with the U.S. Attorney's Office in Maryland."<sup><a class="FootnoteLink" href="#fn2" name="ifn2" title='Sen. Barbara Mikulski, "Executive Session," Remarks in the Senate, Congressional Record , daily edition, November 9, 2009, p.S11274.'>2</a></sup></p>
+<p class="BlockText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A Senator noting that a nominee to the First Circuit had joined a prestigious law firm in the Senator's home state, "where over the subsequent 32 years [he] specialized in complex civil litigation at both the trial and appellate levels." The Senator also stated that the nominee had served as chairman of the state's Professional Ethics Commission and as president of the state's bar association, and that "his 30-plus years of real-world litigation experience would bring a valuable perspective to the court."<sup><a class="FootnoteLink" href="#fn3" name="ifn3" title='Sen. Susan Collins, "Executive Session," Remarks in the Senate, Congressional Record , daily edition, February, 13, 2013, pp.S672-673.'>3</a></sup></p>
+<p class="BlockText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A Senator emphasizing that a nominee to the Seventh Circuit Court of Appeals would "bring almost 12 years of judicial experience" to the bench as a result of her service on the Wisconsin Supreme Court and as a trial judge on the Milwaukee County Circuit Court. The Senator also noted that prior to the nominee's service as a state judge, the nominee had "practiced commercial litigation for 7 years at one of Wisconsin's most prestigious law firms."<sup><a class="FootnoteLink" href="#fn4" name="ifn4" title='Sen. Orrin Hatch, "Nomination of Diane S. Sykes to be United States Circuit Judge for the Seventh Circuit," Remarks in the Senate, Congressional Record , daily edition, June 24, 2004, p. S7360.'>4</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The professional experiences of judicial nominees are also of interest to interest groups, particularly professional organizations such as the American Bar Association (ABA).<sup><a class="FootnoteLink" href="#fn5" name="ifn5" title='According to the ABA, "in 1953, at the request of President Dwight D. Eisenhower, the ABA committee started to evaluate the professional qualifications of potential nominees to assist him in resisting growing pressure to repay political debts by appointing persons who might not have the professional qualifications to exercise the important responsibilities" of serving as a federal judge. Note that in 2001, "the Bush White House departed from long-standing practices and did not submit names of...'>5</a></sup> Judicial nominees are evaluated by the ABA's Standing Committee on the Federal Judiciary.<sup><a class="FootnoteLink" href="#fn6" name="ifn6" title="In evaluating prospective nominees, the committee gives one of three possible ratings: &quot;well qualified,&quot; &quot;qualified,&quot; and &quot;not qualified.&quot; According to past statistics provided by the ABA, as of March 2009, all but 33 of over 2,000 individuals who were formally nominated by Presidents since 1960 were rated as &quot;qualified&quot; or &quot;well qualified.&quot; Ibid. For critical perspectives on the ABA's ratings, see Maya Sen, &quot;How Judicial Qualification Ratings May Disadvantage Minority and Female Candidates,&quot;...">6</a></sup> The committee's evaluation criteria focus "strictly on professional qualifications: integrity, professional competence and judicial temperament."<sup><a class="FootnoteLink" href="#fn7" name="ifn7" title='American Bar Association, Standing Committee on the Federal Judiciary, "What It Is and How It Works," 2009, p. 1, available at http://www.americanbar.org/content/dam/aba/migrated/2011_build/federal_judiciary/federal_judiciary09.authcheckdam.pdf .'>7</a></sup> </p>
+<p class="BodyText" style="padding-right:36pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The committee "believes that a prospective nominee to the federal bench ordinarily should have at least twelve years' experience in the practice of law" and that "substantial courtroom and trial experience as a lawyer or trial judge is important."<sup><a class="FootnoteLink" href="#fn8" name="ifn8" title="Ibid., p. 3.">8</a></sup> The committee also notes, however, that "distinguished accomplishments in the field of law or experience that is similar to in-court trial work ... may compensate for a prospective nominee's lack of substantial courtroom experience."<sup><a class="FootnoteLink" href="#fn9" name="ifn9" title="Ibid.">9</a></sup> For prospective circuit court nominees, the committee states that "because an appellate judge deals primarily with the review of briefs and the records of lower courts, the committee places somewhat less emphasis on the importance of trial experience as a qualification for the appellate courts."<sup><a class="FootnoteLink" href="#fn10" name="ifn10" title='Ibid. Note that the committee also states that it "believes that prospective appellate court nominees should possess an especially high degree of legal scholarship, academic talent, analytical and writing abilities, and overall excellence. The ability to write clearly and persuasively, to harmonize a body of law, and to give meaningful guidance to the trial courts and the bar for future cases are particularly important skills for prospective nominees to" circuit court judgeships.'>10</a></sup></p>
+<p class="BodyText" style="padding-right:36pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Additionally, the professional or career experiences of judges prior to the start of their judicial service has also been of interest to scholars examining whether particular professional experiences might influence or explain variation in aspects of judicial decision making (e.g., whether a judge votes in a consistent ideological direction, the sources relied upon by a judge in reaching his or her decisions, whether a judge decides to publish his or her opinions, etc.).<sup><a class="FootnoteLink" href="#fn11" name="ifn11" title='See, for example, Deborah Jones Merritt &amp; James J. Brudney, "Stalking Secret Law: What Predicts Publication in the United States Courts of Appeals," Vanderbilt Law Review , vol. 54 (2001), pp. 71, 84-85 (finding that judges with prior experience representing management were significantly less likely to publish their opinions, perhaps because such judges "have more experience implementing the NLRA [National Labor Relations Act] than judges lacking a management background"); Gregory C. Sisk et...'>11</a></sup> For example, one study found that prior judicial experience for U.S. circuit court judges did not influence variation in judicial decision making in terms of the extent a judge voted in a consistent ideological fashion (such prior experience might have been hypothesized to be a source of consistency in judicial voting).<sup><a class="FootnoteLink" href="#fn12" name="ifn12" title='Erin B. Kaheny et al., "Change over Tenure: Voting, Variance, and Decision Making on the U.S. Courts of Appeals," American Journal of Political Science , vol. 52 (2008), pp. 490, 493, 497.'>12</a></sup> Another study found that district court judges whose primary work before becoming a judge involved non-private practice work experience (e.g., working as a government attorney or law professor) were less likely to rely on regulations and other Internal Revenue Service pronouncements in interpreting the federal tax code than judges whose work prior to becoming a judge was predominately as an attorney in private practice.<sup><a class="FootnoteLink" href="#fn13" name="ifn13" title='Daniel M. Schneider, "Empirical Research on Judicial Reasoning: Statutory Interpretation in Federal Tax Cases," New Mexico Law Review , vol. 31 (2001), pp. 325, 347.'>13</a></sup> </p>
+<p class="BodyText" style="padding-right:36pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Other scholars suggest that the lack of career diversity among federal judges might be problematic, in terms of the lack of diversity diminishing the institutional performance of the courts.<sup><a class="FootnoteLink" href="#fn14" name="ifn14" title='Lee Epstein et al., "The Norm of Prior Judicial Experience and Its Consequences for Career Diversity on the U.S. Supreme Court," California Law Review , vol. 91 (2003), p. 903.'>14</a></sup> Specifically, they argue that, given appropriate procedural conditions, "the greater diversity of participation by people of different [professional] backgrounds and experiences, the greater the range of ideas and information contributed to the institutional process."<sup><a class="FootnoteLink" href="#fn15" name="ifn15" title="Ibid., p. 944.">15</a></sup> Consequently, in the context of judicial decision making, "judges with varied career experiences bring distinct perspectives to the bench—perspectives that ultimately lead them to make distinct judicial choices—[and] merging jurists with diverse career paths on a particular court ought ... [to] lead to more effective decision making" by that court.<sup><a class="FootnoteLink" href="#fn16" name="ifn16" title="Ibid., p. 956.">16</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In light of ongoing interest in the professional qualifications of those nominated to circuit court judgeships, this report seeks to inform Congress by providing statistics related to the professional qualifications or experiences of those currently serving on the bench as U.S. circuit court judges.<sup><a class="FootnoteLink" href="#fn17" name="ifn17" title="As of this writing, CRS has not compiled and analyzed similar data for active district court judges who are currently serving on the bench.">17</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Specifically, this report provides statistics and analysis related to (1) the percentage of active circuit court judges with judicial experience, as well as the type of judicial experience; (2) the percentage of active circuit court judges with private practice experience, as well as the length of time of such experience; and (3) the percentage of active circuit court judges by professional experience immediately prior to their appointment to a circuit court judgeship.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc387653681"></a><a name="_Toc1468514"></a>Data Caveats</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Note that the statistics provided in this report are based upon the professional experiences of individuals serving, as of February 1, 2014, as active U.S. circuit court judges. <em>Consequently, the statistics do not include circuit court judges who, prior to February 1, 2014, had assumed senior status, retired, or resigned.</em><sup><a class="FootnoteLink" href="#fn18" name="ifn18" title="Senior status judges are those judges who have retired from full-time service but continue, on a part-time basis, to hear cases or perform other duties related to judicial administration. Senior status eligibility is based upon a judge's age as well as his or her length of service as an Article III judge. Specifically, beginning at age 65, a judge may retire from office or take senior status after performing 15 years of active service as an Article III judge. A sliding scale of increasing age...">18</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The total number of circuit court judges included in the analysis is 163.<sup><a class="FootnoteLink" href="#fn19" name="ifn19" title="As of February 1, 2014, there were 16 vacant U.S. circuit court judgeships. These vacancies are not included in the statistics provided in the report.">19</a></sup> Consequently, this is the denominator used to calculate most of the statistics included in the report. The analysis is based on information provided by the <em>Biographical Directory of Federal Judges</em>.<sup><a class="FootnoteLink" href="#fn20" name="ifn20" title="Consequently, the data analyzed are limited to information provided by the Directory . The Directory is maintained by the Administrative Office of U.S. Courts and is available at http://www.uscourts.gov/JudgesAndJudgeships/BiographicalDirectoryOfJudges.aspx .">20</a></sup> This report will be updated annually by CRS at the beginning of each calendar year.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc387653682"></a><a name="_Toc1468515"></a>Most Common Types of Professional Experiences</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref387398175"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 1</strong><strong></strong> provides statistics related to the two most common types of professional experiences of U.S. circuit court judges who are currently serving on the bench—prior judicial experience and experience working as an attorney in private practice.<sup><a class="FootnoteLink" href="#fn21" name="ifn21" title='Some organizations have called for broadening the professional diversity of judges serving on the federal bench. The Alliance for Justice, for example, has recently called upon the President to nominate individuals with experience working as attorneys for public interest organizations. Alliance for Justice, "Broadening the Bench: Professional Diversity and Judicial Nominations," February 6, 2014, available at http://www.afj.org/wp-content/uploads/2014/02/prof-diversity-report-3.2.2014-FI...'>21</a></sup> The percentages reported for the two types of experiences are not mutually exclusive, meaning that there is some overlap between the two categories. For example, 47.9% of all active circuit court judges have both prior judicial experience as well as experience as an attorney in private practice (while 9.0% have neither prior judicial nor private practice experience).<sup><a class="FootnoteLink" href="#fn22" name="ifn22" title="The lack of a nominee's experience in a traditional legal occupation (such as an attorney in private practice) has, in some cases, led some Senators to oppose the nominee's nomination. For example, J. Harvie Wilkinson III was nominated by President Reagan to the Fourth Circuit on January 30, 1984. At the time, Senator Edward M. Kennedy stated, during the debate to invoke cloture on the nomination, that the nominee was &quot;the least qualified nominee ever submitted for an appellate court vacancy.&quot;...">22</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Altogether, 54.6% of U.S. circuit court judges who are currently serving had prior experience as another type of judge before their appointment to a circuit court (and 45.4% had no such experience). Of the judges with prior judicial experience, 22.7% served solely as another type of federal judge (e.g., a U.S. district court judge), while 20.9% served solely as a state judge and another 11.0% had both prior federal and state judicial experience. Of the 74 circuit judges with no prior judicial experience, 81.8% had worked as attorneys in private practice, including 39.2% who worked in private practice for 15 or more years (and another 14.9% who worked in private practice for 10 to 14 years).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Although over half of active circuit court judges have prior judicial experience (54.6%), a greater percentage have at least some prior experience as attorneys in private practice (84.7%).<sup><a class="FootnoteLink" href="#fn23" name="ifn23" title='At least one study has found that judicial nominees receiving the highest ABA ratings include those with previous judicial experience and/or nominees with more years of legal practice experience. Sen, "How Judicial Qualification Ratings May Disadvantage," p. 42.'>23</a></sup> Similarly, while 45.6% of active circuit judges do not have prior judicial experience, a much smaller percentage, 15.3%, have no prior experience in private practice.</p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Ref387398175"></a><a name="_Toc387653676"></a><a name="_Toc1468511"></a>Figure 1. Percentage of Active U.S. Circuit Court Judges with Judicial Experience and Private Practice Experience</p>
+<p class="FigureSubTitle">(as of February 1, 2014)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image3.png" class="Figure" src="R43538_files/0.png" style="border-top:1pt  #000000;border-bottom:1pt  #000000;border-left:1pt  #000000;border-right:1pt  #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>CRS analysis of data provided by the Administrative Office of U.S. Courts.</p>
+<p class="FigureNote"><strong>Note</strong><strong>: </strong>This figure shows, as of February 1, 2014, the percentage of active U.S. circuit court judges with judicial experience and private practice experience.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref387398175"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 1</strong><strong></strong><strong> </strong>also shows that of active circuit court judges with private practice experience, a plurality (26.4%) had 15 or more years of experience as attorneys in private practice. Another 21.5% had less than 5 years of experience, while 17.2% had 5 to 9 years of experience and 19.6% had 10 to 14 years of experience. Altogether, 46.0% of active circuit court judges had 10 or more years of experience as attorneys in private practice (while 54.0% had less than 10 years of experience or no private practice experience).<sup><a class="FootnoteLink" href="#fn24" name="ifn24" title="Overall, 89 of 163 circuit court judges included in the analysis had prior judicial experience (37 of the 89 had only federal experience, 34 only state experience, and 18 had served as a judge for both federal and state courts). Of the 163 judges, 74 had no prior judicial experience. For private practice experience, 138 of 163 judges had some experience as an attorney in private practice (while 25 had none). Of those with private practice experience, 43 had 15 or more years of experience, 32 h...">24</a></sup></p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc387653683"></a><a name="_Toc1468516"></a>Professional Position Immediately Prior to Appointment</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref387398192"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 2</strong><strong></strong><strong> </strong>reports the percentage of active U.S. circuit court judges who had a particular type of position or occupation immediately prior to their appointment as a circuit court judge.<sup><a class="FootnoteLink" href="#fn25" name="ifn25" title="Of the 163 active U.S. circuit court judges included in the analysis, 44 had been a U.S. district court judge immediately prior to their appointment, 8 had been another type of federal judge, 30 had been a state judge, 12 had been working as an attorney at the Department of Justice or in a U.S. Attorney's Office, 6 had been working in private practice for less than 10 years, 36 had been working in private practice for more than 10 years, 11 had been working as a law professor, and 16 had other...">25</a></sup> So, for example, a plurality of active circuit court judges, 27.0%, were U.S. district court judges immediately prior to being appointed as circuit court judges. Altogether, half (50.3%) of all active circuit court judges were serving as another type of judge (either a U.S. district court judge, another type of federal judge, or a state judge).<sup><a class="FootnoteLink" href="#fn26" name="ifn26" title="Other types of federal judges included in the analysis were U.S. bankruptcy judges and U.S. magistrate judges.">26</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The percentage of circuit court judges serving as another type of judge immediately prior to appointment might be lower than what has been the case, historically, for circuit court judges (at least during the first half of the 20<sup>th</sup> century). For example, of circuit court judges appointed during the seven presidencies from Theodore Roosevelt to Franklin Roosevelt, 63.7% were serving as another type of judge at the time of appointment or promotion to the U.S. courts of appeals.<sup><a class="FootnoteLink" href="#fn27" name="ifn27" title="Rayman L. Solomon, &quot;The Politics of Appointment and the Federal Courts' Role in Regulating America: U.S. Courts of Appeals Judgeships from T.R. to F.D.R.,&quot; American Bar Foundation Research Journal , vol. 9 (1984), pp. 285, 304. As indicated by the article, the percentage of circuit court appointees who were another type of judge at the time of being appointed or promoted to a circuit court judgeship, by President in chronological order, were 78.6% (T. Roosevelt), 75.0% (Taft), 52.6% (Wilson),...">27</a></sup> Additionally, 55.6% and 57.5% of Eisenhower and Johnson circuit court appointees, respectively, were serving as judges prior to their appointment to a circuit court.<sup><a class="FootnoteLink" href="#fn28" name="ifn28" title="In contrast, 47.6% of President Kennedy's circuit court appointees were judges immediately prior to their appointment or promotion to U.S. circuit courts of appeals. Sheldon Goldman, &quot;Characteristics of Eisenhower and Kennedy Appointees to the Lower Federal Courts,&quot; Western Political Quarterly , vol. 18 (1965), pp. 755, 758. See also Sheldon Goldman, &quot;Johnson and Nixon Appointees to Lower Federal Courts: Some Socio-Political Perspectives,&quot; Journal of Politics , vol. 34 (1972), pp. 934, 936.">28</a></sup> In general, service as a U.S. district court judge was the most common type of judicial experience of those serving as judges immediately prior to their appointment as a circuit court judge. As noted by one scholar, the "federal district court bench is a training camp for the federal courts of appeals bench. A president faced with a vacancy on a court of appeals looks, though not exclusively, to sitting district court judges."<sup><a class="FootnoteLink" href="#fn29" name="ifn29" title="Karen Swenson, &quot;Promotion of District Court Judges to the U.S. Courts of Appeals: Explaining President Reagan's Promotions of His Own Appointees,&quot; Justice System Journal , vol. 27 (2006), p. 208. Swenson examined whether Presidents seek to reward district court judges who vote the &quot;right&quot; way. She concludes that, &quot;at least for Reagan-appointed judges considered ... , the most convincing conclusion to draw from these data is that district judges' records of conservative voting and support for...">29</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of circuit court judges currently serving on the bench, approximately one-quarter (25.8%) were working as attorneys in private practice prior to being appointed as a circuit court judge, with 22.1% having worked in private practice for 10 years or more. Additionally, of those working in private practice for 10 years or more, 80.6% had been working as an attorney in private practice for at least 15 years.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As the percentages reported in <strong><a class="InternalLink" href="#_Ref387398192"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 2</strong><strong></strong><strong> </strong>indicate, a relatively large majority of active circuit court judges (72.4%) were, prior to being appointed as circuit judges, serving as either another type of judge or engaged in private practice for 10 or more years (and often for 15 or more years).</p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Ref387398192"></a><a name="_Toc387653677"></a><a name="_Toc1468512"></a>Figure 2. Percentage of Active U.S. Circuit Court Judges by Type of Professional Position Immediately Prior to Appointment</p>
+<p class="FigureSubTitle">(as of February 1, 2014)</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image4.png" class="Figure" src="R43538_files/1.png" style="border-top:1pt  #000000;border-bottom:1pt  #000000;border-left:1pt  #000000;border-right:1pt  #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>CRS analysis of data provided by the Administrative Office of U.S. Courts.</p>
+<p class="FigureNote"><strong>Note</strong><strong>:</strong> This figure shows, as of February 1, 2014, the percentage of active U.S. circuit court judges by type of professional position immediately prior to their appointment as a circuit judge. </p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Other types of positions held by active U.S. circuit court judges prior to being appointed include working as an attorney at the Department of Justice (DOJ) or a U.S. Attorneys' Office (7.4%) or working as a law professor (6.7%). Another 9.8% of active circuit court judges held other types of positions immediately prior to being appointed.<sup><a class="FootnoteLink" href="#fn30" name="ifn30" title="Examples of other types of positions that circuit court judges held immediately prior to their appointment include state attorney general; deputy general counsel of a research university; assistant to the President of the United States and staff secretary; deputy secretary and general counsel of a state agency; and deputy secretary of a U.S. federal executive department.">30</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of appointees of Democratic Presidents who are currently on the bench, the most common type of position immediately prior to appointment as a circuit court judge was service as another type of judge (54.8% of all active appointees), with a plurality (31.0%) having prior service as a U.S. district court judge. Other types of positions or occupations held by active circuit court appointees of Democratic Presidents immediately prior to appointment were attorneys in private practice (26.2%), attorneys at the Department of Justice or a U.S. Attorney's Office (8.3%), and law professors (6.0%).<sup><a class="FootnoteLink" href="#fn31" name="ifn31" title="The specific number of judges by the type of experience immediately prior to appointment and by party of the appointing President are available from the author to congressional clients upon request.">31</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Of appointees of Republican Presidents currently on the bench, the most common type of position immediately prior to appointment as a circuit court judge was service as another type of judge (45.6%), with a plurality (22.8%) having served as a U.S. district court judge. Other types of positions or occupations held by active circuit court appointees of Republican Presidents immediately prior to appointment were attorneys in private practice (25.3%), attorneys at the Department of Justice or a U.S. Attorney's Office (6.3%), and law professors (7.6%). Another 15.2% of Republican appointees had another type of position or occupation immediately prior to their appointment.<sup><a class="FootnoteLink" href="#fn32" name="ifn32" title='Examples of Republican appointees included in the "other" category are Judge Danny L. Boggs (Reagan appointee, position immediately prior to appointment was Deputy Secretary of Energy); Judge Edward E. Carnes (G.H.W. Bush appointee, Asst. Attorney General, Alabama); and Judge Lavenski R. Smith (G.W. Bush appointee, Arkansas Public Service Commissioner).'>32</a></sup></p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc387653684"></a><a name="_Toc1468517"></a>Conclusion</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This report provides a statistical overview of the professional qualifications and experiences of active U.S. circuit court judges. Ongoing congressional interest in the professional background of those nominated to the federal bench reflects, in part, the role of Congress in evaluating the qualifications of those who are nominated by the President to life-tenure positions.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">As discussed above, a majority of current circuit court judges have prior judicial experience. A greater majority of active circuit judges also have experience working as attorneys in private practice, often for relatively lengthy periods of time. There are, however, judges without either type of experience who have other types of professional experiences such as working as an attorney for the federal government or as a law professor.</p>
+</div>
+<div class="Acknowledgments">
+<a name="contactauthors"></a><br/><a name="acknowledgments"></a>
+<p class="EndTextAcknowledgments" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The author thanks Amber Wilhelm, Graphics Specialist in the Publishing and Editorial Resources Section of CRS, for her work on the figures included in this report.</p>
+</div>
+<div class="Footnotes">
+<h1>Footnotes</h1>
+<table border="0" cellpadding="0" cellspacing="5" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn1" name="fn1">1</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The analysis in this section provides statistics for active U.S. circuit court judges only (i.e., the professional experiences and qualifications of senior circuit court judges are not included in the analysis). Additionally, as of this writing, such statistics have not been calculated by CRS for active or senior U.S. district court judges.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn2" name="fn2">2</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Sen. Barbara Mikulski, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, November 9, 2009,<em> </em>p.S11274.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn3" name="fn3">3</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Sen. Susan Collins, "Executive Session," Remarks in the Senate, <em>Congressional Record</em>, daily edition, February, 13, 2013, pp.S672-673.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn4" name="fn4">4</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Sen. Orrin Hatch, "Nomination of Diane S. Sykes to be United States Circuit Judge for the Seventh Circuit," Remarks in the Senate, <em>Congressional Record</em>, daily edition, June 24, 2004, p. S7360.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn5" name="fn5">5</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> According to the ABA, "in 1953, at the request of President Dwight D. Eisenhower, the ABA committee started to evaluate the professional qualifications of potential nominees to assist him in resisting growing pressure to repay political debts by appointing persons who might not have the professional qualifications to exercise the important responsibilities" of serving as a federal judge. Note that in 2001, "the Bush White House departed from long-standing practices and did not submit names of prospective nominees to [be evaluated by] the Standing Committee in advance of their nomination." Senators serving on the Judiciary Committee, however, "asked the Standing Committee to continue to provide the Judiciary Committee with its evaluations of judicial nominees." American Bar Association, "Frequently Asked Questions About the ABA Standing Committee on the Federal Judiciary," March 2009, available at <a class="ExternalLink" href="http://www.americanbar.org/content/dam/aba/migrated/scfedjud/fjcfaq.authcheckdam.pdf"><span class="Hyperlink">http://www.americanbar.org/content/dam/aba/migrated/scfedjud/fjcfaq.authcheckdam.pdf</span></a>. The process of submitting the names of prospective nominees to the Standing Committee for evaluation prior to individuals being nominated has resumed during the Obama presidency.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn6" name="fn6">6</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In evaluating prospective nominees, the committee gives one of three possible ratings: "well qualified," "qualified," and "not qualified." According to past statistics provided by the ABA, as of March 2009, all but 33 of over 2,000 individuals who were formally nominated by Presidents since 1960 were rated as "qualified" or "well qualified." Ibid. For critical perspectives on the ABA's ratings, see Maya Sen, "How Judicial Qualification Ratings May Disadvantage Minority and Female Candidates," <em>Journal of Law and Courts</em>, vol. 2 (2014), pp. 33, 34 (finding that black and female U.S. district court nominees are more likely to be awarded lower qualification ratings by the ABA, even after matching on education, professional experience, years of legal experience, age, and ideology) (hereafter Sen, "How Judicial Qualification Ratings May Disadvantage"); Susan N. Smelcer et al., "Evaluating the ABA Ratings of Federal Judicial Nominees," <em>Political Research Quarterly</em>, vol. 65 (2012), pp. 827, 836 (finding that, for U.S. circuit court nominees, "all else being equal, a Democratic nominee is more likely to be rated Well Qualified than a similarly qualified Republican nominee"); Susan Brodie Haire, "Rating the Ratings of the American Bar Association Standing Committee on Federal Judiciary," <em>Justice System Journal</em>, vol. 22 (2001), pp. 1, 15 (finding that, for U.S. circuit court nominees, "caucasian males were more likely to receive a higher rating when compared to minorities or females, even after controlling for length of legal and judicial experiences. Overall, this analysis suggests an inherent bias in the rating process that favors traditional, establishment candidates" to the federal courts).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn7" name="fn7">7</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> American Bar Association, Standing Committee on the Federal Judiciary, "What It Is and How It Works," 2009, p. 1, available at <a class="ExternalLink" href="http://www.americanbar.org/content/dam/aba/migrated/2011_build/federal_judiciary/federal_judiciary09.authcheckdam.pdf"><span class="Hyperlink">http://www.americanbar.org/content/dam/aba/migrated/2011_build/federal_judiciary/federal_judiciary09.authcheckdam.pdf</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn8" name="fn8">8</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ibid., p. 3.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn9" name="fn9">9</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ibid.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn10" name="fn10">10</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ibid. Note that the committee also states that it "believes that prospective appellate court nominees should possess an especially high degree of legal scholarship, academic talent, analytical and writing abilities, and overall excellence. The ability to write clearly and persuasively, to harmonize a body of law, and to give meaningful guidance to the trial courts and the bar for future cases are particularly important skills for prospective nominees to" circuit court judgeships.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn11" name="fn11">11</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See, for example, Deborah Jones Merritt &amp; James J. Brudney, "Stalking Secret Law: What Predicts Publication in the United States Courts of Appeals," <em>Vanderbilt Law Review</em>, vol. 54 (2001), pp. 71, 84-85 (finding that judges with prior experience representing management were significantly less likely to publish their opinions, perhaps because such judges "have more experience implementing the NLRA [National Labor Relations Act] than judges lacking a management background"); Gregory C. Sisk et al., "Charting the Influences on the Judicial Mind: An Empirical Study of Judicial Reasoning," <em>New York University Law Review</em>, vol. 73 (1998), pp. 1377, 1420-21 (finding that judges with criminal defense experience are more likely to invalidate federal sentencing guidelines than those without such experience); Orley Ashenfelter et al., "Politics and the Judiciary: The Influence of Judicial Background on Case Outcomes," <em>Journal of Legal Studies</em>, vol. 24 (1995), p. 257 (finding no relationship between whether U.S. district court judges had prior judicial experience and judicial outcomes, e.g., whether judges rule for or against a plaintiff); Sheldon Goldman, "Voting Behavior on the United States Courts of Appeals Revisited," <em>American Political Science Review</em>, vol. 69 (1975), pp. 491, 499-500 (generally finding no relationship between whether a U.S. circuit court judge had judicial experience on another court prior to appointment on the appeals court or public prosecutorial experience and his or her voting behavior on various categories of cases; but finding a statistically significant result suggesting that judges without previous judicial experience tended to dissent at a higher rate than those with such experience); S. Sidney Ulmer, "Social Background as an Indicator to the Votes of Supreme Court Justices in Criminal Cases: 1947-1956 Terms," <em>American Journal of Political Science</em>, vol. 17 (1973), pp. 622, 623-24 (finding that justices with federal administrative experience voted more conservatively than justices without such experience); Kenneth N. Vines, "Federal District Judges and Race Relations Cases in the South," <em>Journal of Politics</em>, vol. 26 (1964), p. 338 (finding evidence that judges who held state political office were more negatively disposed toward race relations cases than judges who did not hold such positions).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn12" name="fn12">12</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Erin B. Kaheny et al., "Change over Tenure: Voting, Variance, and Decision Making on the U.S. Courts of Appeals," <em>American Journal of Political Science</em>, vol. 52 (2008), pp. 490, 493, 497.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn13" name="fn13">13</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Daniel M. Schneider, "Empirical Research on Judicial Reasoning: Statutory Interpretation in Federal Tax Cases," <em>New Mexico Law Review</em>, vol. 31 (2001), pp. 325, 347.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn14" name="fn14">14</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Lee Epstein et al., "The Norm of Prior Judicial Experience and Its Consequences for Career Diversity on the U.S. Supreme Court," <em>California Law Review</em>, vol. 91 (2003), p. 903.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn15" name="fn15">15</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ibid., p. 944.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn16" name="fn16">16</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ibid., p. 956.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn17" name="fn17">17</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> As of this writing, CRS has not compiled and analyzed similar data for active district court judges who are currently serving on the bench.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn18" name="fn18">18</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Senior status judges are those judges who have retired from full-time service but continue, on a part-time basis, to hear cases or perform other duties related to judicial administration. Senior status eligibility is based upon a judge's age as well as his or her length of service as an Article III judge. Specifically, beginning at age 65, a judge may retire from office or take senior status after performing 15 years of active service as an Article III judge. A sliding scale of increasing age and decreasing service results in eligibility for retirement compensation at age 70 with a minimum 10 years of service.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn19" name="fn19">19</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> As of February 1, 2014, there were 16 vacant U.S. circuit court judgeships. These vacancies are not included in the statistics provided in the report.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn20" name="fn20">20</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Consequently, the data analyzed are limited to information provided by the <em>Directory</em>. The <em>Directory </em>is maintained by the Administrative Office of U.S. Courts and is available at <a class="ExternalLink" href="http://www.uscourts.gov/JudgesAndJudgeships/BiographicalDirectoryOfJudges.aspx"><span class="Hyperlink">http://www.uscourts.gov/JudgesAndJudgeships/BiographicalDirectoryOfJudges.aspx</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn21" name="fn21">21</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Some organizations have called for broadening the professional diversity of judges serving on the federal bench. The Alliance for Justice, for example, has recently called upon the President to nominate individuals with experience working as attorneys for public interest organizations. Alliance for Justice, "Broadening the Bench: Professional Diversity and Judicial Nominations," February 6, 2014, available at <a class="ExternalLink" href="http://www.afj.org/wp-content/uploads/2014/02/prof-diversity-report-3.2.2014-FINAL-Updated-with-Noms-Through-2.6.14.pdf"><span class="Hyperlink">http://www.afj.org/wp-content/uploads/2014/02/prof-diversity-report-3.2.2014-FINAL-Updated-with-Noms-Through-2.6.14.pdf</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn22" name="fn22">22</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The lack of a nominee's experience in a traditional legal occupation (such as an attorney in private practice) has, in some cases, led some Senators to oppose the nominee's nomination. For example, J. Harvie Wilkinson III was nominated by President Reagan to the Fourth Circuit on January 30, 1984. At the time, Senator Edward M. Kennedy stated, during the debate to invoke cloture on the nomination, that the nominee was "the least qualified nominee ever submitted for an appellate court vacancy." Senators' opposition to the nomination were based, in part, on the nominee's relatively young age (he was 39) and the fact that he had never practiced law. When nominated, Judge Wilkinson was a law professor at the University of Virginia and he had previously worked for a year as a Deputy Assistant Attorney General during the Reagan presidency. Linda Greenhouse, "Reagan Names 6 To Federal Appeals Courts," <em>New York Times</em>, August 2, 1984, available at <a class="ExternalLink" href="http://www.nytimes.com/1984/08/02/us/reagan-names-6-to-federal-appeals-courts.html"><span class="Hyperlink">http://www.nytimes.com/1984/08/02/us/reagan-names-6-to-federal-appeals-courts.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn23" name="fn23">23</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> At least one study has found that judicial nominees receiving the highest ABA ratings include those with previous judicial experience and/or nominees with more years of legal practice experience. Sen, "How Judicial Qualification Ratings May Disadvantage," p. 42.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn24" name="fn24">24</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Overall, 89 of 163 circuit court judges included in the analysis had prior judicial experience (37 of the 89 had only federal experience, 34 only state experience, and 18 had served as a judge for both federal and state courts). Of the 163 judges, 74 had no prior judicial experience. For private practice experience, 138 of 163 judges had some experience as an attorney in private practice (while 25 had none). Of those with private practice experience, 43 had 15 or more years of experience, 32 had 10 to 14 years of experience, 28 had 5 to 9 years of experience, and 35 had less than 5 years of experience.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn25" name="fn25">25</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Of the 163 active U.S. circuit court judges included in the analysis, 44 had been a U.S. district court judge immediately prior to their appointment, 8 had been another type of federal judge, 30 had been a state judge, 12 had been working as an attorney at the Department of Justice or in a U.S. Attorney's Office, 6 had been working in private practice for less than 10 years, 36 had been working in private practice for more than 10 years, 11 had been working as a law professor, and 16 had other types of positions.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn26" name="fn26">26</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Other types of federal judges included in the analysis were U.S. bankruptcy judges and U.S. magistrate judges.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn27" name="fn27">27</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Rayman L. Solomon, "The Politics of Appointment and the Federal Courts' Role in Regulating America: U.S. Courts of Appeals Judgeships from T.R. to F.D.R.," <em>American Bar Foundation Research Journal</em>, vol. 9 (1984), pp. 285, 304. As indicated by the article, the percentage of circuit court appointees who were another type of judge at the time of being appointed or promoted to a circuit court judgeship, by President in chronological order, were 78.6% (T. Roosevelt), 75.0% (Taft), 52.6% (Wilson), 83.3% (Harding), 75.0% (Coolidge), 85.7% (Hoover), and 47.7% (F.D.R.).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn28" name="fn28">28</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In contrast, 47.6% of President Kennedy's circuit court appointees were judges immediately prior to their appointment or promotion to U.S. circuit courts of appeals. Sheldon Goldman, "Characteristics of Eisenhower and Kennedy Appointees to the Lower Federal Courts," <em>Western Political Quarterly</em>, vol. 18 (1965), pp. 755, 758. See also Sheldon Goldman, "Johnson and Nixon Appointees to Lower Federal Courts: Some Socio-Political Perspectives," <em>Journal of Politics</em>, vol. 34 (1972), pp. 934, 936.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn29" name="fn29">29</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Karen Swenson, "Promotion of District Court Judges to the U.S. Courts of Appeals: Explaining President Reagan's Promotions of His Own Appointees," <em>Justice System Journal</em>, vol. 27 (2006), p. 208. Swenson examined whether Presidents seek to reward district court judges who vote the "right" way. She concludes that, "at least for Reagan-appointed judges considered ... , the most convincing conclusion to draw from these data is that district judges' records of conservative voting and support for the federal government, relative to their benchmates, are irrelevant to the president's decision" to nominate the district court judge to a vacant circuit court judgeship. Instead, the "decision to elevate a district judge may be ... influenced by factors not measured [in the article], such as pressure from a key senator or two, close friends of the president, or high-ranking officials in the president's party." Ibid., p. 217.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn30" name="fn30">30</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Examples of other types of positions that circuit court judges held immediately prior to their appointment include state attorney general; deputy general counsel of a research university; assistant to the President of the United States and staff secretary; deputy secretary and general counsel of a state agency; and deputy secretary of a U.S. federal executive department.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn31" name="fn31">31</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The specific number of judges by the type of experience immediately prior to appointment and by party of the appointing President are available from the author to congressional clients upon request.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn32" name="fn32">32</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Examples of Republican appointees included in the "other" category are Judge Danny L. Boggs (Reagan appointee, position immediately prior to appointment was Deputy Secretary of Energy); Judge Edward E. Carnes (G.H.W. Bush appointee, Asst. Attorney General, Alabama); and Judge Lavenski R. Smith (G.W. Bush appointee, Arkansas Public Service Commissioner).</p>
+</td>
+</tr>
+</table>
+</div>
+</div>
