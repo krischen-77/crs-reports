@@ -1,0 +1,2009 @@
+<head><meta charset="utf-8"/></head>
+    &lt;%@ Control Language="C#" ClassName="CRSgov.UI.Product" %&gt;
+    <script language="C#" runat="server" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+      public string REPORT_HTML_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_HTML_LOCATION"];
+      public string REPORT_PDF_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_PDF_LOCATION"];
+    </script><div class="Report" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+<div class="HeaderLinks">
+<div></div>
+</div>
+<div class="ReportHeader">
+<div class="Title">The SALT Cap: Overview and Analysis</div>
+<div class="CoverDate">Updated December 8, 2026
+            (R46246)
+          <br/><a href="#Content">Jump to Main Text of Report</a></div>
+
+</div>
+<hr color="#003399"/>
+<div class="TOC">
+<h1>Contents</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li class="TOC1"><a href="#_Toc247530684"><span class="Hyperlink">Introduction</span></a></li>
+<li class="TOC1"><a href="#_Toc247530685"><span class="Hyperlink">SALT Cap Mechanics and Revenue Effects</span></a></li>
+<li class="TOC1"><a href="#_Toc247530686"><span class="Hyperlink">SALT Cap Effect on State and Local Governments</span></a></li>
+<li class="TOC2"><a href="#_Toc247530687"><span class="Hyperlink">Relevant State and Local Actions Since 2018</span></a></li>
+<li class="TOC1"><a href="#_Toc247530688"><span class="Hyperlink">Distributional Effects of the SALT Cap</span></a></li>
+<li class="TOC2"><a href="#_Toc247530689"><span class="Hyperlink">Distribution Across States and Localities</span></a></li>
+<li class="TOC2"><a href="#_Toc247530690"><span class="Hyperlink">Distribution Across Income Levels</span></a></li>
+<li class="TOC2"><a href="#_Toc247530691"><span class="Hyperlink">Interaction of Income and State and Local Jurisdictions</span></a></li>
+</ul>
+<div class="TableOfGeneric">
+<h1>Tables</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc247530678"><span class="Hyperlink">Table 1. Projected Revenue Losses from the SALT Deduction</span></a></li>
+<li><a href="#_Toc247530679"><span class="Hyperlink">Table 2. State and Local Taxes (SALT) Deduction Activity by State, Tax Year 2023</span></a></li>
+<li><a href="#_Toc247530680"><span class="Hyperlink">Table 3. State and Local Taxes (SALT) Deduction Activity by Adjusted Gross Income, Tax Year 2023</span></a></li>
+<li><a href="#_Toc247530681"><span class="Hyperlink">Table 4. Estimated Income Distribution of State and Local Taxes (SALT) Deduction Benefit, Tax Years 2017, 2024, and 2025</span></a></li>
+<li><a href="#_Toc247530682"><span class="Hyperlink">Table 5. Illustrative Example: State and Local Tax Rates and SALT Cap Effects, Tax Year 2024</span></a></li>
+<li><a href="#_Toc247530683"><span class="Hyperlink">Table 6. State and Local Taxes (SALT) Deduction Activity Among Filers with $50,000-$199,999 in Adjusted Gross Income, Tax Year 2023, Selected States</span></a></li>
+</ul>
+</div>
+</div><a name="Summary"></a><div class="ReportSummary">
+<p class="SummaryHeading">Summary</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Taxpayers who itemize their deductions may reduce their federal income tax liabilities by claiming a deduction for certain state and local taxes (SALT) paid, often called the "SALT deduction." The 2017 tax revision (<a class="ExternalLink" href="https://www.congress.gov/law/115/pub/97"><span class="Hyperlink">P.L. 115-97</span></a>, commonly referred to as the Tax Cuts and Jobs Act, or TCJA) made changes to the SALT deduction. Most notably, the TCJA established a temporary limit, or "SALT cap," on the amounts that could be claimed as SALT deductions for tax years 2018 through 2025. The SALT cap was set to $10,000 (and $5,000 for married taxpayers filing separately). </p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a>, the FY2025 reconciliation law, modified the SALT cap in future tax years and made it a permanent part of the tax code. For tax year 2025, those changes include (1) increasing the cap to $40,000 for most filers with incomes below $500,000; and (2) lowering the cap for higher-income taxpayers, so that most filers with incomes of $600,000 or greater are subject to a cap of $10,000. Tax years 2026 through 2029 retain that cap structure, with annual 1% increases to the relevant income thresholds. The SALT cap is then scheduled to revert to $10,000 for all taxpayers for tax years after 2029 (with no 1% annual increase). The changes enacted in <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> and the TCJA have considerably affected SALT deduction activity. The increased value of the standard deduction (roughly doubling from its pre-TCJA value), along with increased limitations on SALT and other itemized deductions, have significantly reduced the number of SALT deduction claims relative to pre-TCJA levels. The Joint Committee on Taxation (JCT) estimates that the percentage of returns claiming a SALT deduction will have declined from 31% in 2017 (the last year without a SALT cap) to 12% in tax year 2025.</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The SALT deduction shifts some of the burden of state and local taxes from taxpayers to the federal government. By reducing the deduction's value, the SALT cap increases the cost of state and local taxes to taxpayers. That may affect state and local tax and spending behavior, as reductions in state and local revenues from increased sensitivity to SALT-eligible tax rates must be offset by reductions in outlays or increases in other revenues to maintain budget outcomes. The estimated reduction in federal revenues from the SALT deduction declined from 7.7% of all state and local government tax collections from SALT-eligible taxes in 2017 to 1.1% in 2025. </p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">There is considerable variation in state and local taxes across the country, so the effect of the SALT cap on the SALT deduction's value varies significantly across state and local areas. For instance, Internal Revenue Service (IRS) data from 2023—with the SALT cap as established by TCJA but before the changes enacted through <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a>—showed that, on average, taxpayers claimed about $14,100 more than they could deduct, though it varied from $34,800 in the state with the greatest difference (New York) to $1,800 in the state with the lowest difference (Alaska).</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The SALT deduction predominantly affects high-income taxpayers. State and local tax payments tend to increase with income, both as a direct function of the income tax structure and because higher incomes lead to increased consumption and thus increased sales and property tax payments. Increased income, therefore, makes higher-income taxpayers more likely to make SALT-eligible tax payments in amounts exceeding the SALT cap. The benefit of SALT deductions in terms of tax savings is also larger for taxpayers with higher incomes because a federal tax deduction's value is proportional to the taxpayer's marginal income tax rate. The lowered cap levels for very-high-income taxpayers enacted through <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> reduce—but do not eliminate—the degree to which the SALT deduction disproportionately benefits high-income taxpayers. The JCT estimates that filers with incomes of $200,000 or more will represent 13% of all tax units and receive 78% of the SALT deduction's tax benefits in the 2025 tax year, while filers with incomes under $50,000 will represent 38% of all tax units and claim less than 1% of SALT benefits.</p>
+<hr color="#003399"/>
+</div><a name="Content"></a><div class="ContentTitle"></div>
+<div class="ReportContent"><a name="_Toc194676217" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc194676103" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc194676021" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc192246836" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc192154482" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc34061456" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc34060232" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc33722655" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc33554237" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32222543" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32222510" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32222427" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32222386" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32222130" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32409661" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc33521573" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc192242695" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc192662593" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc192671992" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc193360719" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc193374619" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc193374822" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc194051549" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc194581582" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc31982021" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc32221579" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc240448339" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc31373262" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc25921028" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc25760167" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><a name="_Toc26172986" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Introduction</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc31982022"></a><a name="_Toc32221580"></a><a name="_Toc32222131"></a><a name="_Toc32222387"></a><a name="_Toc32222428"></a><a name="_Toc32222511"></a><a name="_Toc32222544"></a><a name="_Toc32409662"></a>Taxpayers who itemize their deductions may reduce their federal income tax liabilities by claiming a deduction for certain state and local taxes (SALT) paid, often called the "SALT deduction." The 2017 tax revision (<a class="ExternalLink" href="https://www.congress.gov/law/115/pub/97"><span class="Hyperlink">P.L. 115-97</span></a>, commonly referred to as the Tax Cuts and Jobs Act, or TCJA) established a limit, or "SALT cap," on annual SALT deduction claims of $5,000 for married taxpayers filing separately and $10,000 for all other filers beginning in tax year 2018. The cap as established by the TCJA was initially scheduled to expire after tax year 2025. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> made additional modifications to the SALT cap. For tax year 2025, the cap is (1) $40,000 for most filers with incomes below $500,000; and (2) lower for higher-income taxpayers, so that most filers with incomes of $600,000 or greater are subject to a cap of $10,000. Tax years 2026 through 2029 retain that cap structure, with annual 1% increases to the relevant income thresholds. The SALT cap is then scheduled to revert to $10,000 (with no 1% annual adjustment) for taxpayers of all incomes for all future tax years starting in 2030.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">By limiting the SALT deduction, the SALT cap increases the tax liabilities of certain taxpayers, which increases federal tax revenues relative to what otherwise would have been collected without a limitation in place. The SALT cap's effect on tax liability varies significantly with taxpayer income and with state and local tax rates. This report discusses the SALT cap's mechanics; analyzes its potential impact for different taxpayers, states, and localities; and summarizes recent legislative and regulatory developments pertinent to the SALT cap.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc33521574"></a><a name="_Toc33554238"></a><a name="_Toc33722656"></a><a name="_Toc34060233"></a><a name="_Toc34061457"></a><a name="_Toc192154483"></a><a name="_Toc192242696"></a><a name="_Toc192246837"></a><a name="_Toc192662594"></a><a name="_Toc192671993"></a><a name="_Toc193360720"></a><a name="_Toc193374620"></a><a name="_Toc193374823"></a><a name="_Toc194051550"></a><a name="_Toc194581583"></a><a name="_Toc194676022"></a><a name="_Toc194676104"></a><a name="_Toc194676218"></a><a name="_Toc240448340"></a><a name="_Toc240457493"></a><a name="_Toc240547185"></a><a name="_Toc240895547"></a><a name="_Toc247530685"></a>SALT Cap Mechanics and Revenue Effects</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Under current law, taxpayers who itemize deductions rather than claiming the standard deduction may reduce their federal taxable incomes by claiming the SALT deduction for certain state and local taxes. The state and local taxes eligible for the SALT deduction are income taxes, general sales taxes (claimed in lieu of income taxes), personal property taxes, and certain real property taxes not paid in the carrying on of a trade or business.<sup><a class="FootnoteLink" href="#fn1" name="ifn1" title="More detail on the state and local taxes ( SALT ) deduction is available in CRS Report RL32781, Federal Deductibility of State and Local Taxes , by Grant A. Driessen . Real property taxes are taxes on property that is permanently affixed to land.">1</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For taxpayers who would have itemized their deductions even without access to the SALT deduction, adding the SALT deduction further reduces their tax liability. The SALT deduction generates tax savings equal to the amount deducted multiplied by the taxpayer's marginal income tax rate. For example, a taxpayer with $6,000 of eligible state and local taxes and a top marginal tax rate of 37% would save $2,220 from the SALT deduction (i.e., $6,000 × 0.37). For taxpayers who would have claimed the standard deduction if they did not have access to the SALT deduction, the deduction generates tax savings equal to the difference between their tax liability if they had claimed the standard deduction and their total tax liability with itemized deductions (including the SALT deduction).<sup><a class="FootnoteLink" href="#fn2" name="ifn2" title="Throughout this report, the tax savings attributable to the SALT deduction is also referred to as the benefit from the deduction.">2</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The TCJA established a temporary SALT cap, initially set to $10,000 for all taxpayers except married taxpayers filing separately (for which the cap was $5,000 each). By limiting the SALT deduction available to certain taxpayers, the SALT cap decreases the tax savings associated with the deduction, thereby increasing federal revenues. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The TCJA also changed a number of tax code features (e.g., standard deduction amounts, marginal tax rates) that indirectly affect SALT deduction eligibility and the value of the tax savings it generates. The TCJA roughly doubled the standard deduction and limited other itemized deductions. The TCJA also prohibited SALT deduction claims on taxes paid on foreign real property for tax years 2018 through 2025.<sup><a class="FootnoteLink" href="#fn3" name="ifn3" title='For more information on the changes made through P.L. 115-97 , see CRS Report R45092, The 2017 Tax Revision (P.L. 115-97): Comparison to 2017 Tax Law . For more on the temporary components of the Tax Cuts and Jobs Act ( TCJA ) , see CRS Report R47846, Reference Table: Expiring Provisions in the "Tax Cuts and Jobs Act" (TCJA, P.L. 115-97) .'>3</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a>, the FY2025 reconciliation law, made additional modifications to the SALT cap, including by making the cap permanent law and establishing a larger SALT cap for taxpayers with incomes below a certain threshold for tax years 2026 through 2029. All cap and income thresholds apply to all taxpayers except married taxpayers filing separately, whose comparable values are half of the totals listed unless otherwise noted. For tax year 2025, <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> </p>
+<p class="BodyText" style="padding-left:36pt;text-indent:-18pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">(1) set the SALT cap to $40,000 for filers with modified adjusted gross incomes (MAGIs) of $500,000 or below; and </p>
+<p class="BodyText" style="padding-left:36pt;text-indent:-18pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">(2) lowered the cap for filers with MAGIs greater than $500,000, so that the cap is the greater of</p>
+<p class="BodyText" style="padding-left:45pt;text-indent:-13.5pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">(i) $40,000 less 30% of the amount by which the filer's adjusted gross income exceeds $500,000;<sup><a class="FootnoteLink" href="#fn4" name="ifn4" title='This report refers to both the modified adjust gross income (MAGI) and adjusted gross income (AGI) concepts. Relative to AGI, MAGI includes additional tax preferences, including the child tax credit and premium tax credit. For more on this distinction, see Internal Revenue Service, "Modified A djusted G ross I ncome," June 2026, https://www.irs.gov/credits-deductions/modified-adjusted-gross-income .'>4</a></sup> or</p>
+<p class="BodyText" style="padding-left:49.5pt;text-indent:-18pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">(ii) $10,000. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Tax years 2026 through 2029 retain the 2025 cap structure, with annual 1% increases applied to the relevant income and cap thresholds. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The SALT cap is then scheduled to revert to $10,000 for taxpayers of all incomes for all future tax years starting in 2030. <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> also made the prohibition on SALT claims for real foreign property permanent, slightly increased the value of the standard deduction relative to the changes enacted through the TCJA, and made many of the itemized deduction limitations established in the TCJA permanent. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The SALT cap, the increased value of the standard deduction (which means fewer people benefit from itemizing), and other tax changes enacted through P.L. 119-21 and the TCJA have both (1) reduced the number of taxpayers claiming the SALT deduction; and (2) reduced the total tax benefit provided to taxpayers who claim a SALT deduction. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="InternalLink" href="#_Ref25757197"><strong></strong><strong>Table 1</strong></a> shows the most recent estimates of reductions in federal revenues attributable to the SALT deduction, as projected by the Joint Committee on Taxation (JCT), from FY2025 through FY2029.<sup><a class="FootnoteLink" href="#fn5" name="ifn5" title="These revenue losses include the direct effect of the SALT cap and the indirect effect s of other TCJA changes to the tax code (e.g., standard deduction, marginal rates).">5</a></sup> The JCT projects that 12% of all taxpayers will have claimed a SALT deduction in tax year 2025, less than half the share from 2017 (31%), the final year before the SALT cap took effect.<sup><a class="FootnoteLink" href="#fn6" name="ifn6" title="U.S. Congress, Joint Committee on Taxation, Estimates of Federal Tax Expenditures for Fiscal Years 202 5 -202 9 , J oint committee print, JCX- 485 2 5 , 11 9 th Congress (GPO, 202 5 ).">6</a></sup></p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref25757197"></a><a name="_Toc22892117"></a><a name="_Toc25668320"></a><a name="_Toc25760164"></a><a name="_Toc25921025"></a><a name="_Toc26172983"></a><a name="_Toc31373258"></a><a name="_Toc31982017"></a><a name="_Toc32221575"></a><a name="_Toc32222129"></a><a name="_Toc32222381"></a><a name="_Toc32222422"></a><a name="_Toc32222505"></a><a name="_Toc32222539"></a><a name="_Toc32409657"></a><a name="_Toc33521569"></a><a name="_Toc33554233"></a><a name="_Toc33722651"></a><a name="_Toc34060228"></a><a name="_Toc34061452"></a><a name="_Toc192154479"></a><a name="_Toc192242691"></a><a name="_Toc192246832"></a><a name="_Toc192662586"></a><a name="_Toc192671984"></a><a name="_Toc193360711"></a><a name="_Toc193374611"></a><a name="_Toc193374814"></a><a name="_Toc194051541"></a><a name="_Toc194581574"></a><a name="_Toc194676013"></a><a name="_Toc194676095"></a><a name="_Toc194676209"></a><a name="_Toc240448347"></a><a name="_Toc240457486"></a><a name="_Toc240547178"></a><a name="_Toc240895540"></a><a name="_Toc247530678"></a>Table 1. Projected Revenue Losses from the SALT Deduction</p>
+<p class="TableSubTitle">(in billions of dollars)</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0.5pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:38.365367039999995pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">FY2025</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">FY2026</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">FY2027</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">FY2028</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">FY2029</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:38.365367039999995pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$49.1</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$59.5</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$61.2</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$63.1</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$65.5</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><a name="_Toc25760168"></a><a name="_Toc25921029"></a><a name="_Toc26172987"></a><a name="_Toc31373263"></a><a name="_Toc31982023"></a><a name="_Toc32221581"></a><a name="_Toc32222388"></a><a name="_Toc32222429"></a><a name="_Toc32222512"></a><a name="_Toc32222545"></a><a name="_Toc32409663"></a><a name="_Toc33521575"></a><a name="_Toc33554239"></a><a name="_Toc33722657"></a><strong>Source: </strong>U.S. Congress, Joint Committee on Taxation, <em>Estimates of Federal Tax Expenditures for Fiscal Years 202</em><em>5</em><em>-202</em><em>9</em>, Joint committee print, JCX-48525, 119<sup>th</sup> Congress (GPO, 2025).</p>
+</div>
+</div>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc34060234"></a><a name="_Toc34061458"></a><a name="_Toc192154484"></a><a name="_Toc192242697"></a><a name="_Toc192246838"></a><a name="_Toc192662595"></a><a name="_Toc192671994"></a><a name="_Toc193360721"></a><a name="_Toc193374621"></a><a name="_Toc193374824"></a><a name="_Toc194051551"></a><a name="_Toc194581584"></a><a name="_Toc194676023"></a><a name="_Toc194676105"></a><a name="_Toc194676219"></a><a name="_Toc240448341"></a><a name="_Toc240457494"></a><a name="_Toc240547186"></a><a name="_Toc240895548"></a><a name="_Toc247530686"></a>SALT Cap Effect on State and Local Governments</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The SALT deduction provides state and local governments with an increased ability to levy taxes by "discounting" (reducing the after-federal-tax cost of) state and local taxes to taxpayers. By limiting the deduction's benefits, the SALT cap increases the cost (or "price") of state and local taxes for affected taxpayers. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For example, consider a taxpayer with itemized deductions, a 35% marginal tax rate, and $20,000 in eligible SALT payments. Without the SALT cap, the net price of those taxes for the taxpayer would be $13,000 (or $20,000 × [1 − 0.35]), as the taxpayer can use the SALT deduction to reduce their federal taxes by $7,000. When a $10,000 SALT cap is imposed, the final price of those taxes rises to $16,500 (or $10,000 + [$10,000 × (1 − 0.35)]). </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">State and local governments raised a combined $1.8 trillion in individual income taxes, general sales taxes, and property taxes in 2024, an average of about $11,400 per federal income taxpayer.<sup><a class="FootnoteLink" href="#fn7" name="ifn7" title="Internal Revenue Service, SOI Tax Stats , Historic Table 2 , Tax Year 2023, https://www.irs.gov/statistics/soi-tax-stats-historic-table-2 ; U.S. Census Bureau, 20 24 State &amp; Local Government Finance Datasets and Table s , July 2026 , https://www.census.gov/data/datasets/2024/econ/local/public-use-datasets.html# ; and CRS calculations. The total of $1.8 trillion is for state FY2024; state fiscal years are typically from July 1 through June 30 and thus typically do not align w...">7</a></sup> State governments collected $1.0 trillion (56%) of that total, including the majority of the income and sales taxes. Local governments collected the remaining $0.8 trillion (44%), including the majority of property taxes.<sup><a class="FootnoteLink" href="#fn8" name="ifn8" title="Census Bureau, 20 24 State &amp; Local Government Finance Datasets and Table s .">8</a></sup> There is considerable geographic variation in the rates at which taxes are levied and in the incomes and prices to which those taxes apply.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Aggregate data suggest that the SALT cap and other changes enacted through the TCJA had a considerable effect on the benefit of the federal SALT deduction as a percentage of state and local taxes collected. The JCT estimated that in FY2017, the last year before the SALT cap and the TCJA took effect, the SALT deduction reduced federal revenues by $101 billion, or 7.7% of all state and local government tax collections from general sales, individual income, and property taxes in the 2017 tax year.<sup><a class="FootnoteLink" href="#fn9" name="ifn9" title="Joint Committee on Taxation (JCT), Estimates of Federal Tax Expenditures for Fiscal Years 2017-2021 , May 2018, JCX-34-18; and U.S. Census Bureau, 2017 Annual Survey of State &amp; Local Government Finances , January 2017, https://www.census.gov/data/datasets/2017/econ/local/public-use-datasets.html . The sum of property, general sales, and individual income taxes does not represent the true tax base for the SALT deduction, as (1) taxpayers can only claim one of income or general sales...">9</a></sup> In 2025, the $22 billion reduction in federal revenues attributable to the SALT deduction represented 1.1% of the comparable total from those state and local tax sources.<sup><a class="FootnoteLink" href="#fn10" name="ifn10" title="JCT, Estimates of Federal Tax Expenditures for Fiscal Years 20 24 -202 8 , December 2024, JCX-48-24, and U.S. Census Bureau, 20 24 Annual Survey of State &amp; Local Government Finances , July 2026.">10</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The basic economic law of demand—that there is an inverse relationship between the price of a good and the quantity demanded—suggests that by increasing the price of state and local taxes, the SALT cap causes a decline in the quantity demanded of state and local government activity. The size of the decline is a function of the sensitivity of public desire for state and local services, paid for by taxes, to changes in the prices of those services (i.e., the elasticity of demand). Research has found that state and local governments respond to federal tax changes with shifts in their own tax and spending practices.<sup><a class="FootnoteLink" href="#fn11" name="ifn11" title='Bradley Heim and Yulianti Abbas, "Does Federal Deductibility Affect State and Local Revenue Sources?" National Tax Journal , vo l . 68, no. 1 (2015), p. 33.'>11</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Response to the SALT cap could also be a function of its <em>salience</em>, or the public awareness of its effect on tax liability.<sup><a class="FootnoteLink" href="#fn12" name="ifn12" title='Research has demonstrated evidence of behavioral responses to changes in tax salience. See, for example, Amy Finkelstein, " E-Z Tax : Tax Salience and Tax Rates," Quarterly Journal of Economics , vol. 124, no. 3 (2009), p. 969.'>12</a></sup> <a name="_Toc22892121"></a><a name="_Toc25668325"></a><a name="_Toc25760169"></a><a name="_Toc25921030"></a><a name="_Toc26172988"></a><a name="_Toc31373264"></a>SALT cap salience may depend on awareness of the state and local taxes themselves, which can vary significantly across the types of taxes used by governments.<sup><a class="FootnoteLink" href="#fn13" name="ifn13" title="For more on how features of the tax system affect tax salience, see William Congdon et al., Policy and Choice : Public Finance T hrough the Lens of Behavioral Economics (Brookings Institution Press, 2011).">13</a></sup> Salience may be particularly low for taxpayers who take the standard deduction, but who would be better off itemizing their deductions if not for the SALT cap, as the SALT cap's effects may not be apparent in tax filing software. Taxpayers could also have difficulty differentiating SALT-cap-related liability changes from other changes enacted through the TCJA and <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a>. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc31982024"></a><a name="_Toc32221582"></a><a name="_Toc32222389"></a><a name="_Toc32222430"></a><a name="_Toc32222513"></a><a name="_Toc32222546"></a><a name="_Toc32409664"></a>State and local governments are generally limited in their ability to respond to shifts in demand for government services through changes in fiscal outcomes (i.e., increased deficits or reduced surpluses). Unlike the federal government, which has no enforceable balanced-budget requirement, most state and local governments are statutorily required to balance operating revenues and operating expenses over a one- or two-year period.<sup><a class="FootnoteLink" href="#fn14" name="ifn14" title="See National Conference of State Legislatures, NCSL Fiscal Brief: State Balanced Budget Provisions , October 2010.">14</a></sup> Governments with a binding balanced-budget requirement would therefore need to match any reduction in SALT revenues with reductions in spending or increases in other revenue sources.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc22892126"></a><a name="_Toc25668330"></a><a name="_Toc25760174"></a><a name="_Toc25921035"></a><a name="_Toc26172993"></a><a name="_Toc31373268"></a><a name="_Toc31982028"></a><a name="_Toc32221586"></a><a name="_Toc32222295"></a><a name="_Toc32222398"></a><a name="_Toc32222439"></a><a name="_Toc32222521"></a><a name="_Toc32222549"></a><a name="_Toc32409667"></a><a name="_Toc33521579"></a><a name="_Toc33554243"></a><a name="_Toc33722661"></a><a name="_Toc34060238"></a><a name="_Toc34061462"></a><a name="_Toc192154488"></a><a name="_Toc192242701"></a><a name="_Toc192246839"></a><a name="_Toc192662596"></a><a name="_Toc192671995"></a><a name="_Toc193360722"></a><a name="_Toc193374622"></a><a name="_Toc193374825"></a><a name="_Toc194051552"></a><a name="_Toc194581585"></a><a name="_Toc194676024"></a><a name="_Toc194676106"></a><a name="_Toc194676220"></a><a name="_Toc240448342"></a><a name="_Toc240457495"></a><a name="_Toc240547187"></a><a name="_Toc240895549"></a><a name="_Toc247530687"></a>Relevant State and Local Actions Since 2018</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">State and local responses to the SALT cap have varied across units of government. Some governments changed their tax codes to reduce the SALT cap's effects on their taxpayers, while others have taken legal action against the federal government. Federal and legal responses to those actions upheld the legality of the SALT cap and prohibited use of the "charitable workaround" that was designed to reduce SALT cap exposure, but allowed a "pass-through workaround" as a means of reducing the effects of the SALT cap. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The "charitable workaround" refers to laws enacted in certain states that provided taxpayers a credit against state taxes for charitable donations to state entities, which would then be eligible for the federal charitable deduction under Section 170 of the Internal Revenue Code.<span class="FootnoteReference"> </span>The Internal Revenue Service (IRS) has since issued a final ruling limiting the availability of Section 170 charitable deductions in such a way that would render the new charitable activity ineligible.<sup><a class="FootnoteLink" href="#fn15" name="ifn15" title='Department of the Treasury, "Treasury Issues Final Regulations on Charitable Contributions and State and Local Tax Credits," press release, June 11, 2019, https://home.treasury.gov/news/press-releases/sm705 .'>15</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Several states also took legal action related to the SALT cap following TCJA enactment, filing suit against the U.S. government in July 2018 and challenging the cap's constitutionality.<sup><a class="FootnoteLink" href="#fn16" name="ifn16" title='Jesse McKinley, " New York and New Jersey File Suit Against Trump Tax Plan," New York Times , July 17, 2018, https://www.nytimes.com/2018/07/17/nyregion/salt-taxes-deduction-lawsuit-trump-cuomo.html .'>16</a></sup><span class="FootnoteReference"> </span>A September 2019 federal district court ruling upheld the SALT cap's constitutionality, asserting that it did not unconstitutionally penalize certain jurisdictions.<sup><a class="FootnoteLink" href="#fn17" name="ifn17" title="Ben Casselman, &quot;Tax Law's Cap on State and Local Deductions Is Upheld by Court,&quot; New York Times , September 30, 2019, https://www.nytimes.com/2019/09/30/business/economy/state-local-tax.html .">17</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Other state actions to provide a so-called pass-through workaround more effectively reduced SALT cap exposure. The SALT cap does not limit SALT deductions associated with the carrying on of a trade or business, so taxpayers whose SALT tax payments are based on pass-through business income (including income from S corporations and partnerships) may not be subject to the SALT cap in the same manner as other taxpayers.<sup><a class="FootnoteLink" href="#fn18" name="ifn18" title="An S corporation is a corporation that elects to pass corporate income, losses, deductions, and credits through to its shareholders. C corporations, in contrast, form legal business entities that are taxed separately from their owners. The SALT cap applies to state and local corporate income taxes that are paid by non-pass-through businesses. Certain types of business entities, such as sole proprietorships and single-member LLCs, are generally excluded from eligibility for the pass-through w...">18</a></sup> Certain state governments have adjusted for this activity by enacting laws that levy or raise taxes on the pass-through business entity<em> itself</em><em> </em>that are offset (holding total tax revenues constant) by tax reductions for the individual income liabilities of pass-through business<em> </em><em>owners</em><em> </em>subject to the business entity tax increase.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A 2020 IRS notice clarified that pass-through business entities may claim SALT deductions in states where the tax burden is shifted from pass-through business owners to business entities, essentially excluding such income from the $10,000 limitation for affected individual owners.<sup><a class="FootnoteLink" href="#fn19" name="ifn19" title='IRS, " Forthcoming R egulations R egarding the D eductibility of P ayments by P artnerships and S C orporations for C ertain S tate and L ocal I ncome T axes ," November 9, 2020 , Notice 2020 75.'>19</a></sup> A 2026 review of state activity indicated that 38 of the 42 states with pass-through entity income taxes had enacted legislation intending to limit the SALT cap exposure of such tax payments.<sup><a class="FootnoteLink" href="#fn20" name="ifn20" title='American Institute of Certified Public Accountants, "State s with Enacted or Proposed Pass-Through Entity (PTE) Level Tax, " as of June 1, 2026 , map downloadable at https://www.aicpa-cima.com/resources/download/state-pass-through-entity-pte-map .'>20</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> did not modify the structure of the SALT deduction and SALT cap in a way that would affect the state and local actions described above.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc33521576"></a><a name="_Toc33554240"></a><a name="_Toc33722658"></a><a name="_Toc34060235"></a><a name="_Toc34061459"></a><a name="_Toc192154485"></a><a name="_Toc192242698"></a><a name="_Toc192246840"></a><a name="_Toc192662597"></a><a name="_Toc192671996"></a><a name="_Toc193360723"></a><a name="_Toc193374623"></a><a name="_Toc193374826"></a><a name="_Toc194051553"></a><a name="_Toc194581586"></a><a name="_Toc194676025"></a><a name="_Toc194676107"></a><a name="_Toc194676221"></a><a name="_Toc240448343"></a><a name="_Toc240457496"></a><a name="_Toc240547188"></a><a name="_Toc240895550"></a><a name="_Toc247530688"></a>Distributional Effects of the SALT Cap</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This section explores features of localities and households that influence the distribution and intensity of SALT cap effects on tax liability.<sup><a class="FootnoteLink" href="#fn21" name="ifn21" title="No assumptions are made concerning the presence and intensity of state and local government responses to the SALT cap.">21</a></sup> Available data indicate that the SALT cap's effects vary significantly across state and local jurisdictions and household income.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc22892122"></a><a name="_Toc25668326"></a><a name="_Toc25760170"></a><a name="_Toc25921031"></a><a name="_Toc26172989"></a><a name="_Toc31373265"></a><a name="_Toc31982025"></a><a name="_Toc32221583"></a><a name="_Toc32222390"></a><a name="_Toc32222431"></a><a name="_Toc32222514"></a><a name="_Toc32222547"></a><a name="_Toc32409665"></a><a name="_Toc33521577"></a><a name="_Toc33554241"></a><a name="_Toc33722659"></a><a name="_Toc34060236"></a><a name="_Toc34061460"></a><a name="_Toc192154486"></a><a name="_Toc192242699"></a><a name="_Toc192246841"></a><a name="_Toc192662598"></a><a name="_Toc192671997"></a><a name="_Toc193360724"></a><a name="_Toc193374624"></a><a name="_Toc193374827"></a><a name="_Toc194051554"></a><a name="_Toc194581587"></a><a name="_Toc194676026"></a><a name="_Toc194676108"></a><a name="_Toc194676222"></a><a name="_Toc240448344"></a><a name="_Toc240457497"></a><a name="_Toc240547189"></a><a name="_Toc240895551"></a><a name="_Toc247530689"></a>Distribution Across States and Localities </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">SALT cap effects are in part a function of state and local tax policies. For example, higher effective rates for taxes that qualify for the deduction (income taxes, general sales taxes, real and personal property taxes) would increase the amount of SALT-eligible tax payments for a taxpayer and therefore increase the probability that the taxpayer will have SALT deductions that exceed the cap. State and local tax rates could thus affect both the <em>number</em> of taxpayers with higher tax liability due to the SALT cap and the <em>amount </em>of taxes paid above the cap.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Differences in local incomes and price levels are another determinant of SALT cap effects. Wages and prices are the bases against which state and local governments levy SALT-eligible income, sales, and property taxes. Consider two households that are in separate localities and have different incomes but the same tax rates and the same purchasing power (i.e., the same "real" income). In other words, adjusting for their local price levels, each household is able to purchase the same amounts of goods and services. Although each household faces the same set of purchasing options on the public and private markets, the higher-income household facing higher price levels is more likely to have SALT payments in excess of the SALT cap.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">SALT cap effects will also vary based on the degree to which states are dependent on a single revenue source or multiple sources. This is because taxpayers may deduct either their income tax payments <em>or</em> their sales tax payments, but not both. For example, a single individual who pays $8,000 in state income taxes and $8,000 in state sales taxes—for a total of $16,000—can deduct only $8,000 of that total when paying their federal income taxes. By contrast, an individual who pays the same total amount of state taxes ($16,000) over the course of a year but pays that amount only in the form of <em>either </em>income taxes <em>or</em> sales taxes (for instance, if they live in a state that does not have an income tax or a sales tax) would have $16,000 of SALT-eligible tax payments. The SALT cap will therefore have a more significant effect in states that are exclusively dependent on income taxes or on sales taxes rather than on both forms of revenue.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The SALT cap will produce less differences across states and localities—and have a smaller effect generally—in tax years 2025 through 2029 relative to tax years 2018 through 2024, because the increase in the cap level for many taxpayers (to $40,000 in most cases) will mean that the cap no longer impacts their tax liability. A snapshot of the state-level variation of the SALT cap's effects can be seen in <a class="InternalLink" href="#_Ref193372465"><strong></strong><strong>Table 2</strong></a>. The rightmost column of that table shows the difference between the average SALT-eligible taxes claimed by filers taking the deduction (which reflects the amount paid) and the average final SALT deduction taken (which is subject to the cap); this is a proxy for the SALT cap's effect on average SALT deduction levels.<sup><a class="FootnoteLink" href="#fn22" name="ifn22" title="Final SALT deduction values will also include tax changes from other tax years and other relatively small factors that do not contribute to the SALT-eligible taxes total. This value also inherently does not capture any effects of the SALT cap on taxpayers who claimed the standard deduction in tax year 2022 but who would have itemized their deductions and claimed a SALT deduction if the SALT cap were not in effect for that tax year.">22</a></sup> (This difference is measuring changes in taxable income rather than the final tax benefit.) Nationwide, that difference was about $14,100 per SALT claimant in tax year 2023, but there was considerable variation in the value across states, with the highest state difference (New York, at $34,800) being almost 20 times greater than the lowest state difference (Alaska with $1,800). More generally, <a class="InternalLink" href="#_Ref193372465"><strong></strong><strong>Table 2</strong></a> shows great state-level variation in the share of filers claiming the SALT deduction across states, with the share in the highest area (DC at 19.7%) more than eight times as large as the share in the lowest area (Puerto Rico at 2.4%). (DC and Puerto Rico are treated as state-level entities for the purposes of these calculations.)</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref193372465"></a><a name="_Toc192242692"></a><a name="_Toc192246833"></a><a name="_Toc192662587"></a><a name="_Toc192671985"></a><a name="_Toc193360712"></a><a name="_Toc193374612"></a><a name="_Toc193374815"></a><a name="_Toc194051542"></a><a name="_Toc194581575"></a><a name="_Toc194676014"></a><a name="_Toc194676096"></a><a name="_Toc194676210"></a><a name="_Toc240448348"></a><a name="_Toc240457487"></a><a name="_Toc240547179"></a><a name="_Toc240895541"></a><a name="_Toc247530679"></a>Table 2. State and Local Taxes (SALT) Deduction Activity by State, Tax Year 2023</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0.5pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:21.96139392pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>State</strong></p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>Average Income, All Filers</strong></p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>% of All Filers with SALT Claim</strong></p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>SALT</strong><strong>-</strong><strong>Eligible Taxes</strong><strong>,</strong><strong> </strong><strong>Average</strong><strong> </strong><strong>per Claimant</strong></p>
+</td>
+<td style="width:33.95775744pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>SALT Deduction</strong><strong> </strong><strong>w</strong><strong>ith </strong><strong>Cap</strong><strong>, </strong><strong>Average</strong><strong> </strong><strong>per Claimant</strong></p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>SALT-Eligible Taxes</strong><strong> Minus </strong><strong>Deduction Claimed, </strong><strong>Average</strong><strong> </strong><strong>per Claimant</strong></p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NY</p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$107,500</p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">9.7%</p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$44,100</p>
+</td>
+<td style="width:33.95775744pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,300</p>
+</td>
+<td style="width:33.919430399999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$34,800</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">CT</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$121,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">10.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$36,800</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$27,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">CA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$111,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">14.8%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$32,600</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$23,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">DC</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$143,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">19.7%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$32,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$23,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NJ</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$111,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">12.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$29,000</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,800</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$121,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.8%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$26,900</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$17,900</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">VT</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$83,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$25,600</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$17,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MN</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$94,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$22,900</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$14,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>U.S. Average</strong></p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$95,200</strong></p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>9.2%</strong></p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$22,400</strong></p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$8,300</strong></p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$14,100</strong></p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">IL</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$99,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.4%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$22,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$14,000</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">OR</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$87,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$22,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$13,900</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">ME</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$80,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.8%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$22,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$13,800</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">WY</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$110,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.4%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$18,300</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$12,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">PR</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$57,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">2.4%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,800</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$11,900</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MT</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$85,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.0%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,900</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$11,800</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">WI</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$86,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$11,300</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">PA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$90,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">6.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,400</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$11,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">KS</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$85,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">6.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$11,000</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">HI</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$84,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.2%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$18,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,700</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MD</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$100,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">19.2%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$19,400</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,700</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MI</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$81,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$18,900</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,600</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">VA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$102,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">13.1%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$18,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,300</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">RI</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$87,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.0%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$18,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">OH</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$80,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.2%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$17,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,900</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">AR</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$79,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.7%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$16,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,700</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">DE</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$88,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">9.3%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$17,100</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">IN</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$78,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.4%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$17,000</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,200</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">KY</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$73,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.3%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$17,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,200</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MO</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$83,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">6.1%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$16,400</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,600</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">CO</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$101,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.1%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$16,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">IA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$86,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$16,000</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NH</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$108,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">7.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$16,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,200</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">WV</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$68,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">3.3%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,800</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,200</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">SC</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$80,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">7.5%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,600</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">FL</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$98,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">7.7%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,400</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,000</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">ID</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$86,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.2%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$14,900</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NC</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$84,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.0%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">GA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$84,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.4%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,300</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">ND</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$98,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">4.8%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$13,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">UT</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$94,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">13.3%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">LA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$73,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.8%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$13,400</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NV</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$95,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.7%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$13,000</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">OK</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$77,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">6.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$13,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NE</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$87,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">6.1%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$14,000</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,900</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">AZ</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$89,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">8.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$12,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,700</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,800</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NM</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$69,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$12,800</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,300</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">AL</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$77,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">7.3%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$12,100</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,000</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,100</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">MS</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$65,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">6.3%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$11,400</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,900</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">TX</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$92,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">7.5%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$12,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$7,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,600</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">WA</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$114,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$12,500</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">SD</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$90,800</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">4.6%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,800</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,500</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,300</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">TN</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$86,900</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.9%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,700</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,200</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$3,500</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:21.96139392pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">AK</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$90,100</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.1%</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,200</p>
+</td>
+<td style="width:33.95775744pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,400</p>
+</td>
+<td style="width:33.919430399999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$1,800</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source: </strong>Internal Revenue Service, <em>SOI Tax Stats</em>, Historic Table 2, Tax Year 2023, <a class="ExternalLink" href="https://www.irs.gov/statistics/soi-tax-stats-historic-table-2"><span class="Hyperlink">https://www.irs.gov/</span><span class="Hyperlink"></span><span class="Hyperlink">statistics/</span><span class="Hyperlink"></span><span class="Hyperlink">soi-tax-stats-historic-table-2</span></a>. Calculations performed by CRS.</p>
+<p class="TableNote"><strong>Notes: </strong>"Cap" refers to the SALT cap, a statutory limit on the amounts that can be claimed as SALT deductions on federal taxes. Rows are sorted by the rightmost column, which shows the difference between the average SALT-eligible taxes claimed by filers taking the deduction before the cap was applied and the average final value of the SALT deduction claim with the cap; this is a proxy for the SALT cap's effect on average SALT deduction levels. Dollar amounts reflect taxable income, not tax liability. "Average Income" reflects adjusted gross income (AGI). Calculations exclude taxpayers with negative AGIs. "U.S. Average" reflects the average across nationwide tax units. Dollar amounts are rounded to the nearest hundred. Puerto Rico (PR) and the District of Columbia (DC) are treated as state-level entities for the purposes of this table.</p>
+</div>
+</div>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc33722660"></a><a name="_Toc34060237"></a><a name="_Toc34061461"></a><a name="_Toc192154487"></a><a name="_Toc192242700"></a><a name="_Toc192246842"></a><a name="_Toc192662599"></a><a name="_Toc192671998"></a><a name="_Toc193360725"></a><a name="_Toc193374625"></a><a name="_Toc193374828"></a><a name="_Toc194051555"></a><a name="_Toc194581588"></a><a name="_Toc194676027"></a><a name="_Toc194676109"></a><a name="_Toc194676223"></a><a name="_Toc240448345"></a><a name="_Toc240457498"></a><a name="_Toc240547190"></a><a name="_Toc240895552"></a><a name="_Toc247530690"></a>Distribution Across Income Levels</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc22892118"></a><a name="_Toc25668322"></a><a name="_Toc25760166"></a><a name="_Toc25921026"></a><a name="_Toc26172984"></a><a name="_Toc31373259"></a><a name="_Toc31982018"></a><a name="_Toc32221576"></a><a name="_Toc32222285"></a><a name="_Toc32222383"></a><a name="_Toc32222424"></a><a name="_Toc32222507"></a><a name="_Toc32222540"></a><a name="_Toc32409658"></a>As with other tax deductions, the SALT deduction benefits high-income taxpayers more than low-income taxpayers. Three factors explain this pattern: (1) higher incomes lead to more state and local income taxes and are correlated with higher sales and property tax payments stemming from higher spending; (2) filers with higher incomes tend to benefit more from other itemized deductions, making itemization (and SALT deduction eligibility) more likely; and (3) taxpayers with higher incomes are subject to higher marginal tax rates, so each dollar deducted from tax liability results in greater tax savings.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="InternalLink" href="#_Ref193363312"><strong></strong><strong>Table 3</strong></a> includes some of the same SALT deduction concepts shown in <a class="InternalLink" href="#_Ref193372465"><strong></strong><strong>Table 2</strong></a>, but instead focuses on how those measures change across levels of taxpayer income in tax year 2023, before the changes enacted by P.L. 119-21 took effect. The difference between SALT-eligible taxes claimed and the final SALT deduction taken was $37,900 for the average SALT claimant with adjusted gross income (AGI) above $200,000. This is about 15 times as high as that of the average claimant with AGI between $50,000 and $200,000 ($2,600) and more than 50 times as high as the average claimant with AGI of less than $50,000 ($600).<sup><a class="FootnoteLink" href="#fn23" name="ifn23" title="Final SALT deduction values will also include tax changes from other tax years and other relatively small factors that do not contribute to the SALT-eligible taxes total. This value also inherently does not capture any effects of the SALT cap on taxpayers who claimed the standard deduction in tax year 2022 but who would have itemized their deductions and claimed a SALT deduction if the SALT cap were not effective for that tax year.">23</a></sup> Similarly, the share of all taxpayers in each income category claiming a SALT deduction increased with income, from 2% of filers with AGI less than $50,000 to 36% for filers with AGI of $200,000 or more.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref193363312"></a><a name="_Toc192662588"></a><a name="_Toc192671986"></a><a name="_Toc193360713"></a><a name="_Toc193374613"></a><a name="_Toc193374816"></a><a name="_Toc194051543"></a><a name="_Toc194581576"></a><a name="_Toc194676015"></a><a name="_Toc194676097"></a><a name="_Toc194676211"></a><a name="_Toc240448349"></a><a name="_Toc240457488"></a><a name="_Toc240547180"></a><a name="_Toc240895542"></a><a name="_Toc247530680"></a>Table 3. State and Local Taxes (SALT) Deduction Activity by Adjusted Gross Income, Tax Year 2023</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:38.365367039999995pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Adjusted Gross Income</p>
+</td>
+<td style="width:38.40369408pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of All Filers with SALT Claim</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">SALT-Eligible Taxes, Average <br/>per Claimant</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">SALT Deduction with Cap, Average per Claimant</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">SALT-Eligible Taxes Minus Deduction Claimed, Average per Claimant</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:38.365367039999995pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">Less than $50,000</p>
+</td>
+<td style="width:38.40369408pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">2.1%</p>
+</td>
+<td style="width:38.327040000000004pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,900</p>
+</td>
+<td style="width:38.28871296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,300</p>
+</td>
+<td style="width:38.28871296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$600</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:38.365367039999995pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$50,000-$199,999</p>
+</td>
+<td style="width:38.40369408pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">12.2%</p>
+</td>
+<td style="width:38.327040000000004pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,600</p>
+</td>
+<td style="width:38.28871296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,000</p>
+</td>
+<td style="width:38.28871296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$2,600</p>
+</td>
+</tr>
+<tr style="height:4pt;">
+<td style="width:38.365367039999995pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">More than $199,999</p>
+</td>
+<td style="width:38.40369408pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">36.4%</p>
+</td>
+<td style="width:38.327040000000004pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$47,700</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$9,800</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$37,900</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source: </strong>Internal Revenue Service, <em>SOI Tax Stats</em>, Historic Table 2, Tax Year 2023, <a class="ExternalLink" href="https://www.irs.gov/statistics/soi-tax-stats-historic-table-2"><span class="Hyperlink">https://www.irs.gov/</span><span class="Hyperlink"></span><span class="Hyperlink">statistics/</span><span class="Hyperlink"></span><span class="Hyperlink">soi-tax-stats-historic-table-2</span></a>. Calculations performed by CRS.</p>
+<p class="TableNote"><strong>Notes: </strong>Dollar amounts reflect taxable income, not tax liability. Calculations exclude taxpayers with negative adjusted gross incomes. Dollar amounts rounded to the nearest hundred.</p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The modified SALT cap created by <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> for tax years 2025 through 2029 will modify, but not eliminate, some of the income disparities produced by the SALT deduction. More specifically, the $40,000 SALT cap for taxpayers with MAGIs below $500,000 in tax years 2025 through 2029 will mean that many taxpayers who would have been affected by a $10,000 cap will no longer have any tax liability effects from the new, higher cap level. The JCT estimates that 87% of taxpayers claiming a SALT deduction will have less than $500,000 in income in tax year 2025.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="InternalLink" href="#_Ref33523338"><strong></strong><strong>Table 4</strong></a> shows the JCT projections of SALT deduction tax benefits (rather than the deduction amounts provided in <a class="InternalLink" href="#_Ref193363312"><strong></strong><strong>Table 3</strong></a>) by income class in tax years 2017 (the last year before the TCJA took effect), 2024 (the last year the TCJA changes were in full effect), and 2025 (the first year P.L. 119-21 changes became effective). Taxpayers with incomes (AGIs) of $200,000 or higher received the majority of SALT benefits in all years, with their highest share expected in 2025 (78%), followed by 2017 (71%) and 2024 (65%). Shares for taxpayers with incomes from $50,000 to $199,999 were highest in 2024 (34%), followed by 2017 (29%) and 2025 (22%). Taxpayers with incomes less than $50,000 received less than 1% of the SALT benefit share in all three years. </p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:NaNpt;">
+<p class="TableTitle"><a name="_Ref33523338"></a><a name="_Toc33521570"></a><a name="_Toc33554234"></a><a name="_Toc33722652"></a><a name="_Toc34060229"></a><a name="_Toc34061453"></a><a name="_Toc192154480"></a><a name="_Toc192242693"></a><a name="_Toc192246834"></a><a name="_Toc192662589"></a><a name="_Toc192671987"></a><a name="_Toc193360714"></a><a name="_Toc193374614"></a><a name="_Toc193374817"></a><a name="_Toc194051544"></a><a name="_Toc194581577"></a><a name="_Toc194676016"></a><a name="_Toc194676098"></a><a name="_Toc194676212"></a><a name="_Toc240448350"></a><a name="_Toc240457489"></a><a name="_Toc240547181"></a><a name="_Toc240895543"></a><a name="_Toc247530681"></a>Table 4. Estimated Income Distribution of State and Local Taxes (SALT) Deduction Benefit, Tax Years 2017, 2024, and 2025</p>
+</div>
+<table class="ReportTable" style="width:NaNpt;border-top:0pt;border-left:0;border-bottom:0.5pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:54pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom"> <p class="TableTextHeading" style="text-align:right;"></p>
+</td>
+<td colspan="3" style="border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Tax Year 2017</p>
+</td>
+<td colspan="3" style="border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Tax Year 2024</p>
+</td>
+<td colspan="3" style="border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableTextHeading" style="text-align:center;">Tax Year 2025</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:54pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Adjusted Gross Income </p>
+</td>
+<td style="width:45pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of All Returns</p>
+</td>
+<td style="width:54pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of Itemized Returns</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of SALT Benefit</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of All Returns</p>
+</td>
+<td style="width:45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of Itemized Returns</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of SALT Benefit</p>
+</td>
+<td style="width:36pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of All Returns</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of Itemized Returns</p>
+</td>
+<td style="width:36pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">% of SALT Benefit</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:54pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">Less than $50,000</p>
+</td>
+<td style="width:45pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">52.7%</p>
+</td>
+<td style="width:54pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">12.8%</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.6%</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">39.9%</p>
+</td>
+<td style="width:45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.1%</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.6%</p>
+</td>
+<td style="width:36pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">38.2%</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">3.3%</p>
+</td>
+<td style="width:36pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.3%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:54pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$50,000-$199,999</p>
+</td>
+<td style="width:45pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">41.6%</p>
+</td>
+<td style="width:54pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">68.0%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">28.9%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;padding-right:-2.15pt;">48.6%</p>
+</td>
+<td style="width:45pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;padding-right:-2.15pt;">51.4%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">34.3%</p>
+</td>
+<td style="width:36pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">49.3%</p>
+</td>
+<td style="width:40.5pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">43.3%</p>
+</td>
+<td style="width:36pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">21.7%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:54pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">More than $199,999</p>
+</td>
+<td style="width:45pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">5.7%</p>
+</td>
+<td style="width:54pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">19.2%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">70.6%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">11.5%</p>
+</td>
+<td style="width:45pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">43.5%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">65.1%</p>
+</td>
+<td style="width:36pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">12.6%</p>
+</td>
+<td style="width:40.5pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">53.4%</p>
+</td>
+<td style="width:36pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">78.0%</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:NaNpt;">
+<p class="TableSource"><strong>Source: </strong>Joint Committee on Taxation, <em>Estimates of Federal Tax Expenditures </em><em>f</em><em>or Fiscal Years 201</em><em>6</em><em>-202</em><em>0</em>, January 2017, JCX-3-17; Joint Committee on Taxation, <em>Estimates of Federal Tax Expenditures </em><em>f</em><em>or Fiscal Years 20</em><em>24</em><em>-202</em><em>8</em>, December 2024, JCX-48-24; and Joint Committee on Taxation, <em>Estimates of Federal Tax Expenditures </em><em>f</em><em>or Fiscal Years 20</em><em>25</em><em>-202</em><em>9</em>, December 2025, JCX-45-25.</p>
+<p class="TableNote"><strong>Notes: </strong>The SALT benefit is equal to the tax savings associated with the deduction. Table does not include dependent taxpayers or taxpayers with negative adjusted gross incomes. The income measure includes tax-exempt cash payments and benefits. The "% of Itemized Returns" refers to the share of all itemized tax returns that fall within the given income range. </p>
+</div>
+</div>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc192671999"></a><a name="_Toc193360726"></a><a name="_Toc193374626"></a><a name="_Toc193374829"></a><a name="_Toc194051556"></a><a name="_Toc194581589"></a><a name="_Toc194676028"></a><a name="_Toc194676110"></a><a name="_Toc194676224"></a><a name="_Toc240448346"></a><a name="_Toc240457499"></a><a name="_Toc240547191"></a><a name="_Toc240895553"></a><a name="_Toc247530691"></a>Interaction of Income and State and Local Jurisdictions</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The composition of state and local taxes also affects the SALT cap's ultimate effect on taxpayers within a local jurisdiction. <a class="InternalLink" href="#_Ref32222572"><strong></strong><strong>Table 5</strong></a> illustrates how SALT cap burden distribution can differ when the composition of state and local taxes changes while holding total tax revenue constant. The example uses the $10,000 cap from tax year 2024 to remove filer income as a variable in determining the cap, but the general principle also applies to the SALT cap imposed in tax years 2025 through 2029.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In both hypothetical jurisdictions, total tax revenues are $44,000. In Jurisdiction I, high income tax rates relative to property tax rates generate higher income tax payments, and the SALT cap burden falls on Tax Units A and B, the taxpayers with higher incomes. In Jurisdiction II, property tax rates are higher than income tax rates, and the SALT cap burden falls on Tax Units A and C, the taxpayers with higher property values. More of the state and local tax revenue in Jurisdiction II is above the SALT cap, so with total state and local tax revenues being the same in the two jurisdictions, altogether taxpayers in Jurisdiction II deduct less on their federal income tax returns than their counterparts in Jurisdiction I. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This analysis highlights the importance of state and local tax structures in determining the SALT cap's effect on taxpayer liability even when holding the average level of taxes constant. This structural variation in taxability also has important intergenerational effects, as individuals and families exhibit different earning, spending, and homeownership behaviors as they age. For example, sales taxes fall disproportionately on retirees, who often spend above their incomes (as they draw down on their savings), while income taxes fall disproportionately on workers in their prime earning years.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:NaNpt;">
+<p class="TableTitle"><a name="_Ref32222572"></a><a name="_Toc31982019"></a><a name="_Toc32221577"></a><a name="_Toc32222286"></a><a name="_Toc32222384"></a><a name="_Toc32222425"></a><a name="_Toc32222508"></a><a name="_Toc32222541"></a><a name="_Toc32409659"></a><a name="_Toc33521571"></a><a name="_Toc33554235"></a><a name="_Toc33722653"></a><a name="_Toc34060230"></a><a name="_Toc34061454"></a><a name="_Toc192154481"></a><a name="_Toc192242694"></a><a name="_Toc192246835"></a><a name="_Toc192662590"></a><a name="_Toc192671988"></a><a name="_Toc193360715"></a><a name="_Toc193374615"></a><a name="_Toc193374818"></a><a name="_Toc194051545"></a><a name="_Toc194581578"></a><a name="_Toc194676017"></a><a name="_Toc194676099"></a><a name="_Toc194676213"></a><a name="_Toc240448351"></a><a name="_Toc240457490"></a><a name="_Toc240547182"></a><a name="_Toc240895544"></a><a name="_Toc247530682"></a>Table 5. Illustrative Example: State and Local Tax Rates and SALT Cap Effects, Tax Year 2024</p>
+</div>
+<table class="ReportTable" style="width:NaNpt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="height:20.3pt;">
+<td style="width:31.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="middle"> <p class="TableTextHeading" style="text-align:center;"></p>
+</td>
+<td style="width:44.45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="middle"> <p class="TableTextHeading" style="text-align:center;"></p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom"> <p class="TableTextHeading" style="text-align:center;"></p>
+</td>
+<td colspan="4" style="border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Jurisdiction I<br/>Income Tax Rate &gt; Property Tax Rate</p>
+</td>
+<td colspan="4" style="border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Jurisdiction II<br/>Property Tax Rate &gt; Income Tax Rate</p>
+</td>
+</tr>
+<tr style="height:24.8pt;">
+<td style="width:31.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Tax Unit</p>
+</td>
+<td style="width:44.45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Inc.</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Prop. Value</p>
+</td>
+<td style="width:45.55pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Eff. Inc. Tax %</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Eff. Prop. Tax %</p>
+</td>
+<td style="width:50.8pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">State and Local Taxes</p>
+</td>
+<td style="width:50.45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Amt. Above SALT Cap</p>
+</td>
+<td style="width:41.3pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Eff. Inc. Tax %</p>
+</td>
+<td style="width:39.7pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Eff. Prop. Tax %</p>
+</td>
+<td style="width:50.65pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">State and Local Taxes</p>
+</td>
+<td style="width:50.65pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:right;">Amt. Above SALT Cap</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">A</p>
+</td>
+<td style="width:44.45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$500K</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$750K</p>
+</td>
+<td style="width:45.55pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">3.0%</p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.5%</p>
+</td>
+<td style="width:50.8pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$18,750</p>
+</td>
+<td style="width:50.45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$8,750</p>
+</td>
+<td style="width:41.3pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">1.0%</p>
+</td>
+<td style="width:39.7pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">2.0%</p>
+</td>
+<td style="width:50.65pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$20,000</p>
+</td>
+<td style="width:50.65pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$10,000</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.5pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">B</p>
+</td>
+<td style="width:44.45pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$500K</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$50K</p>
+</td>
+<td style="width:45.55pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">3.0%</p>
+</td>
+<td style="width:40.5pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.5%</p>
+</td>
+<td style="width:50.8pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$15,250</p>
+</td>
+<td style="width:50.45pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,250</p>
+</td>
+<td style="width:41.3pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">1.0%</p>
+</td>
+<td style="width:39.7pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">2.0%</p>
+</td>
+<td style="width:50.65pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,000</p>
+</td>
+<td style="width:50.65pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$0</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.5pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">C</p>
+</td>
+<td style="width:44.45pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$100K</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$750K</p>
+</td>
+<td style="width:45.55pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">3.0%</p>
+</td>
+<td style="width:40.5pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.5%</p>
+</td>
+<td style="width:50.8pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,750</p>
+</td>
+<td style="width:50.45pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$0</p>
+</td>
+<td style="width:41.3pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">1.0%</p>
+</td>
+<td style="width:39.7pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">2.0%</p>
+</td>
+<td style="width:50.65pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$16,000</p>
+</td>
+<td style="width:50.65pt;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$6,000</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.5pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">D</p>
+</td>
+<td style="width:44.45pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$100K</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:center;">$50K</p>
+</td>
+<td style="width:45.55pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">3.0%</p>
+</td>
+<td style="width:40.5pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.5%</p>
+</td>
+<td style="width:50.8pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$3,250</p>
+</td>
+<td style="width:50.45pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$0</p>
+</td>
+<td style="width:41.3pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">1.0%</p>
+</td>
+<td style="width:39.7pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">2.0%</p>
+</td>
+<td style="width:50.65pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$2,000</p>
+</td>
+<td style="width:50.65pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;">$0</p>
+</td>
+</tr>
+<tr style="">
+<td colspan="2" style="border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style=""><strong>Total</strong></p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="middle"> <p class="TableText" style="text-align:center;"></p>
+</td>
+<td style="width:45.55pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top"> <p class="TableText" style="text-align:right;"></p>
+</td>
+<td style="width:40.5pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top"> <p class="TableText" style="text-align:right;"></p>
+</td>
+<td style="width:50.8pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$44</strong><strong>,000</strong></p>
+</td>
+<td style="width:50.45pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$14</strong><strong>,000</strong></p>
+</td>
+<td style="width:41.3pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top"> <p class="TableText" style="text-align:right;"></p>
+</td>
+<td style="width:39.7pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top"> <p class="TableText" style="text-align:right;"></p>
+</td>
+<td style="width:50.65pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$44</strong><strong>,000</strong></p>
+</td>
+<td style="width:50.65pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:1.45pt;padding-right:1.45pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$16</strong><strong>,000</strong></p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:NaNpt;">
+<p class="TableNote"><strong>Notes: </strong>Examples not intended to correlate to specific localities. SALT = state and local taxes. "SALT Cap" refers to the federal cap on SALT deductions. Eff. = Effective; Inc. = Income; Prop. = Property; Amt. = Amount. General sales taxes and other taxes subject to the SALT cap are assumed to be set to zero in the hypothetical jurisdictions. </p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong><a class="InternalLink" href="#_Ref193373644"></a></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong>Table </strong><strong>6</strong><strong></strong> illustrates how geographical jurisdictions and income can interact in determining the SALT cap's effect on taxpayers. The table shows SALT deduction activity for filers with AGIs between $50,000 and $200,000 in the states with the five highest and five lowest differences between precap SALT taxes claimed and final SALT deductions taken.<sup><a class="FootnoteLink" href="#fn24" name="ifn24" title="Final SALT deduction amounts will also include tax changes from other tax years and other relatively small factors that do not contribute to the SALT-eligible taxes total. This amount also inherently does not capture any effects of the SALT cap on taxpayers who claimed the standard deduction in tax year 2022 but who would have itemized their deductions and claimed a SALT deduction if the SALT cap were not effective for that tax year. For more on the TCJA's effect on itemized deductions, se...">24</a></sup> The overall SALT claimant shares among filers in this income category were relatively constant across both sets of states, ranging from 54% to 55% in the "high-difference" states and 50% to 56% in the "low-difference" states. The proxy for the SALT cap effect, however, was much higher in the high-difference states (a median value of $4,200) than in the low-difference states (a median of $700). In other words, middle-income SALT claimants from high-tax states were more likely to be affected by the SALT cap than middle-income SALT claimants from low-tax states. As with the general differences across states, middle class SALT benefit differences are also expected to be smaller under the cap changes in effect for tax years 2025 through 2029.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref193373644"></a><a name="_Toc192671989"></a><a name="_Toc193360716"></a><a name="_Toc193374616"></a><a name="_Toc193374819"></a><a name="_Toc194051546"></a><a name="_Toc194581579"></a><a name="_Toc194676018"></a><a name="_Toc194676100"></a><a name="_Toc194676214"></a><a name="_Toc240448352"></a><a name="_Toc240457491"></a><a name="_Toc240547183"></a><a name="_Toc240895545"></a><a name="_Toc247530683"></a>Table <strong></strong><strong></strong>6<strong></strong>. State and Local Taxes (SALT) Deduction Activity Among Filers with $50,000-$199,999 in Adjusted Gross Income, Tax Year 2023, Selected States</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td colspan="3" style="border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">States with Five Highest Average Differences Between SALT-Eligible Taxes and SALT Deduction Claimed</p>
+</td>
+<td colspan="3" style="border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">States with Five Lowest Average Differences Between SALT-Eligible Taxes and SALT Deduction Claimed</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.96475136pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>State</strong></p>
+</td>
+<td style="width:32.0030784pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>% of Total SALT Claimants</strong></p>
+</td>
+<td style="width:31.92642432pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>Average Difference</strong></p>
+</td>
+<td style="width:31.92642432pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>State</strong></p>
+</td>
+<td style="width:31.92642432pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>% of Total SALT Claimants</strong></p>
+</td>
+<td style="width:31.888097279999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableText" style="text-align:right;"><strong>Average Difference</strong></p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.96475136pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NY</p>
+</td>
+<td style="width:32.0030784pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">55%</p>
+</td>
+<td style="width:31.92642432pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$5,500</p>
+</td>
+<td style="width:31.92642432pt;border-top:0.5pt;border-top-style:solid;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">TX</p>
+</td>
+<td style="width:31.92642432pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">52%</p>
+</td>
+<td style="width:31.888097279999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$1,200</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.96475136pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">CT</p>
+</td>
+<td style="width:32.0030784pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">55%</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,000</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">WA</p>
+</td>
+<td style="width:31.92642432pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">51%</p>
+</td>
+<td style="width:31.888097279999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$1,400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.96475136pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">CA</p>
+</td>
+<td style="width:32.0030784pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">54%</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,200</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">SD</p>
+</td>
+<td style="width:31.92642432pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">50%</p>
+</td>
+<td style="width:31.888097279999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$700</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.96475136pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">DC</p>
+</td>
+<td style="width:32.0030784pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">54%</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0;border-bottom:0;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$3,200</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">TN</p>
+</td>
+<td style="width:31.92642432pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">50%</p>
+</td>
+<td style="width:31.888097279999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$400</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:31.96475136pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">NJ</p>
+</td>
+<td style="width:32.0030784pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">55%</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0.5pt;border-right-style:solid;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$4,300</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0.5pt;border-left-style:solid;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">AK</p>
+</td>
+<td style="width:31.92642432pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">56%</p>
+</td>
+<td style="width:31.888097279999996pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$500</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source: </strong>Internal Revenue Service, <em>SOI Tax Stats</em>, Historic Table 2, Tax Year 2023, <a class="ExternalLink" href="https://www.irs.gov/statistics/soi-tax-stats-historic-table-2"><span class="Hyperlink">https://www.irs.gov/</span><span class="Hyperlink"></span><span class="Hyperlink">statistics/</span><span class="Hyperlink"></span><span class="Hyperlink">soi-tax-stats-historic-table-2</span></a>. Calculations performed by CRS.</p>
+<p class="TableNote"><strong>Notes: </strong>Dollar amounts reflect changes in taxable income, not changes in tax liability. Calculations exclude taxpayers with negative adjusted gross incomes. The column "% of Total SALT Claimants" refers to the percentage of SALT claimants in a given state with incomes between $50,000 and $199,999. Average deduction values are rounded to the nearest hundred. "Difference" refers to the difference between the average SALT-eligible taxes claimed by filers taking the deduction before the federal SALT cap was applied and the average final SALT deduction taken with the cap; this is a proxy for the SALT cap's effect on average SALT deduction levels.</p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+</div>
+<div class="Acknowledgments">
+<a name="contactauthors"></a><br/><a name="acknowledgments"></a></div>
+<div class="Footnotes">
+<h1>Footnotes</h1>
+<table border="0" cellpadding="0" cellspacing="5" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn1" name="fn1">1</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> More detail on the state and local taxes (SALT) deduction is available in CRS Report RL32781, <a class="ExternalLink" href="http://www.crs.gov/Reports/RL32781"><em><span class="Hyperlink">Federal Deductibility of State and Local Taxes</span></em></a>, by Grant A. Driessen. Real property taxes are taxes on property that is permanently affixed to land.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn2" name="fn2">2</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Throughout this report, the <em>tax savings</em> attributable to the SALT deduction is also referred to as the <em>benefit</em> from the deduction.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn3" name="fn3">3</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For more information on the changes made through <a class="ExternalLink" href="https://www.congress.gov/law/115/pub/97"><span class="Hyperlink">P.L. 115-97</span></a>, see CRS Report R45092, <a class="ExternalLink" href="http://www.crs.gov/Reports/R45092"><em><span class="Hyperlink">The 2017 Tax Revision (P.L. 115-97): Comparison to 2017 Tax Law</span></em></a>. For more on the temporary components of the Tax Cuts and Jobs Act (TCJA), see CRS Report R47846, <a class="ExternalLink" href="http://www.crs.gov/Reports/R47846"><em><span class="Hyperlink">Reference Table: Expiring Provisions in the "Tax Cuts and Jobs Act" (TCJA, P.L. 115-97)</span></em></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn4" name="fn4">4</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> This report refers to both the modified adjust gross income (MAGI) and adjusted gross income (AGI) concepts. Relative to AGI, MAGI includes additional tax preferences, including the child tax credit and premium tax credit. For more on this distinction, see Internal Revenue Service, "Modified Adjusted Gross Income," June 2026, <a class="ExternalLink" href="https://www.irs.gov/credits-deductions/modified-adjusted-gross-income"><span class="Hyperlink">https://www.irs.gov/credits-deductions/modified-adjusted-gross-income</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn5" name="fn5">5</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> These revenue losses include the direct effect of the SALT cap and the indirect effects of other TCJA changes to the tax code (e.g., standard deduction, marginal rates).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn6" name="fn6">6</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> U.S. Congress, Joint Committee on Taxation, <em>Estimates of Federal Tax Expenditures for Fiscal Years 202</em><em>5</em><em>-202</em><em>9</em>, Joint committee print, JCX-48525, 119<sup>th</sup> Congress (GPO, 2025).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn7" name="fn7">7</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Internal Revenue Service, <em>SOI Tax Stats</em>, Historic Table 2, Tax Year 2023, <a class="ExternalLink" href="https://www.irs.gov/statistics/soi-tax-stats-historic-table-2"><span class="Hyperlink">https://www.irs.gov/statistics/soi-tax-stats-historic-table-2</span></a>; U.S. Census Bureau, <em>20</em><em>24</em><em> State &amp; Local Government Finance</em><em> Datasets and Table</em><em>s</em>, July 2026, <a class="ExternalLink" href="https://www.census.gov/data/datasets/2024/econ/local/public-use-datasets.html"><span class="Hyperlink">https://www.census.gov/data/datasets/2024/econ/local/public-use-datasets.html#</span></a>; and CRS calculations. The total of $1.8 trillion is for state FY2024; state fiscal years are typically from July 1 through June 30 and thus typically do not align with the federal tax year. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn8" name="fn8">8</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Census Bureau, <em>20</em><em>24</em><em> State &amp; Local Government Finance</em><em> </em><em>Datasets and Table</em><em>s</em>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn9" name="fn9">9</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Joint Committee on Taxation (JCT), <em>Estimates of Federal Tax Expenditures for Fiscal Years 2017-2021</em>, May 2018, JCX-34-18; and U.S. Census Bureau, <em>2017 Annual Survey of State &amp; Local Government Finances</em>, January 2017, <a class="ExternalLink" href="https://www.census.gov/data/datasets/2017/econ/local/public-use-datasets.html"><span class="Hyperlink">https://www.census.gov/data/datasets/2017/econ/local/public-use-datasets.html</span></a>. The sum of property, general sales, and individual income taxes does not represent the true tax base for the SALT deduction, as (1) taxpayers can only claim one of income or general sales taxes to deduct; (2) deductions for general sales taxes are claimed using a formula that does not match actual sales taxes paid; and (3) some taxes listed as corporate income may be eligible for the (individual) SALT deduction. These data cover the 2017 federal fiscal year, which does not align with most state and local fiscal years. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn10" name="fn10">10</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> JCT, <em>Estimates of Federal Tax Expenditures for Fiscal Years 20</em><em>24</em><em>-202</em><em>8</em>, December 2024, JCX-48-24, and U.S. Census Bureau, <em>20</em><em>24</em><em> Annual Survey of State &amp; Local Government Finances</em>, July 2026.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn11" name="fn11">11</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Bradley Heim and Yulianti Abbas, "Does Federal Deductibility Affect State and Local Revenue Sources?" <em>National Tax Journal</em>, vol. 68, no. 1 (2015), p. 33. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn12" name="fn12">12</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Research has demonstrated evidence of behavioral responses to changes in tax salience. See, for example, Amy Finkelstein, "<em>E-Z Tax</em>: Tax Salience and Tax Rates," <em>Quarterly Journal of Economics</em>, vol. 124, no. 3 (2009), p. 969.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn13" name="fn13">13</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For more on how features of the tax system affect tax salience, see William Congdon et al., <em>Policy and Choice</em><em>: Public Finance </em><em>T</em><em>hrough the Lens of Behavioral Economics</em> (Brookings Institution Press, 2011). </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn14" name="fn14">14</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See National Conference of State Legislatures, <em>NCSL Fiscal Brief: State Balanced Budget Provisions</em>, October 2010.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn15" name="fn15">15</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Department of the Treasury, "Treasury Issues Final Regulations on Charitable Contributions and State and Local Tax Credits," press release, June 11, 2019, <a class="ExternalLink" href="https://home.treasury.gov/news/press-releases/sm705"><span class="Hyperlink">https://home.treasury.gov/news/press-releases/sm705</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn16" name="fn16">16</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Jesse McKinley, "New York and New Jersey File Suit Against Trump Tax Plan," <em>New York Times</em>, July 17, 2018, <a class="ExternalLink" href="https://www.nytimes.com/2018/07/17/nyregion/salt-taxes-deduction-lawsuit-trump-cuomo.html"><span class="Hyperlink">https://www.nytimes.com/2018/07/17/nyregion/salt-taxes-deduction-lawsuit-trump-cuomo.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn17" name="fn17">17</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ben Casselman, "Tax Law's Cap on State and Local Deductions Is Upheld by Court," <em>New York Times</em>, September 30, 2019, <a class="ExternalLink" href="https://www.nytimes.com/2019/09/30/business/economy/state-local-tax.html"><span class="Hyperlink">https://www.nytimes.com/2019/09/30/business/economy/state-local-tax.html</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn18" name="fn18">18</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> An S corporation is a corporation that elects to pass corporate income, losses, deductions, and credits through to its shareholders. C corporations, in contrast, form legal business entities that are taxed separately from their owners. The SALT cap applies to state and local <em>corporate income taxes</em> that are paid by non-pass-through businesses. Certain types of business entities, such as sole proprietorships and single-member LLCs, are generally excluded from eligibility for the pass-through workaround.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn19" name="fn19">19</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> <span class="FootnoteTextChar">IRS,</span><span class="FootnoteTextChar"> </span><span class="FootnoteTextChar">"</span><span class="FootnoteTextChar">Forthcoming </span><span class="FootnoteTextChar">R</span><span class="FootnoteTextChar">egulations </span><span class="FootnoteTextChar">R</span><span class="FootnoteTextChar">egarding the </span><span class="FootnoteTextChar">D</span><span class="FootnoteTextChar">eductibility of </span><span class="FootnoteTextChar">P</span><span class="FootnoteTextChar">ayments by </span><span class="FootnoteTextChar">P</span><span class="FootnoteTextChar">artnerships and S </span><span class="FootnoteTextChar">C</span><span class="FootnoteTextChar">orporations for </span><span class="FootnoteTextChar">C</span><span class="FootnoteTextChar">ertain </span><span class="FootnoteTextChar">S</span><span class="FootnoteTextChar">tate and </span><span class="FootnoteTextChar">L</span><span class="FootnoteTextChar">ocal </span><span class="FootnoteTextChar">I</span><span class="FootnoteTextChar">ncome </span><span class="FootnoteTextChar">T</span><span class="FootnoteTextChar">axes</span><span class="FootnoteTextChar">," </span><span class="FootnoteTextChar">November 9, 2020</span><span class="FootnoteTextChar">, Notice 2020</span><span class="FootnoteTextChar">-75.</span></p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn20" name="fn20">20</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> American Institute of Certified Public Accountants, "States with Enacted or Proposed Pass-Through Entity (PTE) Level Tax," as of June 1, 2026, map downloadable at <a class="ExternalLink" href="https://www.aicpa-cima.com/resources/download/state-pass-through-entity-pte-map"><span class="Hyperlink">https://www.aicpa-cima.com/resources/download/state-pass-through-entity-pte-map</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn21" name="fn21">21</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> No assumptions are made concerning the presence and intensity of state and local government responses to the SALT cap.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn22" name="fn22">22</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Final SALT deduction values will also include tax changes from other tax years and other relatively small factors that do not contribute to the SALT-eligible taxes total. This value also inherently does not capture any effects of the SALT cap on taxpayers who claimed the standard deduction in tax year 2022 but who would have itemized their deductions and claimed a SALT deduction if the SALT cap were not in effect for that tax year.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn23" name="fn23">23</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Final SALT deduction values will also include tax changes from other tax years and other relatively small factors that do not contribute to the SALT-eligible taxes total. This value also inherently does not capture any effects of the SALT cap on taxpayers who claimed the standard deduction in tax year 2022 but who would have itemized their deductions and claimed a SALT deduction if the SALT cap were not effective for that tax year.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn24" name="fn24">24</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Final SALT deduction amounts will also include tax changes from other tax years and other relatively small factors that do not contribute to the SALT-eligible taxes total. This amount also inherently does not capture any effects of the SALT cap on taxpayers who claimed the standard deduction in tax year 2022 but who would have itemized their deductions and claimed a SALT deduction if the SALT cap were not effective for that tax year. For more on the TCJA's effect on itemized deductions, see CRS Insight IN12517, <a class="ExternalLink" href="http://www.crs.gov/Reports/IN12517"><em><span class="Hyperlink">Selected Issues in Tax Reform: Itemized Deductions</span></em></a>.</p>
+</td>
+</tr>
+</table>
+</div>
+</div>
