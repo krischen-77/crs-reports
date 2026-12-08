@@ -1,8 +1,6 @@
-**Official-current verification: 76/76. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
-Publication-date window (inclusive): **2026-11-30 to 2026-12-07**. Older archived files are retained.
+Publication-date window (inclusive): **2026-12-01 to 2026-12-08**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
@@ -76,21 +74,6 @@ Publication-date window (inclusive): **2026-11-30 to 2026-12-07**. Older archive
 | 2026-12-01 | IF12857 v2 | Elections and Voting: Policy and Legal Background for Congress | [PDF](pdf/in-focus/IF12857v2-2026-12-01-ce6a4df17d3979cb.pdf) | [Markdown](markdown/in-focus/IF12857v2-2026-12-01-ce6a4df17d3979cb.md) |
 | 2026-12-01 | IF11991 v40 | The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle | [PDF](pdf/in-focus/IF11991v40-2026-12-01-342ddadf57bbd497.pdf) | [Markdown](markdown/in-focus/IF11991v40-2026-12-01-342ddadf57bbd497.md) |
 | 2026-12-01 | IF10503 v10 | Constituent Services: Overview and Resources | [PDF](pdf/in-focus/IF10503v10-2026-12-01-c2bbefaad6052d38.pdf) | [Markdown](markdown/in-focus/IF10503v10-2026-12-01-c2bbefaad6052d38.md) |
-| 2026-11-30 | R49511 v3 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v3-2026-11-30-30a0fffb24b0f887.pdf) | [Markdown](markdown/reports/R49511v3-2026-11-30-30a0fffb24b0f887.md) |
-| 2026-11-30 | R49511 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v4-2026-11-30-67996a892af3a0ad.pdf) | [Markdown](markdown/reports/R49511v4-2026-11-30-67996a892af3a0ad.md) |
-| 2026-11-30 | R49510 v12 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v12-2026-11-30-bbffa5257058f96b.pdf) | [Markdown](markdown/reports/R49510v12-2026-11-30-bbffa5257058f96b.md) |
-| 2026-11-30 | R49510 v13 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.pdf) | [Markdown](markdown/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.md) |
-| 2026-11-30 | R49186 v5 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v5-2026-11-30-048ecd0cf26ff5a7.pdf) | [Markdown](markdown/reports/R49186v5-2026-11-30-048ecd0cf26ff5a7.md) |
-| 2026-11-30 | R49186 v6 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v6-2026-11-30-7dd735945dc2090d.pdf) | [Markdown](markdown/reports/R49186v6-2026-11-30-7dd735945dc2090d.md) |
-| 2026-11-30 | R43159 v24 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v24-2026-11-30-307c7355a62c5393.pdf) | [Markdown](markdown/reports/R43159v24-2026-11-30-307c7355a62c5393.md) |
-| 2026-11-30 | R43159 v22 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v22-2026-11-30-69e1047d72894678.pdf) | [Markdown](markdown/reports/R43159v22-2026-11-30-69e1047d72894678.md) |
-| 2026-11-30 | IN12591 v2 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v2-2026-11-30-60a58f947018aa1b.pdf) | [Markdown](markdown/insights/IN12591v2-2026-11-30-60a58f947018aa1b.md) |
-| 2026-11-30 | IN12591 v3 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v3-2026-11-30-75674d10d4e4c459.pdf) | [Markdown](markdown/insights/IN12591v3-2026-11-30-75674d10d4e4c459.md) |
-| 2026-11-30 | IN12591 v4 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v4-2026-11-30-a097715da9b9965e.pdf) | [Markdown](markdown/insights/IN12591v4-2026-11-30-a097715da9b9965e.md) |
-| 2026-11-30 | IF11274 v10 | Defense Primer: Active Component Enlisted Retention | [PDF](pdf/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.pdf) | [Markdown](markdown/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.md) |
-| 2026-11-30 | IF11016 v14 | Overview of Trade Policy Functions of the Executive Branch | [PDF](pdf/in-focus/IF11016v14-2026-11-30-2fe96a247ad33337.pdf) | [Markdown](markdown/in-focus/IF11016v14-2026-11-30-2fe96a247ad33337.md) |
-| 2026-11-30 | IF11016 v13 | Overview of Trade Policy Functions of the Executive Branch | [PDF](pdf/in-focus/IF11016v13-2026-11-30-7dde0444dfe8ec98.pdf) | [Markdown](markdown/in-focus/IF11016v13-2026-11-30-7dde0444dfe8ec98.md) |
-| 2026-11-30 | IF10986 v4 | Intellectual Property Law: A Brief Introduction | [PDF](pdf/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.pdf) | [Markdown](markdown/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.md) |
 
 ## Active reports updated in this window with older publication dates
 
@@ -105,9 +88,15 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-12-05 | 2025-06-30 | IF13048 v3 | International Trade Administration: Overview and Issues | [PDF](pdf/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.pdf) | [Markdown](markdown/in-focus/IF13048v3-2025-06-30-9a70cfd95b83f30d.md) |
 | 2026-12-04 | 2026-10-20 | R49490 v2 | Algorithmic Discrimination: Legal Principles | [PDF](pdf/reports/R49490v2-2026-10-20-12ba7bc6731a007d.pdf) | [Markdown](markdown/reports/R49490v2-2026-10-20-12ba7bc6731a007d.md) |
 | 2026-12-04 | 2026-10-29 | R46236 v14 | Brazil: Background and U.S. Relations | [PDF](pdf/reports/R46236v14-2026-10-29-338538717161c285.pdf) | [Markdown](markdown/reports/R46236v14-2026-10-29-338538717161c285.md) |
+| 2026-12-04 | 2026-11-30 | IN12591 v4 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v4-2026-11-30-a097715da9b9965e.pdf) | [Markdown](markdown/insights/IN12591v4-2026-11-30-a097715da9b9965e.md) |
 | 2026-12-04 | 2026-11-19 | IF11208 v19 | Pacific Island Countries: Background and Issues for Congress | [PDF](pdf/in-focus/IF11208v19-2026-11-19-dd68ddce60c78afb.pdf) | [Markdown](markdown/in-focus/IF11208v19-2026-11-19-dd68ddce60c78afb.md) |
 | 2026-12-03 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
+| 2026-12-02 | 2026-11-30 | R49511 v4 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Project Certainty Provisions | [PDF](pdf/reports/R49511v4-2026-11-30-67996a892af3a0ad.pdf) | [Markdown](markdown/reports/R49511v4-2026-11-30-67996a892af3a0ad.md) |
+| 2026-12-02 | 2026-11-30 | R49510 v13 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Division A, Title I, Including National Environmental Policy Act Provisions | [PDF](pdf/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.pdf) | [Markdown](markdown/reports/R49510v13-2026-11-30-eeecc6feeb0f43bf.md) |
 | 2026-12-02 | 2026-10-29 | R49495 v3 | Decommissioning Offshore Oil and Gas Infrastructure: Issues for Congress | [PDF](pdf/reports/R49495v3-2026-10-29-c5db96b2179f5924.pdf) | [Markdown](markdown/reports/R49495v3-2026-10-29-c5db96b2179f5924.md) |
+| 2026-12-02 | 2026-11-30 | R49186 v6 | Venezuela’s Post-Maduro Political Transition and U.S. Policy | [PDF](pdf/reports/R49186v6-2026-11-30-7dd735945dc2090d.pdf) | [Markdown](markdown/reports/R49186v6-2026-11-30-7dd735945dc2090d.md) |
+| 2026-12-02 | 2026-11-30 | R43159 v24 | Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs | [PDF](pdf/reports/R43159v24-2026-11-30-307c7355a62c5393.pdf) | [Markdown](markdown/reports/R43159v24-2026-11-30-307c7355a62c5393.md) |
+| 2026-12-02 | 2026-11-30 | IF11016 v14 | Overview of Trade Policy Functions of the Executive Branch | [PDF](pdf/in-focus/IF11016v14-2026-11-30-2fe96a247ad33337.pdf) | [Markdown](markdown/in-focus/IF11016v14-2026-11-30-2fe96a247ad33337.md) |
 | 2026-12-02 | 2026-11-27 | IF11007 v19 | Defense Primer: Personnel Tempo (PERSTEMPO) | [PDF](pdf/in-focus/IF11007v19-2026-11-27-04f3a36af7e0ab8d.pdf) | [Markdown](markdown/in-focus/IF11007v19-2026-11-27-04f3a36af7e0ab8d.md) |
 | 2026-12-01 | 2026-11-24 | R49492 v6 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of Clean Water Act Provisions | [PDF](pdf/reports/R49492v6-2026-11-24-f121ae7f41883559.pdf) | [Markdown](markdown/reports/R49492v6-2026-11-24-f121ae7f41883559.md) |
 | 2026-12-01 | 2026-10-22 | R49491 v3 | Federal Government Shutdowns and the Impact on Civil Aviation | [PDF](pdf/reports/R49491v3-2026-10-22-e943e3e51bd19ac1.pdf) | [Markdown](markdown/reports/R49491v3-2026-10-22-e943e3e51bd19ac1.md) |
@@ -119,5 +108,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-12-01 | 2026-11-27 | IF12505 v13 | China Primer: China’s Political System | [PDF](pdf/in-focus/IF12505v13-2026-11-27-81b9b76bcb36270d.pdf) | [Markdown](markdown/in-focus/IF12505v13-2026-11-27-81b9b76bcb36270d.md) |
 | 2026-12-01 | 2026-11-25 | IF12323 v3 | The Social Security Retirement Age: An Overview | [PDF](pdf/in-focus/IF12323v3-2026-11-25-fde35495360945c9.pdf) | [Markdown](markdown/in-focus/IF12323v3-2026-11-25-fde35495360945c9.md) |
 | 2026-12-01 | 2026-11-06 | IF12047 v24 | Farm Bill Primer: Overview and Status | [PDF](pdf/in-focus/IF12047v24-2026-11-06-b44ecc146177e898.pdf) | [Markdown](markdown/in-focus/IF12047v24-2026-11-06-b44ecc146177e898.md) |
+| 2026-12-01 | 2026-11-30 | IF11274 v10 | Defense Primer: Active Component Enlisted Retention | [PDF](pdf/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.pdf) | [Markdown](markdown/in-focus/IF11274v10-2026-11-30-ef0637de4fc83a67.md) |
 | 2026-12-01 | 2026-11-27 | IF11235 v13 | Defense Primer: Senior Reserve Officers’ Training Corps | [PDF](pdf/in-focus/IF11235v13-2026-11-27-9b9040365ae9dab0.pdf) | [Markdown](markdown/in-focus/IF11235v13-2026-11-27-9b9040365ae9dab0.md) |
+| 2026-12-01 | 2026-11-30 | IF10986 v4 | Intellectual Property Law: A Brief Introduction | [PDF](pdf/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.pdf) | [Markdown](markdown/in-focus/IF10986v4-2026-11-30-d9fd9e475fb3f1f8.md) |
 | 2026-12-01 | 2026-11-25 | IF10253 v24 | Thailand: Background and U.S. Relations | [PDF](pdf/in-focus/IF10253v24-2026-11-25-4de2191b19b67da5.pdf) | [Markdown](markdown/in-focus/IF10253v24-2026-11-25-4de2191b19b67da5.md) |
