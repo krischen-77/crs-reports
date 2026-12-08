@@ -1,3 +1,5 @@
+**Official-current verification: 78/79. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-01 to 2026-12-08**. Older archived files are retained.
@@ -7,8 +9,10 @@ Publication-date window (inclusive): **2026-12-01 to 2026-12-08**. Older archive
 | 2026-12-08 | R46246 v5 | The SALT Cap: Overview and Analysis | [PDF](pdf/reports/R46246v5-2026-12-08-49a59cfdd8b00674.pdf) | [Markdown](markdown/reports/R46246v5-2026-12-08-49a59cfdd8b00674.md) |
 | 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
 | 2026-12-07 | IF11529 v15 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.pdf) | [Markdown](markdown/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.md) |
+| 2026-12-07 | IF11529 v16 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.pdf) | [Markdown](markdown/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.md) |
 | 2026-12-07 | IF10519 v32 | Defense Primer: Strategic Nuclear Forces | [PDF](pdf/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.pdf) | [Markdown](markdown/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.md) |
 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
+| 2026-12-04 | R48472 v11 | The Highway Trust Fund’s Highway Account | [PDF](pdf/reports/R48472v11-2026-12-04-00a6a621d5e353ad.pdf) | [Markdown](markdown/reports/R48472v11-2026-12-04-00a6a621d5e353ad.md) |
 | 2026-12-04 | R48472 v9 | The Highway Trust Fund’s Highway Account | [PDF](pdf/reports/R48472v9-2026-12-04-bd38bd1050cb9563.pdf) | [Markdown](markdown/reports/R48472v9-2026-12-04-bd38bd1050cb9563.md) |
 | 2026-12-04 | R47639 v25 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v25-2026-12-04-6cfbe33e074529a2.pdf) | [Markdown](markdown/reports/R47639v25-2026-12-04-6cfbe33e074529a2.md) |
 | 2026-12-04 | R47639 v24 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.pdf) | [Markdown](markdown/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.md) |
