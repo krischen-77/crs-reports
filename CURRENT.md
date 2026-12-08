@@ -1,19 +1,24 @@
 # Official current CRS files
 
-Checked: 2026-12-07T13:50:16.430155+00:00. Official current entries verified: **72/72**.
+Checked: 2026-12-08T00:01:58.631216+00:00. Official current entries verified: **76/76**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-07 | 2026-12-04 | R47639 v25 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v25-2026-12-04-6cfbe33e074529a2.pdf) | [Markdown](markdown/reports/R47639v25-2026-12-04-6cfbe33e074529a2.md) |
+| 2026-12-07 | 2026-10-30 | R49498 v7 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions | [PDF](pdf/reports/R49498v7-2026-10-30-7b1430e66e05348e.pdf) | [Markdown](markdown/reports/R49498v7-2026-10-30-7b1430e66e05348e.md) |
+| 2026-12-07 | 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
+| 2026-12-07 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
+| 2026-12-07 | 2026-12-07 | IF10519 v32 | Defense Primer: Strategic Nuclear Forces | [PDF](pdf/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.pdf) | [Markdown](markdown/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.md) |
 | 2026-12-07 | 2026-12-04 | IF13369 v1 | Country-of-Origin Labeling (COOL) Requirements for Beef Products | [PDF](pdf/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.pdf) | [Markdown](markdown/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.md) |
+| 2026-12-07 | 2026-12-04 | R45303 v18 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.pdf) | [Markdown](markdown/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.md) |
+| 2026-12-07 | 2026-05-21 | R48953 v2 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.pdf) | [Markdown](markdown/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.md) |
 | 2026-12-05 | 2026-12-03 | IF10247 v61 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.pdf) | [Markdown](markdown/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.md) |
 | 2026-12-05 | 2026-12-03 | RL31675 v81 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v81-2026-12-03-113c3b881f5836ce.pdf) | [Markdown](markdown/reports/RL31675v81-2026-12-03-113c3b881f5836ce.md) |
 | 2026-12-05 | 2026-12-03 | R49528 v2 | Measuring the Labor Market Impacts of Artificial Intelligence | [PDF](pdf/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.pdf) | [Markdown](markdown/reports/R49528v2-2026-12-03-395d8bb83b6dadd9.md) |
 | 2026-12-05 | 2026-12-03 | IF13366 v2 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.pdf) | [Markdown](markdown/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.md) |
-| 2026-12-05 | 2026-12-04 | R45303 v16 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v16-2026-12-04-4ed023810b62a978.pdf) | [Markdown](markdown/reports/R45303v16-2026-12-04-4ed023810b62a978.md) |
 | 2026-12-05 | 2026-12-02 | IF12070 v6 | China Primer: Hong Kong | [PDF](pdf/in-focus/IF12070v6-2026-12-02-792659fe11c98864.pdf) | [Markdown](markdown/in-focus/IF12070v6-2026-12-02-792659fe11c98864.md) |
-| 2026-12-05 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
 | 2026-12-05 | 2026-12-04 | IF13368 v1 | U.S. Department of Agriculture Assistance for U.S. Cattle Processors | [PDF](pdf/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.pdf) | [Markdown](markdown/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.md) |
 | 2026-12-05 | 2026-12-04 | LSB10336 v10 | The Department of Homeland Security’s Authority to Expand Expedited Removal | [PDF](pdf/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.pdf) | [Markdown](markdown/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.md) |
 | 2026-12-05 | 2026-12-04 | IF12426 v6 | Generative Artificial Intelligence: Overview, Issues, and Considerations for Congress | [PDF](pdf/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.pdf) | [Markdown](markdown/in-focus/IF12426v6-2026-12-04-f30c2f01760cf48c.md) |
@@ -21,7 +26,6 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-05 | 2026-12-03 | R49530 v3 | Federal Research and Development (R&D) Funding: FY2027 Appropriations | [PDF](pdf/reports/R49530v3-2026-12-03-3ae72ea283d51aa3.pdf) | [Markdown](markdown/reports/R49530v3-2026-12-03-3ae72ea283d51aa3.md) |
 | 2026-12-05 | 2026-12-02 | LSB11505 v3 | Information and Telecommunications Technology Regulation: CRS Legal Products for the 120th Congress | [PDF](pdf/sidebars/LSB11505v3-2026-12-02-60a1536ea7ef71f3.pdf) | [Markdown](markdown/sidebars/LSB11505v3-2026-12-02-60a1536ea7ef71f3.md) |
 | 2026-12-05 | 2026-12-03 | R49529 v3 | Federal Coal Leasing Process, Revenues, and Disbursements | [PDF](pdf/reports/R49529v3-2026-12-03-6a686faeb0396067.pdf) | [Markdown](markdown/reports/R49529v3-2026-12-03-6a686faeb0396067.md) |
-| 2026-12-05 | 2026-12-04 | R47639 v24 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.pdf) | [Markdown](markdown/reports/R47639v24-2026-12-04-ee3ff25e7e3ad782.md) |
 | 2026-12-05 | 2026-12-04 | IF13067 v2 | Defense Primer: U.S. Southern Command (SOUTHCOM) | [PDF](pdf/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.pdf) | [Markdown](markdown/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.md) |
 | 2026-12-05 | 2026-12-01 | R49524 v2 | U.S. Arms Sales Reform: Issues for the 120th Congress | [PDF](pdf/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.pdf) | [Markdown](markdown/reports/R49524v2-2026-12-01-1a8b3713a4c1237c.md) |
 | 2026-12-05 | 2026-11-23 | R49523 v3 | U.S. Army Aviation: Background and Issues for Congress | [PDF](pdf/reports/R49523v3-2026-11-23-6f61f85213423ac4.pdf) | [Markdown](markdown/reports/R49523v3-2026-11-23-6f61f85213423ac4.md) |
