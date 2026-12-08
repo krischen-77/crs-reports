@@ -1,15 +1,21 @@
+**Official-current verification: 87/87. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-01 to 2026-12-08**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-08 | RS20722 v32 | The First Day of a New Congress: A Guide to Proceedings on the Senate Floor | [PDF](pdf/reports/RS20722v32-2026-12-08-9ae6de6c7e0ee690.pdf) | [Markdown](markdown/reports/RS20722v32-2026-12-08-9ae6de6c7e0ee690.md) |
+| 2026-12-08 | R49532 v1 | Long-Duration Energy Storage and the Electric Grid: Considerations for Congress | [PDF](pdf/reports/R49532v1-2026-12-08-670b41ffdc1dfe9b.pdf) | [Markdown](markdown/reports/R49532v1-2026-12-08-670b41ffdc1dfe9b.md) |
+| 2026-12-08 | R49518 v7 | Saudi Arabia’s Nuclear Energy Program and Proposed U.S.-Saudi Nuclear Cooperation | [PDF](pdf/reports/R49518v7-2026-12-08-bd662cc062300b8d.pdf) | [Markdown](markdown/reports/R49518v7-2026-12-08-bd662cc062300b8d.md) |
 | 2026-12-08 | R46246 v5 | The SALT Cap: Overview and Analysis | [PDF](pdf/reports/R46246v5-2026-12-08-49a59cfdd8b00674.pdf) | [Markdown](markdown/reports/R46246v5-2026-12-08-49a59cfdd8b00674.md) |
 | 2026-12-08 | R40424 v26 | Senate Committee Funding Requests and Authorizations, 106th-119th Congresses | [PDF](pdf/reports/R40424v26-2026-12-08-e8011a774a01bfd5.pdf) | [Markdown](markdown/reports/R40424v26-2026-12-08-e8011a774a01bfd5.md) |
 | 2026-12-08 | IN12723 v7 | Farm Bill Agreement Would Delay Onset of States Sharing SNAP Benefit Costs | [PDF](pdf/insights/IN12723v7-2026-12-08-98a72dc5b0b203b4.pdf) | [Markdown](markdown/insights/IN12723v7-2026-12-08-98a72dc5b0b203b4.md) |
 | 2026-12-08 | IF12044 v8 | The U.S. Department of State | [PDF](pdf/in-focus/IF12044v8-2026-12-08-c304816e10aaa0eb.pdf) | [Markdown](markdown/in-focus/IF12044v8-2026-12-08-c304816e10aaa0eb.md) |
 | 2026-12-08 | IF11662 v7 | U.S. Nuclear Weapons Tests | [PDF](pdf/in-focus/IF11662v7-2026-12-08-63f7db63b6074308.pdf) | [Markdown](markdown/in-focus/IF11662v7-2026-12-08-63f7db63b6074308.md) |
 | 2026-12-08 | IF10830 v21 | U.S. Health Care Coverage and Spending | [PDF](pdf/in-focus/IF10830v21-2026-12-08-af205503f579c458.pdf) | [Markdown](markdown/in-focus/IF10830v21-2026-12-08-af205503f579c458.md) |
+| 2026-12-07 | R49531 v2 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v2-2026-12-07-5bcc5eac0414e554.pdf) | [Markdown](markdown/reports/R49531v2-2026-12-07-5bcc5eac0414e554.md) |
 | 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
 | 2026-12-07 | IF11529 v15 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.pdf) | [Markdown](markdown/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.md) |
 | 2026-12-07 | IF11529 v16 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.pdf) | [Markdown](markdown/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.md) |
@@ -23,6 +29,7 @@ Publication-date window (inclusive): **2026-12-01 to 2026-12-08**. Older archive
 | 2026-12-04 | R45303 v16 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v16-2026-12-04-4ed023810b62a978.pdf) | [Markdown](markdown/reports/R45303v16-2026-12-04-4ed023810b62a978.md) |
 | 2026-12-04 | R45303 v18 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.pdf) | [Markdown](markdown/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.md) |
 | 2026-12-04 | LSB10336 v10 | The Department of Homeland Security’s Authority to Expand Expedited Removal | [PDF](pdf/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.pdf) | [Markdown](markdown/sidebars/LSB10336v10-2026-12-04-08cf49cddbec3e37.md) |
+| 2026-12-04 | IF13369 v2 | Country-of-Origin Labeling (COOL) Requirements for Beef Products | [PDF](pdf/in-focus/IF13369v2-2026-12-04-6c851e5a5b3d6787.pdf) | [Markdown](markdown/in-focus/IF13369v2-2026-12-04-6c851e5a5b3d6787.md) |
 | 2026-12-04 | IF13369 v1 | Country-of-Origin Labeling (COOL) Requirements for Beef Products | [PDF](pdf/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.pdf) | [Markdown](markdown/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.md) |
 | 2026-12-04 | IF13368 v1 | U.S. Department of Agriculture Assistance for U.S. Cattle Processors | [PDF](pdf/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.pdf) | [Markdown](markdown/in-focus/IF13368v1-2026-12-04-231a6475245ad20c.md) |
 | 2026-12-04 | IF13067 v2 | Defense Primer: U.S. Southern Command (SOUTHCOM) | [PDF](pdf/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.pdf) | [Markdown](markdown/in-focus/IF13067v2-2026-12-04-1857ffc20555865b.md) |
@@ -42,6 +49,7 @@ Publication-date window (inclusive): **2026-12-01 to 2026-12-08**. Older archive
 | 2026-12-03 | IF13366 v1 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v1-2026-12-03-17f2e5ebaf646148.pdf) | [Markdown](markdown/in-focus/IF13366v1-2026-12-03-17f2e5ebaf646148.md) |
 | 2026-12-03 | IF13366 v2 | Congress’s Role in Global U.S. Military Infrastructure and Force Posture | [PDF](pdf/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.pdf) | [Markdown](markdown/in-focus/IF13366v2-2026-12-03-348d3f301570aacd.md) |
 | 2026-12-03 | IF13277 v4 | U.S. Refugee Admissions Program in FY2025 and FY2026 | [PDF](pdf/in-focus/IF13277v4-2026-12-03-f49faa50668d2690.pdf) | [Markdown](markdown/in-focus/IF13277v4-2026-12-03-f49faa50668d2690.md) |
+| 2026-12-03 | IF10515 v26 | Defense Primer: The NDAA Process | [PDF](pdf/in-focus/IF10515v26-2026-12-03-34516d666855231d.pdf) | [Markdown](markdown/in-focus/IF10515v26-2026-12-03-34516d666855231d.md) |
 | 2026-12-03 | IF10515 v25 | Defense Primer: The NDAA Process | [PDF](pdf/in-focus/IF10515v25-2026-12-03-9b7d1be6d231f350.pdf) | [Markdown](markdown/in-focus/IF10515v25-2026-12-03-9b7d1be6d231f350.md) |
 | 2026-12-03 | IF10247 v61 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.pdf) | [Markdown](markdown/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.md) |
 | 2026-12-03 | IF10247 v60 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v60-2026-12-03-fbc93e5d371e88c8.pdf) | [Markdown](markdown/in-focus/IF10247v60-2026-12-03-fbc93e5d371e88c8.md) |
@@ -91,8 +99,6 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-08 | 2024-12-19 | RS20722 v31 | The First Day of a New Congress: A Guide to Proceedings on the Senate Floor | [PDF](pdf/reports/RS20722v31-2024-12-19-1c3abe71e450747f.pdf) | [Markdown](markdown/reports/RS20722v31-2024-12-19-1c3abe71e450747f.md) |
-| 2026-12-08 | 2026-11-20 | R49518 v6 | Saudi Arabia’s Nuclear Energy Program and Proposed U.S.-Saudi Nuclear Cooperation | [PDF](pdf/reports/R49518v6-2026-11-20-ac0739d23d154101.pdf) | [Markdown](markdown/reports/R49518v6-2026-11-20-ac0739d23d154101.md) |
 | 2026-12-08 | 2026-10-30 | R49498 v7 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions | [PDF](pdf/reports/R49498v7-2026-10-30-7b1430e66e05348e.pdf) | [Markdown](markdown/reports/R49498v7-2026-10-30-7b1430e66e05348e.md) |
 | 2026-12-07 | 2026-05-21 | R48953 v2 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.pdf) | [Markdown](markdown/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.md) |
 | 2026-12-05 | 2023-08-09 | RL33587 v22 | Medicare Secondary Payer: Coordination of Benefits | [PDF](pdf/reports/RL33587v22-2023-08-09-a85624345248dc86.pdf) | [Markdown](markdown/reports/RL33587v22-2023-08-09-a85624345248dc86.md) |
