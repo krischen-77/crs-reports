@@ -1,18 +1,18 @@
 # Official current CRS files
 
-Checked: 2026-12-08T00:01:58.631216+00:00. Official current entries verified: **76/76**.
+Checked: 2026-12-08T00:14:36.078501+00:00. Official current entries verified: **76/76**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-07 | 2026-12-04 | R45303 v18 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.pdf) | [Markdown](markdown/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.md) |
 | 2026-12-07 | 2026-12-04 | R47639 v25 | Presidential Medal of Freedom | [PDF](pdf/reports/R47639v25-2026-12-04-6cfbe33e074529a2.pdf) | [Markdown](markdown/reports/R47639v25-2026-12-04-6cfbe33e074529a2.md) |
 | 2026-12-07 | 2026-10-30 | R49498 v7 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions | [PDF](pdf/reports/R49498v7-2026-10-30-7b1430e66e05348e.pdf) | [Markdown](markdown/reports/R49498v7-2026-10-30-7b1430e66e05348e.md) |
 | 2026-12-07 | 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
 | 2026-12-07 | 2026-12-04 | R48956 v7 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.pdf) | [Markdown](markdown/reports/R48956v7-2026-12-04-93d14cc9a9ce402d.md) |
 | 2026-12-07 | 2026-12-07 | IF10519 v32 | Defense Primer: Strategic Nuclear Forces | [PDF](pdf/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.pdf) | [Markdown](markdown/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.md) |
 | 2026-12-07 | 2026-12-04 | IF13369 v1 | Country-of-Origin Labeling (COOL) Requirements for Beef Products | [PDF](pdf/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.pdf) | [Markdown](markdown/in-focus/IF13369v1-2026-12-04-a7702cbf7bb3b066.md) |
-| 2026-12-07 | 2026-12-04 | R45303 v18 | India: Religious Freedom Issues | [PDF](pdf/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.pdf) | [Markdown](markdown/reports/R45303v18-2026-12-04-919cdbb7e9ccd024.md) |
 | 2026-12-07 | 2026-05-21 | R48953 v2 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.pdf) | [Markdown](markdown/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.md) |
 | 2026-12-05 | 2026-12-03 | IF10247 v61 | U.S.-Indonesia Relations | [PDF](pdf/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.pdf) | [Markdown](markdown/in-focus/IF10247v61-2026-12-03-4e04cf1192a317b6.md) |
 | 2026-12-05 | 2026-12-03 | RL31675 v81 | Arms Sales: Congressional Review Process | [PDF](pdf/reports/RL31675v81-2026-12-03-113c3b881f5836ce.pdf) | [Markdown](markdown/reports/RL31675v81-2026-12-03-113c3b881f5836ce.md) |
