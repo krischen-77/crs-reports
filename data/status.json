@@ -1,45 +1,43 @@
 {
-  "active_update_candidates": 79,
+  "active_update_candidates": 87,
   "active_updates_with_older_publication": 33,
-  "api_remaining_quota": 2,
-  "api_requests": 8,
+  "api_remaining_quota": 0,
+  "api_requests": 10,
   "archive_start_inclusive": "2026-09-17",
-  "attempted_versions": 83,
-  "candidate_reports": 80,
-  "catalog_reports": 23671,
+  "attempted_versions": 90,
+  "candidate_reports": 88,
+  "catalog_reports": 23672,
   "deferred_official_format_ids": [],
   "errors": [
-    "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
+    "R49518: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
+    "R49532: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
+    "RS20722: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
+    "R43755: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request"
   ],
-  "finished_at": "2026-12-08T15:38:08.739023+00:00",
+  "finished_at": "2026-12-08T22:00:49.371827+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "48095469837",
-  "historical_new_pdf_versions": 2,
-  "historical_pending_versions": 170,
+  "github_run_id": "48171033822",
+  "historical_new_pdf_versions": 1,
+  "historical_pending_versions": 174,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
   "metadata_only_updates": 75,
-  "new_pdf_versions": 5,
-  "official_current_pending": 1,
-  "official_current_required": 79,
-  "official_current_verified": 78,
-  "official_new_pdf_versions": 2,
-  "official_reconciled_at": "2026-12-08T15:48:45.342923+00:00",
-  "pending_reports": 0,
+  "new_pdf_versions": 8,
+  "pending_reports": 3,
   "pending_versions": 1,
-  "planned_versions": 85,
-  "primary_new_pdf_versions": 3,
+  "planned_versions": 97,
+  "primary_new_pdf_versions": 7,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
-  "required_pdf_failures": 1,
+  "required_pdf_failures": 4,
   "result": "failed",
-  "run_at": "2026-12-08T15:36:45.092378+00:00",
+  "run_at": "2026-12-08T21:59:22.326400+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
       "ok": true,
-      "reported_count": 154,
-      "reports": 154,
+      "reported_count": 162,
+      "reports": 162,
       "scope": "update-date window"
     },
     "everycrsreport": {
@@ -53,13 +51,45 @@
       "scope": "supplement only; feed is not the complete catalog"
     }
   },
-  "successful_versions": 82,
+  "successful_versions": 89,
   "superseded_historical_versions": [
+    {
+      "historical_publication": "2026-06-04",
+      "id": "R40424",
+      "official_pdf_sha256": "e8011a774a01bfd5c74d2497150ce97d0e5c828780812fc61389376e00847c85",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/R/PDF/R40424/R40424.26.pdf",
+      "official_publication": "2026-12-08",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2026-03-30",
+      "id": "IF10830",
+      "official_pdf_sha256": "af205503f579c458767eefcb1adefb1c35e99e261bc88c64068288aac24c0b13",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF10830/IF10830.21.pdf",
+      "official_publication": "2026-12-08",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2025-12-16",
+      "id": "IF11662",
+      "official_pdf_sha256": "63f7db63b60743081e69b6d3dc45bb83aafbf380bb058480d6fc13e9969a39f8",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF11662/IF11662.7.pdf",
+      "official_publication": "2026-12-08",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2025-09-23",
+      "id": "IF12044",
+      "official_pdf_sha256": "c304816e10aaa0ebbd14ea96e9542b38f94ac1a4f89cf02a697b738127d27d90",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF12044/IF12044.8.pdf",
+      "official_publication": "2026-12-08",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
     {
       "historical_publication": "2025-06-11",
       "id": "IF11529",
-      "official_pdf_sha256": "44b93c6774caecbbf3b2e5b13a6ee380dcf880c38c6d22192812674aac31bbfd",
-      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF11529/IF11529.15.pdf",
+      "official_pdf_sha256": "d74dc9d6829c289568cf120277b792fc30881c52740c590a39d2290697cbd458",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF11529/IF11529.16.pdf",
       "official_publication": "2026-12-07",
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     },
@@ -70,12 +100,19 @@
       "official_pdf_source": "https://www.congress.gov/crs_external_products/R/PDF/R46246/R46246.5.pdf",
       "official_publication": "2026-12-08",
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2024-12-03",
+      "id": "IF10015",
+      "official_pdf_sha256": "95499e46a9934b6d33ec452eaade23dfcd581f3032fa84b26d3b0e50ac208962",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF10015/IF10015.7.pdf",
+      "official_publication": "2026-12-07",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     }
   ],
-  "total_archived_pdf_versions": 1280,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 963,
-  "total_pdf_bytes": 1033184358,
+  "total_archived_pdf_versions": 1288,
+  "total_html_snapshots": 972,
+  "total_pdf_bytes": 1037957950,
   "warnings": [
     {
       "api_version": 54,
@@ -131,6 +168,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "21"
+      ]
+    },
+    {
+      "api_version": 19,
+      "id": "IF10830",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "20"
       ]
     },
     {
@@ -219,6 +264,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "9"
+      ]
+    },
+    {
+      "api_version": 6,
+      "id": "IF12044",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "7"
       ]
     },
     {
@@ -350,11 +403,27 @@
       ]
     },
     {
+      "api_version": 1,
+      "id": "IN12723",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "6"
+      ]
+    },
+    {
       "api_version": 8,
       "id": "LSB10336",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "10"
+      ]
+    },
+    {
+      "api_version": 22,
+      "id": "R40424",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "25"
       ]
     },
     {
@@ -519,6 +588,14 @@
     },
     {
       "api_version": 1,
+      "id": "R49518",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "5"
+      ]
+    },
+    {
+      "api_version": 1,
       "id": "R49526",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
@@ -566,28 +643,27 @@
       ]
     },
     {
-      "id": "IF11662",
+      "id": "RS20722",
       "messages": [
         "www.congress.gov: Source bytes differ from the catalogued version checksum",
         "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
       ]
     },
     {
-      "id": "R44046",
+      "error": "Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
+      "id": "R44081",
+      "scope": "optional historical backfill"
+    },
+    {
+      "id": "IN12568",
       "messages": [
-        "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
+        "www.congress.gov: Source bytes differ from the catalogued version checksum",
+        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "id": "R44057",
-      "messages": [
-        "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
-      ],
-      "scope": "optional historical backfill"
-    },
-    {
-      "historical_backfill_remaining": 170,
+      "historical_backfill_remaining": 174,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
