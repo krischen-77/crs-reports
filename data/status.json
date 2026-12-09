@@ -1,8 +1,8 @@
 {
   "active_update_candidates": 75,
   "active_updates_with_older_publication": 27,
-  "api_remaining_quota": 2,
-  "api_requests": 8,
+  "api_remaining_quota": 5,
+  "api_requests": 5,
   "archive_start_inclusive": "2026-09-17",
   "attempted_versions": 78,
   "candidate_reports": 76,
@@ -11,29 +11,24 @@
   "errors": [
     "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
   ],
-  "finished_at": "2026-12-09T07:06:09.981500+00:00",
+  "finished_at": "2026-12-09T15:01:15.485719+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "48248791943",
+  "github_run_id": "48330525690",
   "historical_new_pdf_versions": 2,
-  "historical_pending_versions": 168,
+  "historical_pending_versions": 166,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
   "metadata_only_updates": 74,
-  "new_pdf_versions": 2,
-  "official_current_pending": 0,
-  "official_current_required": 75,
-  "official_current_verified": 75,
-  "official_new_pdf_versions": 0,
-  "official_reconciled_at": "2026-12-09T07:11:31.738248+00:00",
+  "new_pdf_versions": 3,
   "pending_reports": 0,
   "pending_versions": 1,
   "planned_versions": 78,
-  "primary_new_pdf_versions": 0,
+  "primary_new_pdf_versions": 1,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 1,
   "result": "failed",
-  "run_at": "2026-12-09T07:05:19.037509+00:00",
+  "run_at": "2026-12-09T15:00:19.370672+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
@@ -45,7 +40,7 @@
     "everycrsreport": {
       "coverage": "complete published CSV, not a claim of complete official CRS coverage",
       "ok": true,
-      "reports": 23671
+      "reports": 23674
     },
     "rss": {
       "items": 25,
@@ -54,10 +49,9 @@
     }
   },
   "successful_versions": 77,
-  "total_archived_pdf_versions": 1304,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 982,
-  "total_pdf_bytes": 1051730095,
+  "total_archived_pdf_versions": 1307,
+  "total_html_snapshots": 985,
+  "total_pdf_bytes": 1055738713,
   "warnings": [
     {
       "api_version": 6,
@@ -476,6 +470,14 @@
       ]
     },
     {
+      "api_version": 1,
+      "id": "R49532",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "2"
+      ]
+    },
+    {
       "api_version": 23,
       "id": "RL30959",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
@@ -508,21 +510,21 @@
       ]
     },
     {
-      "id": "R44086",
+      "id": "R44107",
       "messages": [
         "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "id": "R44089",
+      "id": "R44109",
       "messages": [
         "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "historical_backfill_remaining": 168,
+      "historical_backfill_remaining": 166,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
