@@ -1,45 +1,40 @@
 {
-  "active_update_candidates": 75,
-  "active_updates_with_older_publication": 27,
-  "api_remaining_quota": 5,
-  "api_requests": 5,
+  "active_update_candidates": 71,
+  "active_updates_with_older_publication": 29,
+  "api_remaining_quota": 0,
+  "api_requests": 10,
   "archive_start_inclusive": "2026-09-17",
-  "attempted_versions": 78,
-  "candidate_reports": 76,
-  "catalog_reports": 23674,
+  "attempted_versions": 74,
+  "candidate_reports": 72,
+  "catalog_reports": 23676,
   "deferred_official_format_ids": [],
   "errors": [
     "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
   ],
-  "finished_at": "2026-12-09T15:01:15.485719+00:00",
+  "finished_at": "2026-12-10T01:00:02.980354+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "48330525690",
+  "github_run_id": "48444229941",
   "historical_new_pdf_versions": 2,
-  "historical_pending_versions": 166,
+  "historical_pending_versions": 169,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
-  "metadata_only_updates": 74,
-  "new_pdf_versions": 3,
-  "official_current_pending": 0,
-  "official_current_required": 75,
-  "official_current_verified": 75,
-  "official_new_pdf_versions": 0,
-  "official_reconciled_at": "2026-12-09T15:09:17.759244+00:00",
+  "metadata_only_updates": 73,
+  "new_pdf_versions": 9,
   "pending_reports": 0,
   "pending_versions": 1,
-  "planned_versions": 78,
-  "primary_new_pdf_versions": 1,
+  "planned_versions": 79,
+  "primary_new_pdf_versions": 7,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 1,
   "result": "failed",
-  "run_at": "2026-12-09T15:00:19.370672+00:00",
+  "run_at": "2026-12-10T00:58:47.525377+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
       "ok": true,
-      "reported_count": 149,
-      "reports": 149,
+      "reported_count": 144,
+      "reports": 144,
       "scope": "update-date window"
     },
     "everycrsreport": {
@@ -53,11 +48,52 @@
       "scope": "supplement only; feed is not the complete catalog"
     }
   },
-  "successful_versions": 77,
-  "total_archived_pdf_versions": 1307,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 985,
-  "total_pdf_bytes": 1055738713,
+  "successful_versions": 73,
+  "superseded_historical_versions": [
+    {
+      "historical_publication": "2026-03-25",
+      "id": "R48536",
+      "official_pdf_sha256": "03919e2357239f186f8e7dc735ca9b2bbf9ba203b76eb71c7f7623f61dd297ba",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/R/PDF/R48536/R48536.6.pdf",
+      "official_publication": "2026-12-09",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2026-03-19",
+      "id": "R48435",
+      "official_pdf_sha256": "2f97e0ff23f1ae2e6482466e6a76b2a010cdd5ae3f968997e4f07eab695ea8d8",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/R/PDF/R48435/R48435.7.pdf",
+      "official_publication": "2026-12-09",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2026-02-23",
+      "id": "R48444",
+      "official_pdf_sha256": "502917c5ed1a1dd429576076fd847c6cdd2d781fd0f86d9a3cac01f0ad8d7be9",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/R/PDF/R48444/R48444.6.pdf",
+      "official_publication": "2026-12-09",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2025-04-08",
+      "id": "IG10075",
+      "official_pdf_sha256": "e8da450c1ff29d63c89457599ea648c571b5af6db3e79ef2c7be4e3936974874",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IG/PDF/IG10075/IG10075.5.pdf",
+      "official_publication": "2026-12-09",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2021-02-01",
+      "id": "R44993",
+      "official_pdf_sha256": "fcaf715f5792b3b19f2c807918b9daf320977136a7d3e52df11e4f4c79f11c8c",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/R/PDF/R44993/R44993.13.pdf",
+      "official_publication": "2026-12-09",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    }
+  ],
+  "total_archived_pdf_versions": 1316,
+  "total_html_snapshots": 994,
+  "total_pdf_bytes": 1063470907,
   "warnings": [
     {
       "api_version": 6,
@@ -73,14 +109,6 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "60"
-      ]
-    },
-    {
-      "api_version": 9,
-      "id": "IF10503",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "10"
       ]
     },
     {
@@ -124,22 +152,6 @@
       ]
     },
     {
-      "api_version": 15,
-      "id": "IF11007",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "18"
-      ]
-    },
-    {
-      "api_version": 12,
-      "id": "IF11016",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "13"
-      ]
-    },
-    {
       "api_version": 5,
       "id": "IF11032",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
@@ -169,14 +181,6 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "7"
-      ]
-    },
-    {
-      "api_version": 31,
-      "id": "IF11991",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "40"
       ]
     },
     {
@@ -213,14 +217,6 @@
     },
     {
       "api_version": 1,
-      "id": "IF12857",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "2"
-      ]
-    },
-    {
-      "api_version": 1,
       "id": "IF13048",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
@@ -249,6 +245,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "2"
+      ]
+    },
+    {
+      "api_version": 2,
+      "id": "IG10075",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "3"
       ]
     },
     {
@@ -308,19 +312,19 @@
       ]
     },
     {
-      "api_version": 21,
-      "id": "R43159",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "22"
-      ]
-    },
-    {
       "api_version": 3,
       "id": "R43755",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "4"
+      ]
+    },
+    {
+      "api_version": 12,
+      "id": "R44993",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "10"
       ]
     },
     {
@@ -348,14 +352,6 @@
       ]
     },
     {
-      "api_version": 15,
-      "id": "R46797",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "24"
-      ]
-    },
-    {
       "api_version": 21,
       "id": "R47639",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
@@ -364,11 +360,35 @@
       ]
     },
     {
+      "api_version": 1,
+      "id": "R48435",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "4"
+      ]
+    },
+    {
+      "api_version": 3,
+      "id": "R48444",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "4"
+      ]
+    },
+    {
       "api_version": 4,
       "id": "R48472",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "9"
+      ]
+    },
+    {
+      "api_version": 1,
+      "id": "R48536",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "5"
       ]
     },
     {
@@ -397,22 +417,6 @@
     },
     {
       "api_version": 1,
-      "id": "R49186",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "5"
-      ]
-    },
-    {
-      "api_version": 1,
-      "id": "R49495",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "2"
-      ]
-    },
-    {
-      "api_version": 1,
       "id": "R49498",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
@@ -425,22 +429,6 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "4"
-      ]
-    },
-    {
-      "api_version": 1,
-      "id": "R49510",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "12"
-      ]
-    },
-    {
-      "api_version": 1,
-      "id": "R49511",
-      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
-      "pdf_revisions": [
-        "3"
       ]
     },
     {
@@ -516,24 +504,24 @@
       ]
     },
     {
-      "id": "R44107",
+      "id": "R44383",
       "messages": [
-        "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
+        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "id": "R44109",
+      "id": "R45190",
       "messages": [
-        "Recovered using independent official PDF: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
+        "crsreports.congress.gov: crsreports.congress.gov: unavailable for this run after access/rate-limit response"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "historical_backfill_remaining": 166,
+      "historical_backfill_remaining": 169,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
-  "window_end_inclusive": "2026-12-09",
-  "window_start_inclusive": "2026-12-02"
+  "window_end_inclusive": "2026-12-10",
+  "window_start_inclusive": "2026-12-03"
 }

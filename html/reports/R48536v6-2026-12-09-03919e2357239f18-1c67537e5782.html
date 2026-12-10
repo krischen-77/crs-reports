@@ -1,0 +1,737 @@
+<head><meta charset="utf-8"/></head>
+    &lt;%@ Control Language="C#" ClassName="CRSgov.UI.Product" %&gt;
+    <script language="C#" runat="server" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+      public string REPORT_HTML_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_HTML_LOCATION"];
+      public string REPORT_PDF_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_PDF_LOCATION"];
+    </script><div class="Report" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+<div class="HeaderLinks">
+<div></div>
+</div>
+<div class="ReportHeader">
+<div class="Title">Medicaid: Selected Resources for National, State, and Local Enrollment Data</div>
+<div class="CoverDate">Updated December 9, 2026
+            (R48536)
+          </div>
+
+</div>
+<hr color="#003399"/>
+<div class="TOC">
+<h1>Contents</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li class="TOC1"><a href="#_Toc247704431"><span class="Hyperlink">Purpose and Scope</span></a></li>
+<li class="TOC1"><a href="#_Toc247704432"><span class="Hyperlink">Federal Data Sources</span></a></li>
+<li class="TOC2"><a href="#_Toc247704433"><span class="Hyperlink">Centers for Medicare &amp; Medicaid Services (CMS): National and State Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704434"><span class="Hyperlink">Medicaid and CHIP Payment and Access Commission (MACPAC): National and State Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704435"><span class="Hyperlink">Congressional Budget Office (CBO): National Data and Projections</span></a></li>
+<li class="TOC2"><a href="#_Toc247704436"><span class="Hyperlink">Census Bureau American Community Survey (ACS): National, State, and Local Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704437"><span class="Hyperlink">Census Bureau's Current Population Survey Annual Social and Economic Supplement (CPS ASEC): National Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704438"><span class="Hyperlink">National Center for Health Statistics (NCHS) Data Query System: National Data</span></a></li>
+<li class="TOC1"><a href="#_Toc247704439"><span class="Hyperlink">Nonfederal Data Sources</span></a></li>
+<li class="TOC2"><a href="#_Toc247704440"><span class="Hyperlink">KFF: National, State, and Congressional District Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704441"><span class="Hyperlink">Congressional District Health Dashboard: State and Congressional District Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704442"><span class="Hyperlink">Center on Budget and Policy Priorities (CBPP): State and Congressional District Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704443"><span class="Hyperlink">State Health Compare: National and State Data</span></a></li>
+<li class="TOC2"><a href="#_Toc247704444"><span class="Hyperlink">State Resources: State and Local Data</span></a></li>
+</ul>
+<div class="TableOfGeneric">
+<h1>Tables</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc247704429"><span class="Hyperlink">Table A-1. Links to Selected Key Medicaid Enrollment Data Sources</span></a></li>
+</ul>
+</div>
+<div class="TableOfGeneric">
+<h1>Appendixes</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc247704430"><span class="Hyperlink">Appendix. Selected Medicaid Enrollment Data Sources</span></a></li>
+</ul>
+</div>
+</div>
+<div class="ReportContent">
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Purpose and Scope</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Medicaid is a means-tested entitlement program that finances the delivery of primary and acute medical services, as well as long-term services and supports. Each state designs and administers its own Medicaid program within federal parameters. Medicaid is jointly financed by states and the federal government. For further background on Medicaid, see CRS In Focus IF10322, <a class="ExternalLink" href="http://www.crs.gov/Reports/IF10322"><em><span class="Hyperlink">Medicaid Primer</span></em></a>, and CRS Report R43357, <a class="ExternalLink" href="http://www.crs.gov/Reports/R43357"><em><span class="Hyperlink">Medicaid: An Overview</span></em></a>.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">This report identifies selected resources for national, state, and local (i.e., congressional district or county) data on Medicaid enrollment and enrollee characteristics that are frequently evaluated when examining Medicaid policy options. This report is not intended to be fully comprehensive. For example, this report does not discuss sources for enrollment data in U.S. territories (i.e., American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, Puerto Rico, and the U.S. Virgin Islands). Some sources included below may include data on the territories, though Medicaid enrollment data for the territories are limited.<sup><a class="FootnoteLink" href="#fn1" name="ifn1" title="Medicaid Enrollment Data Collected Through MBES (Medicaid Budget and Expenditure System) and Medicaid.gov State Profiles are examples of Centers for Medicare &amp; Medicaid Services sources with territory enrollment data. Example sources with Puerto Rico enrollment data are Gobierno de Puerto Rico, Departamento de Salud, Programa Medicaid: Estadísticas , and some Census Bureau American Community Survey tables in data.census.gov ( e.g. , Table S2704, Public Health Insurance Coverage by Ty...">1</a></sup> </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The descriptions and websites below include information on statistics, methodology, sources, definitions, caveats, and currency. CRS did not independently evaluate the accuracy of any of these data. Most of the data resources presented are from federal entities. Some are produced by think tanks and advocacy organizations. CRS does not take positions on policy options or any policy recommendations advocated by these organizations. References to think tank and advocacy organization data sources are included solely for informational purposes.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="InternalLink" href="#_Ref196232776"><strong></strong><strong>Table A-1</strong></a> in the <a class="InternalLink" href="#_Ref197077012"><strong></strong><strong>Appendix</strong></a> of this report provides key sources of data, organized based on the types of information they include, to guide readers in selecting appropriate data sources for different inquiries. Congressional offices may request assistance from CRS regarding data questions or additional search assistance.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Data from different sources might not be comparable. For example, sources may use data from different periods of time (e.g., fiscal year versus calendar year). Sources may also use different measures for enrollment. For example, an "average monthly" enrollment number would be lower than a total of all individuals who were "ever enrolled" at any point during an entire year.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Additionally, some sources rely on survey data, some sources rely on administrative data, and some sources base their estimates on analyses of both types of data. Surveys generally rely on self-reported health insurance coverage, and respondents may under-report receipt of government benefits such as Medicaid.<sup><a class="FootnoteLink" href="#fn2" name="ifn2" title='See, for example, Daniel B. Nelson et al., "Enrolled and Unaware: Characteristics of Medicaid Enrollees Misreporting Their Coverage Status ," Health Affairs Scholar , vol. 4, no. 1 (January 21, 2026), https://pubmed.ncbi.nlm.nih.gov/41573676/  ; Dong Ding et al. , "Unwinding and the Medicaid Undercount: Millions Enrolled in Medicaid During the Pandemic Thought They Were Uninsured," Health Affairs , vol. 43, no. 5 (May 2024), pp. 725-731, https://doi.org/10.1377/hlthaff.202...'>2</a></sup> Survey data are also subject to sampling error, as estimates are based on a <em>sampling</em> of the population. Administrative data are produced by the federal and state government agencies that operate the Medicaid program, generally as a by-product of program administration. They may include data from enrollment rolls maintained by state Medicaid agencies. Administrative data are generally considered more accurate than survey data but are often restricted to information needed to administer the program. Surveys might collect other types of information of interest to researchers and to Congress, such as health and demographic information. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A frequently requested type of data is enrollment by eligibility group, particularly those eligible through the Patient Protection and Affordable Care Act (ACA; <a class="ExternalLink" href="https://www.congress.gov/law/111/pub/148"><span class="Hyperlink">P.L. 111-148</span></a>, as amended) Medicaid expansion that was implemented at state option starting in 2014.<sup><a class="FootnoteLink" href="#fn3" name="ifn3" title="See CRS Report R43564, The ACA Medicaid Expansion , and CRS In Focus IF10399, Overview of the ACA Medicaid Expansion .">3</a></sup> The ACA Medicaid expansion is the most recent major expansion of Medicaid eligibility, and it covers nonelderly adults (under age 65) whose modified adjusted gross income is under 133% of the federal poverty level (FPL) (effectively 138% of FPL with an income disregard of 5% of FPL). The three major categories of nonelderly adults who would qualify for the ACA Medicaid expansion are adults without dependent children, parents with dependent children, and adults with disabilities. Prior to the ACA Medicaid expansion, a few states provided Medicaid coverage to adults without dependent children, and in general, the Medicaid income eligibility level for parents and adults with disabilities was significantly lower than 133% of FPL (i.e., the ACA Medicaid expansion eligibility level). Not all states have adopted the ACA Medicaid expansion.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Hlk196820878"></a>Some sources herein included provide historical enrollment data. For context about trends in Medicaid enrollment over time, see "Medicaid Enrollment" in CRS Report R43357, <a class="ExternalLink" href="http://www.crs.gov/Reports/R43357"><em><span class="Hyperlink">Medicaid: An Overview</span></em></a>.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875669"></a><a name="_Toc195878504"></a><a name="_Toc196316896"></a><a name="_Toc196820954"></a><a name="_Toc196822334"></a><a name="_Toc196822451"></a><a name="_Toc196915630"></a><a name="_Toc197071712"></a><a name="_Toc197076985"></a><a name="_Toc197356987"></a><a name="_Toc197362244"></a><a name="_Toc198040900"></a><a name="_Toc198104894"></a><a name="_Toc221902758"></a><a name="_Toc224745407"></a><a name="_Toc224816432"></a><a name="_Toc225271770"></a><a name="_Toc243560867"></a><a name="_Toc244256577"></a><a name="_Toc244256640"></a><a name="_Toc247703798"></a><a name="_Toc247704432"></a>Federal Data Sources</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875670"></a><a name="_Toc195878505"></a><a name="_Toc196316897"></a><a name="_Toc196820955"></a><a name="_Toc196822335"></a><a name="_Toc196822452"></a><a name="_Toc196915631"></a><a name="_Toc197071713"></a><a name="_Toc197076986"></a><a name="_Toc197356988"></a><a name="_Toc197362245"></a><a name="_Toc198040901"></a><a name="_Toc198104895"></a><a name="_Toc221902759"></a><a name="_Toc224745408"></a><a name="_Toc224816433"></a><a name="_Toc225271771"></a><a name="_Toc243560868"></a><a name="_Toc244256578"></a><a name="_Toc244256641"></a><a name="_Toc247703799"></a><a name="_Toc247704433"></a>Centers for Medicare &amp; Medicaid Services (CMS): National and State Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CMS administers the Medicaid program at the federal level and produces several enrollment data resources, including the following:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/program-information/medicaid-and-chip-enrollment-data/report-highlights"><span class="Hyperlink">Medicaid &amp; CHIP [State Children's Health Insurance Program] Enrollment Data Highlights</span></a> shows CMS's most recent available national monthly Medicaid enrollment number based on state-reported administrative data.<sup><a class="FootnoteLink" href="#fn4" name="ifn4" title="These data are also known as m onthly State M edicaid and CHIP Application s , Eligibility Determination s , &amp; Enrollment D ata.">4</a></sup> This shows total Medicaid enrollment in each state, but it does not show enrollment by eligibility group. Scroll down and click the map for state-level numbers.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">Medicaid Enrollment Data Collected Through MBES</span></a> (Medicaid Budget and Expenditure System) has quarterly releases of state-reported monthly administrative data on "Total Medicaid enrollees" and "Total VIII Group" enrollees. The VIII Group, also known as the "New Adult Group," consists of adults enrolled through the ACA Medicaid expansion.<sup><a class="FootnoteLink" href="#fn5" name="ifn5" title='The Group VIII group is named after Section 1902(a)(10)(A)(i)(VIII) of the Social Security Act , which defines this population . Most of these adults are considered "newly eligible." However, some states expanded Medicaid eligibility to certain adults prior to 2014 . I n these cases, some of the VIII Group members presented in the data are considered "not newly eligible."'>5</a></sup> (For national data, see the "Totals" row in the "State" column.)</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/quality-of-care/medicaid-chip-data-products"><span class="Hyperlink">Medicaid &amp; CHIP Data Products</span></a> include "Beneficiary Profiles" with national data on enrollee numbers, demographics, and health status. The data are based on a variety of administrative and survey sources. The frequency of publication may vary. </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/data-systems/macbis/medicaid-chip-research-files/transformed-medicaid-statistical-information-system-t-msis-analytic-files-taf"><span class="Hyperlink">Transformed Medicaid Statistical Information System (T-MSIS) Analytic Files (TAF) </span></a><span class="Hyperlink">has demographic and eligibility information for enrollees.</span> Scroll down this page to view various research products. National and state Medicaid enrollment by month and year appear under "<a class="ExternalLink" href="https://www.medicaid.gov/medicaid/data-systems/macbis/medicaid-chip-research-files/transformed-medicaid-statistical-information-system-t-msis-analytic-files-taf#:~:text=Enrollment%20and%20service%20use%20data%20tables"><span class="Hyperlink">Enrollment data tables</span></a>." T-MSIS is an administrative data source. The frequency of data releases may vary. </li></ul><p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875671"></a><a name="_Toc195878506"></a><a name="_Toc196316898"></a><a name="_Toc196820956"></a><a name="_Toc196822336"></a><a name="_Toc196822453"></a><a name="_Toc196915632"></a><a name="_Toc197071714"></a><a name="_Toc197076987"></a><a name="_Toc197356989"></a><a name="_Toc197362246"></a><a name="_Toc198040902"></a><a name="_Toc198104896"></a><a name="_Toc221902760"></a><a name="_Toc224745409"></a><a name="_Toc224816434"></a><a name="_Toc225271772"></a><a name="_Toc243560869"></a><a name="_Toc244256579"></a><a name="_Toc244256642"></a><a name="_Toc247703800"></a><a name="_Toc247704434"></a>Medicaid and CHIP Payment and Access Commission (MACPAC): National and State Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">MACPAC is a nonpartisan legislative branch agency that provides policy and data analysis. MACPAC's annual <a class="ExternalLink" href="https://www.macpac.gov/macstats/"><span class="Hyperlink">MACStats</span></a> publication includes several state and national enrollment tables, drawing on multiple data sources. For example, the <a class="ExternalLink" href="https://www.macpac.gov/publication/macstats-compiled/"><span class="Hyperlink">MACStats </span><span class="Hyperlink">February 2026</span><span class="Hyperlink"> edition</span></a><span class="Hyperlink"> includes the following</span><span class="Hyperlink"> national enrollment measures</span>:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-and-chip-enrollment-as-a-percentage-of-the-u-s-population/"><span class="Hyperlink">Exhibit 1</span><span class="Hyperlink">,</span><span class="Hyperlink"> Medicaid and CHIP Enrollment as a Percentage of the U.S. Population </span></a>has national Medicaid enrollment estimates both as a total number and as a share of the population.<sup><a class="FootnoteLink" href="#fn6" name="ifn6" title="Includes ever - enrolled and point-in-time estimates.">6</a></sup></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-enrollment-and-total-spending-levels-and-annual-growth/"><span class="Hyperlink">Exhibit 10</span><span class="Hyperlink">,</span><span class="Hyperlink"> Medicaid Enrollment and Total Spending Levels and Annual Growth </span></a><span class="Hyperlink">has national Medicaid enrollment levels since FY197</span><span class="Hyperlink">4</span><span class="Hyperlink">. A similar </span><span class="Hyperlink">historical </span><span class="Hyperlink">table </span><span class="Hyperlink">going back to </span><span class="Hyperlink">FY1966 (when Medicaid started) is in</span><a class="ExternalLink" href="https://www.macpac.gov/wp-content/uploads/2015/12/MACStats-Medicaid-CHIP-Data-Book-December-2017.pdf#page=41"><span class="Hyperlink"> MACStats, 2017 Edition</span></a><span class="Hyperlink">.</span><span class="Hyperlink"> These tables provide average monthly enrollment over the year (also known as full-year equivalent). </span></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-beneficiaries-persons-served-by-eligibility-group/"><span class="Hyperlink">Exhibit 7</span><span class="Hyperlink">,</span><span class="Hyperlink"> Medicaid Beneficiaries (Persons Served) by Eligibility Group</span></a><span class="Hyperlink"> shows the </span><span class="Hyperlink">annual</span><span class="Hyperlink"> </span><span class="Hyperlink">numbers of Medicaid beneficiaries by eligibility group</span><span class="Hyperlink">—</span><span class="Hyperlink">children, adults under 65, adults over 65, and persons with disabilities</span><span class="Hyperlink">—</span><span class="Hyperlink">since FY1975.</span><sup><a class="FootnoteLink" href="#fn7" name="ifn7" title="Beneficiaries are enrollees for whom payments are made during the fiscal year.">7</a></sup></li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><span class="Hyperlink">Examples of national data tables on enrollee characteristics, based on MACPAC analyses of survey data, include the following:</span></p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/characteristics-of-non-institutionalized-individuals-by-source-of-health-insurance/"><span class="Hyperlink">Exhibit 2</span><span class="Hyperlink">,</span><span class="Hyperlink"> Characteristics of Non-Institutionalized Individuals by Age and Source of Health Coverage</span></a><span class="Hyperlink">.</span></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/coverage-demographic-and-health-characteristics-of-non-institutionalized-individuals-age-0-18-by-primary-source-of-health-coverage/"><span class="Hyperlink">Exhibit 39, Coverage, Demographic, and Health Characteristics of Non-Institutionalized Individuals Age 0</span><span class="Hyperlink">-</span><span class="Hyperlink">18 by Primary Source of Health Coverage</span></a><span class="Hyperlink">.</span></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/exhibit-44-coverage-demographic-and-health-characteristics-of-non-institutionalized-individuals-age-19-64-by-primary-source-of-health-coverage/"><span class="Hyperlink">Exhibit 44, Coverage, Demographic, and Health Characteristics of Non-Institutionalized Individuals Age 19-64 by Primary Source of Health Coverage</span></a>.</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/macstats/"><span class="Hyperlink">MACStats</span></a> includes several state-level enrollment tables. For example, the <a class="ExternalLink" href="https://www.macpac.gov/publication/macstats-compiled/"><span class="Hyperlink">February 2026</span><span class="Hyperlink"> edition</span></a><span class="Hyperlink"> includes the following</span>:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-enrollment-by-state-eligibility-group-and-dually-eligible-status/"><span class="Hyperlink">Exhibit 14</span><span class="Hyperlink">,</span><span class="Hyperlink"> Medicaid Enrollment by State, Eligibility Group, and Dually Eligible Status</span></a><span class="Hyperlink"> s</span>hows <span class="Hyperlink">the numbers of Medicaid enrollees </span><span class="Hyperlink">ever enrolled during the fiscal </span><span class="Hyperlink">year </span><span class="Hyperlink">in each state </span><span class="Hyperlink">by eligibility group:</span><span class="Hyperlink"> children, "new adult" enrollees </span><span class="Hyperlink">under the </span><span class="Hyperlink">ACA Medicaid expansion, other adults under age 65, "aged" adults over 65, and individuals with disabilities.</span><sup><a class="FootnoteLink" href="#fn8" name="ifn8" title='Some Medicaid enrollees with disabilities are not counted in the "Disabled" eligibility categor y. For example, some persons with disabilities qualify for Medicaid through the ACA Medicaid expansion , which might have different financial eligibility criteria than disability eligibility pathway s in their state s . See CRS Report R43564, The ACA Medicaid Expansion , and CRS Report R46111, Medicaid Eligibility: Older Adults and Individuals with Disabilities .'>8</a></sup><span class="Hyperlink"> It also breaks out "dually eligible" enrollees, who are </span><span class="Hyperlink">enrolled in</span><span class="Hyperlink"> both Medicaid and Medicare.</span></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-full-year-equivalent-enrollment-by-state-and-eligibility-group-2/"><span class="Hyperlink">Exhibit 15, Medicaid Full-Year Equivalent Enrollment by State and Eligibility Group</span></a> shows Medicaid enrollment by state and eligibility group as measured by full-year equivalent, which is the average monthly enrollment. </li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><span class="Hyperlink">The </span><a class="ExternalLink" href="https://www.macpac.gov/publication/technical-guide-to-macstats/"><span class="Hyperlink">Technical Guide to MACStats</span></a><span class="Hyperlink"> provides information about data methods and sources.</span></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875672"></a><a name="_Toc195878507"></a><a name="_Toc196316899"></a><a name="_Toc196820957"></a><a name="_Toc196822337"></a><a name="_Toc196822454"></a><a name="_Toc196915633"></a><a name="_Toc197071715"></a><a name="_Toc197076988"></a><a name="_Toc197356990"></a><a name="_Toc197362247"></a><a name="_Toc198040903"></a><a name="_Toc198104897"></a><a name="_Toc221902761"></a><a name="_Toc224745410"></a><a name="_Toc224816435"></a><a name="_Toc225271773"></a><a name="_Toc243560870"></a><a name="_Toc244256580"></a><a name="_Toc244256643"></a><a name="_Toc247703801"></a><a name="_Toc247704435"></a>Congressional Budget Office (CBO): National Data and Projections</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CBO periodically<sup><a class="FootnoteLink" href="#fn9" name="ifn9" title='Generally, at least once a fiscal year , with some exceptions. CBO, " Details About Baseline Projections for Selected Programs, " Medicaid , https://www.cbo.gov/data/baseline-projections-selected-programs#9 .'>9</a></sup> produces Medicaid "<a class="ExternalLink" href="https://www.cbo.gov/data/baseline-projections-selected-programs#9"><span class="Hyperlink">Baseline Projections</span></a>" that include national average monthly enrollment estimates by eligibility category: aged, blind and disabled, children, adults in traditional eligibility categories, and adults made eligible by the ACA. They also include future "average monthly" and "ever enrolled" enrollment projections assuming current federal law. See CBO's <a class="ExternalLink" href="https://www.cbo.gov/about/processes"><span class="Hyperlink">Processes</span></a> page for more about its methodologies and analyses.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875673"></a><a name="_Toc195878508"></a><a name="_Toc196316900"></a><a name="_Toc196820958"></a><a name="_Toc196822338"></a><a name="_Toc196822455"></a><a name="_Toc196915634"></a><a name="_Toc197071716"></a><a name="_Toc197076989"></a><a name="_Toc197356991"></a><a name="_Toc197362248"></a><a name="_Toc198040904"></a><a name="_Toc198104898"></a><a name="_Toc221902762"></a><a name="_Toc224745411"></a><a name="_Toc224816436"></a><a name="_Toc225271774"></a><a name="_Toc243560871"></a><a name="_Toc244256581"></a><a name="_Toc244256644"></a><a name="_Toc247703802"></a><a name="_Toc247704436"></a>Census Bureau American Community Survey (ACS): National, State, and Local Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The ACS annually produces national, state, county, and <a name="_Hlk197359955"></a>congressional district estimates of Medicaid/means-tested public coverage, which includes Medicaid, CHIP, and certain state-specific programs for low-income or high-risk uninsured individuals. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The <a class="ExternalLink" href="https://data.census.gov/"><span class="Hyperlink">Data.Census.gov</span></a> tables linked below can be used to produce estimates of enrollment at various local levels. The table links reflect the most current available at the time of publication and default to one-year estimates at the national level. Select "all geographies" under the geography filter and pick the desired geographical designation (e.g., county, congressional district, city) to show estimates at a local level. Specific years and estimate types (one-year or five-year) can be changed by selecting the caret next to the table title.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In general, one-year estimates are more current, but five-year estimates have smaller margins of error and are available for more geographies. See the Census Bureau's "<a class="ExternalLink" href="https://www.census.gov/programs-surveys/acs/guidance/estimates.html"><span class="Hyperlink">Using 1-Year or 5-Year American Community Survey Data</span></a>." Because of a change in the health insurance question starting with the 2025 ACS, health insurance data are excluded from 2021-2025 ACS five-year tables.<sup><a class="FootnoteLink" href="#fn10" name="ifn10" title='The Census Bureau expects to publish five -year health insurance estimates with the 2022-2026 ACS five -year data. Brian Glassman, " Changes to the Health Insurance Question in the 2025 American Community Survey , " October 15, 2026, https://www.census.gov/newsroom/blogs/random-samplings/2026/10/2025-acs-health-insurance-question-changes.html .'>10</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Examples of ACS tables that estimate Medicaid enrollment include the following:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://data.census.gov/table?q=s2704"><span class="Hyperlink">ACS Table S2704, Public Health Insurance Coverage by Type and Selected Characteristics</span></a></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://data.census.gov/table?q=b27010"><span class="Hyperlink">ACS Table B27010, Types of Health Insurance Coverage by Age</span></a></li><a name="_Hlk196743439" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></a><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007, Medicaid/Means-Tested Public Coverage by Sex by Age</span></a></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://data.census.gov/table?q=C27012"><span class="Hyperlink">ACS Table C27012, Health Insurance Coverage Status and Type by Work Experience</span></a></li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">National and state enrollment estimates since 2008 are in <a class="ExternalLink" href="https://www.census.gov/data/tables/time-series/demo/health-insurance/historical-series/hic.html"><span class="Hyperlink">these spreadsheets</span></a><sup><a class="FootnoteLink" href="#fn11" name="ifn11" title='The health insurance question changed starting with the 2025 ACS. The Census Bureau recommends that data users compare 2025 health insurance estimates to previous years with caution. Glassman, " Changes to the Health Insurance Question in the 2025 American Community Survey . "'>11</a></sup>:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/acs/hic04_acs.xlsx"><span class="Hyperlink">HIC-4_ACS</span></a>, Health Insurance Coverage Status and Type of Coverage by State—All Persons</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/acs/hic05_acs.xlsx"><span class="Hyperlink">HIC-5_ACS</span></a>, Health Insurance Coverage Status and Type of Coverage by State—Children Under 19</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/acs/hic06_acs.xlsx"><span class="Hyperlink">HIC-6_ACS</span></a>, Health Insurance Coverage Status and Type of Coverage by State—Persons Under 65</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The ACS is based on a rolling sample survey that collects data throughout the year. Respondents are asked about their health coverage "currently" at the time they complete the questionnaire.<sup><a class="FootnoteLink" href="#fn12" name="ifn12" title='Kevin C. Heslin, " Health Insurance Coverage Measurement in Two Major Surveys , " U.S. Census Bureau, September 4, 2024, https://www.census.gov/newsroom/blogs/random-samplings/2024/09/health-insurance-coverage-measurement.html . The health insurance question changed starting with the 2025 ACS. The Census Bureau recommends that data users compare 2025 health insurance estimates to previous years with caution. Glassman, " Changes to the Health Insurance Question in the 2025 Americ...'>12</a></sup> The Census Bureau has further information on <a class="ExternalLink" href="https://www.census.gov/programs-surveys/acs/methodology.html"><span class="Hyperlink">ACS methodology</span></a>. </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc244256582"></a><a name="_Toc244256645"></a><a name="_Toc247703803"></a><a name="_Toc247704437"></a>Census Bureau's Current Population Survey Annual Social and Economic Supplement (CPS ASEC): National Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CPS ASEC annually produces health insurance estimates at the national level.<sup><a class="FootnoteLink" href="#fn13" name="ifn13" title="Because CPS ASEC's sample size is smaller than ACS's , CPS ASEC is less useful for smaller geographies. See U.S. Census Bureau, &quot; Guidance for Health Insurance Data Users ,&quot; https://www.census.gov/topics/health/health-insurance/guidance.html . Background on methodology is in Lisa N. Bunch and Halelujha Ketema , Health Insurance Coverage in the United States: 2025 , U.S. Census Bureau, September 15, 2026 , https://www2.census.gov/library/publications/2026/demo/p60-291.p...">13</a></sup> Its most recent Medicaid coverage estimates are summarized in <a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf"><em><span class="Hyperlink">Health Insurance Coverage in the United States: 2025</span></em></a> (September 15, 2026). See <a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=9"><span class="Hyperlink">Table 1</span></a> (number of people with Medicaid), <a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=9"><span class="Hyperlink">Figure 1</span></a> (percentage of people with Medicaid), and <a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=11"><span class="Hyperlink">Figure 2</span></a> (Medicaid coverage rates by age).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">National Medicaid enrollment estimates since 2017 are in <a class="ExternalLink" href="https://www.census.gov/data/tables/time-series/demo/health-insurance/historical-series/hic.html#:~:text=Health%20Insurance%20Historical%20Tables%20%2D%20HHI%20CPS"><span class="Hyperlink">these spreadsheets</span></a>:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/hic/hhi01.xlsx"><span class="Hyperlink">HHI-01. Health Insurance Coverage Status and Type of Coverage</span><span class="Hyperlink">—</span><span class="Hyperlink">All Persons by Sex, Race and Hispanic Origin</span></a> </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/hic/hhi02.xlsx"><span class="Hyperlink">HHI-02. Health Insurance Coverage Status and Type of Coverage</span><span class="Hyperlink">—</span><span class="Hyperlink">All Persons by Age and Sex</span></a></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/hic/hhi03.xlsx"><span class="Hyperlink">HHI-03. Health Insurance Coverage Status and Type of Coverage</span><span class="Hyperlink">—</span><span class="Hyperlink">Children Under 19 by Age</span></a></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/hic/hhi04.xlsx"><span class="Hyperlink">HHI-04. Health Insurance Coverage Status and Type of Coverage by Nativity</span></a></li></ul><p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875674"></a><a name="_Toc195878509"></a><a name="_Toc196316901"></a><a name="_Toc196820959"></a><a name="_Toc196822339"></a><a name="_Toc196822456"></a><a name="_Toc196915635"></a><a name="_Toc197071717"></a><a name="_Toc197076990"></a><a name="_Toc197356992"></a><a name="_Toc197362249"></a><a name="_Toc198040905"></a><a name="_Toc198104899"></a><a name="_Toc221902763"></a><a name="_Toc224745412"></a><a name="_Toc224816437"></a><a name="_Toc225271775"></a><a name="_Toc243560872"></a><a name="_Toc244256583"></a><a name="_Toc244256646"></a><a name="_Toc247703804"></a><a name="_Toc247704438"></a>National Center for Health Statistics (NCHS) Data Query System: National Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The Centers for Disease Control and Prevention's <a class="ExternalLink" href="https://www.cdc.gov/nchs/dqs/"><span class="Hyperlink">NCHS Data Query System</span></a> (DQS) provides a way to view data from a variety of NCHS surveys in one tool. The DQS can be used to view estimates on over 180 health topics; filter estimates by source, characteristic, or time period; and create custom charts and graphs. The frequency of NCHS data releases may vary.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For some health topics, data are available by type of "Health insurance coverage" under "Group" (as in <a class="ExternalLink" href="https://nchsdata.cdc.gov/dqs?topic=hypertension-diagnosis-selfreported&amp;subtopic=&amp;group=health-insurance-coverage-younger-than-65-years&amp;subgroup=&amp;range=&amp;estimate=&amp;topic_id=110370"><span class="Hyperlink">this example chart</span></a> for rates of self-reported hypertension among nonelderly adults) and by insurance type, including "Medicaid or other state programs."<sup><a class="FootnoteLink" href="#fn14" name="ifn14" title="NCHS also publishes a National Health Interview Survey table on Long-Term Trends in Health Insurance Coverage with Medicaid coverage estimates since 1972 among persons younger than 65.">14</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Users can <a class="ExternalLink" href="https://www.cdc.gov/nchs/dqs/about/index.html"><span class="Hyperlink">learn more</span></a> about DQS, access a <a class="ExternalLink" href="https://www.cdc.gov/nchs/dqs/user-guide/index.html"><span class="Hyperlink">user guide</span></a> for instructions on using the tool, and explore the <a class="ExternalLink" href="https://www.cdc.gov/nchs/dqs/topics/"><span class="Hyperlink">health topics page</span></a> for more details about source information and data characteristics.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875675"></a><a name="_Toc195878510"></a><a name="_Toc196316902"></a><a name="_Toc196820960"></a><a name="_Toc196822340"></a><a name="_Toc196822457"></a><a name="_Toc196915636"></a><a name="_Toc197071718"></a><a name="_Toc197076991"></a><a name="_Toc197356993"></a><a name="_Toc197362250"></a><a name="_Toc198040906"></a><a name="_Toc198104900"></a><a name="_Toc221902764"></a><a name="_Toc224745413"></a><a name="_Toc224816438"></a><a name="_Toc225271776"></a><a name="_Toc243560873"></a><a name="_Toc244256584"></a><a name="_Toc244256647"></a><a name="_Toc247703805"></a><a name="_Toc247704439"></a>Nonfederal Data Sources</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The sources included in this section use government data sources as well as their own analyses and methodologies to provide estimates of enrollment and enrollee characteristics that may not be easily available from federal sources. </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875676"></a><a name="_Toc195878511"></a><a name="_Toc196316903"></a><a name="_Toc196820961"></a><a name="_Toc196822341"></a><a name="_Toc196822458"></a><a name="_Toc196915637"></a><a name="_Toc197071719"></a><a name="_Toc197076992"></a><a name="_Toc197356994"></a><a name="_Toc197362251"></a><a name="_Toc198040907"></a><a name="_Toc198104901"></a><a name="_Toc221902765"></a><a name="_Toc224745414"></a><a name="_Toc224816439"></a><a name="_Toc225271777"></a><a name="_Toc243560874"></a><a name="_Toc244256585"></a><a name="_Toc244256648"></a><a name="_Toc247703806"></a><a name="_Toc247704440"></a>KFF: National, State, and Congressional District Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">KFF<sup><a class="FootnoteLink" href="#fn15" name="ifn15" title="More information about KFF as an organization is available at https://www.kff.org/about-us/   .">15</a></sup> analyzes Medicaid data from various administrative data and survey data sources. The frequency of KFF's data releases varies. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">KFF produces sortable state tables in <a class="ExternalLink" href="https://www.kff.org/statedata/"><span class="Hyperlink">State Health Facts</span></a><span class="Hyperlink">. For example, it includes</span><span class="Hyperlink"> </span><a class="ExternalLink" href="https://www.kff.org/other/state-indicator/medicaid-and-chip-monthly-enrollment/?currentTimeframe=0&amp;sortModel=%7B%22colId%22:%22Location%22,%22sort%22:%22asc%22%7D"><span class="Hyperlink">a table of</span><span class="Hyperlink"> monthly Medicaid enrollment</span></a><span class="Hyperlink"> based on </span><a class="ExternalLink" href="https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360"><span class="Hyperlink">CMS's Medicaid and CHIP </span><span class="Hyperlink">a</span><span class="Hyperlink">pplications, </span><span class="Hyperlink">e</span><span class="Hyperlink">ligibility </span><span class="Hyperlink">d</span><span class="Hyperlink">eterminations, and </span><span class="Hyperlink">e</span><span class="Hyperlink">nrollment </span><span class="Hyperlink">d</span><span class="Hyperlink">ata</span></a><span class="Hyperlink">. </span><span class="Hyperlink">KFF also analyzes other </span><span class="Hyperlink">public and private </span><span class="Hyperlink">data sources to produce</span><span class="Hyperlink"> s</span>everal Medicaid enrollee demographic tables under <a class="ExternalLink" href="https://www.kff.org/state-category/medicaid-chip/"><span class="Hyperlink">Medicaid &amp; CHIP</span></a> and <a class="ExternalLink" href="https://www.kff.org/state-category/health-coverage-uninsured/#:~:text=by%20Race/Ethnicity-,PEOPLE%20AGES%200%2D64%20WITH%20MEDICAID,-Distribution%20of%20People"><span class="Hyperlink">Health Coverage &amp; Uninsured</span></a>. Enrollee demographics in these tables include age, sex, and race/ethnicity. In a multistate table, data can be sorted by clicking a column header. Users can also create <a class="ExternalLink" href="https://www.kff.org/statedata/custom/"><span class="Hyperlink">custom state reports.</span></a> See <a class="ExternalLink" href="https://www.kff.org/about-state-health-facts/"><span class="Hyperlink">About State Health Facts</span></a> to learn more about the tool.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Hlk196913659"></a>KFF's <a class="ExternalLink" href="https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group"><span class="Hyperlink">Congressional District Interactive Map: Medicaid Enrollment by Eligibility Group</span></a><span class="Hyperlink"> </span>has interactive congressional district maps and a table estimating the share of the population enrolled in Medicaid and the number of Medicaid enrollees with breakdowns by major eligibility group.<sup><a class="FootnoteLink" href="#fn16" name="ifn16" title='Rhiannon Euhus and Alice Burns, " Congressional District Interactive Map: Medicaid Enrollment by Eligibility Group , " KFF, October 8, 2026 , https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/  .'>16</a></sup> <a name="_Hlk197358774"></a><a name="_Hlk196910544"></a>These estimates rely in part on June 2025 enrollment data from <a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">MBES</span></a>. KFF apportioned those enrolled at any point during June 2025 into congressional districts.<sup><a class="FootnoteLink" href="#fn17" name="ifn17" title="Tammie Smith, Communications Officer, KFF, email with author, October 16, 2026 .">17</a></sup> <a name="_Hlk197358822"></a>See the <a class="ExternalLink" href="https://www.kff.org/medicaid/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/#:~:text=2025%20Population%20Estimates-,Methods,-Data%3A%20To%20calculate"><span class="Hyperlink">Methods</span></a> section of the publication.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875677"></a><a name="_Toc195878512"></a><a name="_Toc196316904"></a><a name="_Toc196820962"></a><a name="_Toc196822342"></a><a name="_Toc196822459"></a><a name="_Toc196915638"></a><a name="_Toc197071720"></a><a name="_Toc197076993"></a><a name="_Toc197356995"></a><a name="_Toc197362252"></a><a name="_Toc198040908"></a><a name="_Toc198104902"></a><a name="_Toc221902766"></a><a name="_Toc224745415"></a><a name="_Toc224816440"></a><a name="_Toc225271778"></a><a name="_Toc243560875"></a><a name="_Toc244256586"></a><a name="_Toc244256649"></a><a name="_Toc247703807"></a><a name="_Toc247704441"></a>Congressional District Health Dashboard: State and Congressional District Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">NYU Langone Health's <a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/maps/national?metric=46"><span class="Hyperlink">Congressional District Health Dashboard</span></a><sup><a class="FootnoteLink" href="#fn18" name="ifn18" title="More information about the Congressional District Health Dashboard is available at https://www.congressionaldistricthealthdashboard.org/about .">18</a></sup> has congressional district estimates for a variety of health-related metrics, including Medicaid enrollment. Estimates are shown as a percentage of a district's population. The Medicaid enrollment estimate is based on ACS survey data and CMS administrative data. Data release frequency depends on the availability of the source data. See the <a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/metric/medicaid-enrollment"><span class="Hyperlink">methodology page</span></a>. Users can also view data at the state level and <a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/compare"><span class="Hyperlink">compare districts</span></a>. </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875678"></a><a name="_Toc195878513"></a><a name="_Toc196316905"></a><a name="_Toc196820963"></a><a name="_Toc196822343"></a><a name="_Toc196822460"></a><a name="_Toc196915639"></a><a name="_Toc197071721"></a><a name="_Toc197076994"></a><a name="_Toc197356996"></a><a name="_Toc197362253"></a><a name="_Toc198040909"></a><a name="_Toc198104903"></a><a name="_Toc221902767"></a><a name="_Toc224745416"></a><a name="_Toc224816441"></a><a name="_Toc225271779"></a><a name="_Toc243560876"></a><a name="_Toc244256587"></a><a name="_Toc244256650"></a><a name="_Toc247703808"></a><a name="_Toc247704442"></a>Center on Budget and Policy Priorities (CBPP): State and Congressional District Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CBPP's<sup><a class="FootnoteLink" href="#fn19" name="ifn19" title="More information about CBPP as an organization is available at https://www.cbpp.org/about .">19</a></sup> <a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age">Program Participation Data Dashboard</a> has state and congressional district estimates of Medicaid/CHIP enrollment. Data include a breakdown by age of enrollee and estimates for monthly enrollment for the most recent month available. To view data by congressional district, select the caret next to each state. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CBPP's <a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/353/medicaid-chip---enrollment--spending--and-characteristics-of-enrollees"><span class="Hyperlink">Program Participation Data Dashboard</span></a> also has state-level estimates for certain Medicaid/CHIP enrollee characteristics such as sex, rural county residence, and race/ethnicity.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CBPP's estimates are based on ACS survey data and CMS administrative data. See the <a class="ExternalLink" href="https://apps.cbpp.org/program_participation/media/documents/readme_medicaid_by_congr_district.pdf"><span class="Hyperlink">Methodology and limitations</span></a>. Data release frequency depends on the availability of the source data.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875679"></a><a name="_Toc195878514"></a><a name="_Toc196316906"></a><a name="_Toc196820964"></a><a name="_Toc196822344"></a><a name="_Toc196822461"></a><a name="_Toc196915640"></a><a name="_Toc197071722"></a><a name="_Toc197076995"></a><a name="_Toc197356997"></a><a name="_Toc197362254"></a><a name="_Toc198040910"></a><a name="_Toc198104904"></a><a name="_Toc221902768"></a><a name="_Toc224745417"></a><a name="_Toc224816442"></a><a name="_Toc225271780"></a><a name="_Toc243560877"></a><a name="_Toc244256588"></a><a name="_Toc244256651"></a><a name="_Toc247703809"></a><a name="_Toc247704443"></a>State Health Compare: National and State Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://statehealthcompare.shadac.org/table/11/health-insurance-coverage-type-by-total#1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52/10,86,9,8,6/83/21,22,moe"><span class="Hyperlink">State Health Compare</span></a>, from the University of Minnesota's State Health Access Data Assistance Center (SHADAC),<sup><a class="FootnoteLink" href="#fn20" name="ifn20" title="More information about SHADAC as an organization is available at https://www.shadac.org/about-us .">20</a></sup> uses ACS survey data to provide annual national and state estimates of Medicaid/CHIP coverage among populations with various characteristics. Under "Breakdown," various characteristics, such as <a class="ExternalLink" href="https://statehealthcompare.shadac.org/table/31/health-insurance-coverage-type-by-work-status?clean=False#1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52/46,47,48,10,9,86,8,6/83/61,62,moe"><span class="Hyperlink">work status</span></a> and <a class="ExternalLink" href="https://statehealthcompare.shadac.org/table/14/health-insurance-coverage-type-by-education?clean=False#1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52/49,50,51,52,10,86,9,8,6/83/27,28,moe"><span class="Hyperlink">education</span></a><span class="Hyperlink">, can be selected</span>. Of individuals with the selected characteristic, the tool provides estimates of the number and percentage whose "primary source of coverage" is Medicaid/CHIP, alongside other health coverage types. SHADAC assigns most persons age 65 and older to Medicare for their primary source of coverage. Thus most Medicaid/CHIP data in this tool reflect the under-65 population. For more information, see <a class="ExternalLink" href="https://statehealthcompare.shadac.org/content/2/About"><span class="Hyperlink">About S</span><span class="Hyperlink">HADAC's State Health Compare Tool</span></a><span class="Hyperlink"> and </span><span class="Hyperlink">its</span><span class="Hyperlink"> </span><a class="ExternalLink" href="https://statehealthcompare.shadac.org/landing/11/health-insurance-coverage-type-by-total"><span class="Hyperlink">Health Insurance Coverage Type</span></a><span class="Hyperlink"> measure</span>.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc195875680"></a><a name="_Toc195878515"></a><a name="_Toc196316907"></a><a name="_Toc196820965"></a><a name="_Toc196822345"></a><a name="_Toc196822462"></a><a name="_Toc196915641"></a><a name="_Toc197071723"></a><a name="_Toc197076996"></a><a name="_Toc197356998"></a><a name="_Toc197362255"></a><a name="_Toc198040911"></a><a name="_Toc198104905"></a><a name="_Toc221902769"></a><a name="_Toc224745418"></a><a name="_Toc224816443"></a><a name="_Toc225271781"></a><a name="_Toc243560878"></a><a name="_Toc244256589"></a><a name="_Toc244256652"></a><a name="_Toc247703810"></a><a name="_Toc247704444"></a>State Resources: State and Local Data</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="ExternalLink" href="https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip"><span class="Hyperlink">Specific states' Medicaid websites</span></a><span class="Hyperlink"> and other state-specific sources</span> may also have enrollment data. Examples of states that have posted congressional-district-level Medicaid enrollment data include <a class="ExternalLink" href="https://www.azahcccs.gov/AHCCCS/Downloads/AHCCCS_Data_to_Inform_by_CongressionalDistrict.pdf"><span class="Hyperlink">Arizona</span></a>, <a class="ExternalLink" href="https://www.dhcs.ca.gov/dataandstats/reports/Pages/default.aspx#:~:text=Assembly%2C%20Senate%2C%20and-,Congressional,-legislative"><span class="Hyperlink">California</span></a>, <a class="ExternalLink" href="https://hfs.illinois.gov/info/factsfigures/program-enrollment/hfsenrollmentbycongressionaldistrict.html"><span class="Hyperlink">Illinois</span></a>, <a class="ExternalLink" href="https://www.oregon.gov/oha/hpa/analytics/pages/medicaid-enrollment.aspx#:~:text=Congressional%20Districts%C2%A0"><span class="Hyperlink">Oregon</span></a>, <a class="ExternalLink" href="https://www.pa.gov/agencies/dhs/resources/data-reports.html#accordion-aeb5eec792-item-413e0055bb"><span class="Hyperlink">Pennsylvania</span></a>, and <a class="ExternalLink" href="https://www.dmas.virginia.gov/about-us/contact-information/legislative-office-resources/medicaid-at-a-glance-by-congressional-district/"><span class="Hyperlink">Virginia</span></a>. </p>
+<p class="Heading5" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Appendix. <a name="_Toc195875668"></a><a name="_Toc195878502"></a><a name="_Toc196316894"></a><a name="_Toc196820952"></a><a name="_Toc196822332"></a><a name="_Toc196822449"></a><a name="_Toc196915628"></a><a name="_Toc197071710"></a><a name="_Toc197076983"></a><a name="_Ref197077012"></a><a name="_Toc197356985"></a><a name="_Toc197362242"></a><a name="_Toc198040898"></a><a name="_Toc198104892"></a><a name="_Toc221902756"></a><a name="_Toc224745405"></a><a name="_Toc224816430"></a><a name="_Toc225271768"></a><a name="_Toc243560865"></a><a name="_Toc244256575"></a><a name="_Toc244256638"></a><a name="_Toc247703796"></a><a name="_Toc247704430"></a>Selected Medicaid Enrollment Data Sources</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a class="InternalLink" href="#_Ref196232776"><strong></strong><strong>Table A-1</strong></a> provides links to several of the resources discussed in this report and displays sources by the types of data they include.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref196232776"></a><a name="_Toc195875667"></a><a name="_Toc195878501"></a><a name="_Toc196316893"></a><a name="_Toc196820951"></a><a name="_Toc196822331"></a><a name="_Toc196822448"></a><a name="_Toc196915627"></a><a name="_Toc197071709"></a><a name="_Toc197076982"></a><a name="_Toc197356984"></a><a name="_Toc197362241"></a><a name="_Toc198040897"></a><a name="_Toc198104891"></a><a name="_Toc221902755"></a><a name="_Toc224745404"></a><a name="_Toc224816429"></a><a name="_Toc225271767"></a><a name="_Toc243560864"></a><a name="_Toc244256574"></a><a name="_Toc244256637"></a><a name="_Toc247703795"></a><a name="_Toc247704429"></a>Table A-1. Links to Selected Key Medicaid Enrollment Data Sources</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:47.9088pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Data Type</p>
+</td>
+<td style="width:47.94712704pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">National </p>
+</td>
+<td style="width:47.9088pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">State</p>
+</td>
+<td style="width:47.87047296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Local</p>
+</td>
+</tr>
+<tr style="height:27.65pt;">
+<td style="width:47.9088pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Number of enrollees, most recent available month </strong></p>
+</td>
+<td style="width:47.94712704pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/program-information/medicaid-and-chip-enrollment-data/report-highlights"><span class="Hyperlink">CMS Enrollment Data Highlights</span></a></p>
+</td>
+<td style="width:47.9088pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/program-information/medicaid-and-chip-enrollment-data/report-highlights"><span class="Hyperlink">CMS Enrollment Data Highlights</span></a> (scroll to state map)</p>
+</td>
+<td style="width:47.87047296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a><span class="Hyperlink"> </span>(congressional district)<a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:27.6pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a><a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a><a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/"><span class="Hyperlink">KFF</span></a> (congressional district)<a class="InternalLink" href="#_Ref324900147"><sup></sup><sup><span class="TableTextFootnoteReference">b</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:32.45pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Number of enrollees, most recent available year</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.cbo.gov/data/baseline-projections-selected-programs#9"><span class="Hyperlink">CBO Baseline</span><a class="InternalLink" href="#_Ref324900145"><sup></sup><sup><span class="TableTextFootnoteReference">c</span></sup></a></a> </p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-full-year-equivalent-enrollment-by-state-and-eligibility-group-2/"><span class="Hyperlink">MACStats Exhibit 15</span></a><span class="Hyperlink"> (average monthly)</span></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=s2704"><span class="Hyperlink">ACS Table S2704</span></a><a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:32.45pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-and-chip-enrollment-as-a-percentage-of-the-u-s-population/"><span class="Hyperlink">MACStats Exhibit 1</span></a><sup><a class="InternalLink" href="#_Ref324900146"></a></sup><sup></sup><sup></sup><sup></sup><sup>e</sup><sup></sup></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-enrollment-by-state-eligibility-group-and-dually-eligible-status/"><span class="Hyperlink">MACStats Exhibit 14</span></a><span class="Hyperlink"> (ever enrolled)</span></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:32.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=9"><span class="Hyperlink">CPS ASEC, Health Insurance Coverage in the United States: 2025, Table 1</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:44.75pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Medicaid enrollees as share of population, most recent available month or quarter</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/maps/national?metric=46"><span class="Hyperlink">Congressional District Health Dashboard</span></a> (quarter)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/maps/national?metric=46"><span class="Hyperlink">Congressional District Health Dashboard</span></a> (quarter)</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/maps/national?metric=46"><span class="Hyperlink">Congressional District Health Dashboard</span></a> (quarter)</p>
+</td>
+</tr>
+<tr style="height:15.85pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a> (month)<a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a> (month)<a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a> (congressional district) (month)<a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:15.85pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/"><span class="Hyperlink">KFF</span></a> (congressional district) (June 2025)<a class="InternalLink" href="#_Ref324900147"><sup></sup><sup><span class="TableTextFootnoteReference">b</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:25.85pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Medicaid enrollees as share of population, most recent available year</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-and-chip-enrollment-as-a-percentage-of-the-u-s-population/"><span class="Hyperlink">MACStats Exhibit 1</span></a><a class="InternalLink" href="#_Ref324900146"><sup></sup><sup><span class="TableTextFootnoteReference">e</span></sup></a> </p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/other/state-indicator/total-population/"><span class="Hyperlink">KFF</span></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">—</p>
+</td>
+</tr>
+<tr style="height:25.85pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/other/state-indicator/total-population/"><span class="Hyperlink">KFF</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf#page=13"><span class="Hyperlink">ACS, Health Insurance Coverage by State: 2025, Table A-4</span></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:25.85pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=9"><span class="Hyperlink">CPS ASEC, </span><span class="Hyperlink">Health Insurance Coverage in the United States: 2025, Figure 1</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:15.5pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Enrollees by eligibility group</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.cbo.gov/data/baseline-projections-selected-programs#9"><span class="Hyperlink">CBO Baseline</span></a> (average monthly)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-full-year-equivalent-enrollment-by-state-and-eligibility-group-2/"><span class="Hyperlink">MACStats Exhibit 15</span></a><span class="Hyperlink"> (average monthly)</span></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/"><span class="Hyperlink">KFF</span></a> (congressional district)<a class="InternalLink" href="#_Ref324900147"><sup></sup><sup><span class="TableTextFootnoteReference">b</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:15.35pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-full-year-equivalent-enrollment-by-state-and-eligibility-group-2/"><span class="Hyperlink">MACStats Exhibit 15</span></a><span class="Hyperlink"> (average monthly)</span></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-enrollment-by-state-eligibility-group-and-dually-eligible-status/"><span class="Hyperlink">MACStats Exhibit 14</span></a><span class="Hyperlink"> (ever enrolled)</span></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:15.35pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-enrollment-by-state-eligibility-group-and-dually-eligible-status/"><span class="Hyperlink">MACStats Exhibit 14</span></a><span class="Hyperlink"> (ever enrolled)</span></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/medicaid/state-indicator/distribution-of-medicaid-enrollees-by-enrollment-group"><span class="Hyperlink">KFF</span></a> (ever enrolled)</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:15.35pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-beneficiaries-persons-served-by-eligibility-group/"><span class="Hyperlink">MACStats Exhibit 7</span></a> (beneficiaries)<a class="InternalLink" href="#_Ref324900142"><sup></sup><sup><span class="TableTextFootnoteReference">f</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">CMS MBES</span></a> (ACA expansion enrollees; see "VIII Group") (monthly)</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:15.35pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">CMS MBES</span></a> (ACA expansion enrollees; see "VIII Group") (monthly)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:19.8pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Enrollees by age</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/quality-of-care/downloads/beneficiary-profile-2026.pdf#page=17"><span class="Hyperlink">CMS Beneficiary Profile</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/medicaid/state-indicator/medicaid-enrollees-by-age/"><span class="Hyperlink">KFF</span></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a> (congressional district)<a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:19.65pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/medicaid/state-indicator/medicaid-enrollees-by-age/"><span class="Hyperlink">KFF</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a><a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=s2704"><span class="Hyperlink">ACS Table S2704</span></a><a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:19.65pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/374/medicaid-chip---enrollment-by-age"><span class="Hyperlink">CBPP</span></a><a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=s2704"><span class="Hyperlink">ACS Table S2704</span></a><a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:19.65pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=s2704"><span class="Hyperlink">ACS Table S2704</span></a><a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:19.65pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=11"><span class="Hyperlink">CPS ASEC, Health Insurance Coverage in the United States: 2025, Figure </span></a>2 </p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:29.45pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Enrollee characteristics</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/characteristics-of-non-institutionalized-individuals-by-source-of-health-insurance/"><span class="Hyperlink">MACStats Exhibit 2</span></a>, <a class="ExternalLink" href="https://www.macpac.gov/publication/coverage-demographic-and-health-characteristics-of-non-institutionalized-individuals-age-0-18-by-primary-source-of-health-coverage/"><span class="Hyperlink">Exhibit 39 (children)</span></a> and <a class="ExternalLink" href="https://www.macpac.gov/publication/exhibit-44-coverage-demographic-and-health-characteristics-of-non-institutionalized-individuals-age-19-64-by-primary-source-of-health-coverage/"><span class="Hyperlink">Exhibit 44 (nonelderly adults)</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://apps.cbpp.org/program_participation/#table/353/medicaid-chip---enrollment--spending--and-characteristics-of-enrollees"><span class="Hyperlink">CBPP</span></a> (age, sex, rural, race, ethnicity)<a class="InternalLink" href="#_Ref324900140"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007</span></a><span class="Hyperlink"> </span>(sex/age)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/quality-of-care/medicaid-chip-data-products"><span class="Hyperlink">CMS Data Products</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007</span></a> (sex/age)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27012"><span class="Hyperlink">ACS Table C27012</span></a><span class="Hyperlink"> </span>(work experience)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007</span></a> (sex/age)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27012"><span class="Hyperlink">ACS Table C27012</span></a> (work experience)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27012"><span class="Hyperlink">ACS Table C27012</span></a> (work experience)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/state-category/medicaid-chip/"><span class="Hyperlink">KFF Medicaid &amp; CHIP</span></a> and KFF <a class="ExternalLink" href="https://www.kff.org/state-category/health-coverage-uninsured"><span class="Hyperlink">Health Coverage &amp; Uninsured</span></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/state-category/medicaid-chip/"><span class="Hyperlink">KFF Medicaid &amp; CHIP</span></a> and KFF <a class="ExternalLink" href="https://www.kff.org/state-category/health-coverage-uninsured"><span class="Hyperlink">Health Coverage &amp; Uninsured</span></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/data-systems/macbis/medicaid-chip-research-files/transformed-medicaid-statistical-information-system-t-msis-analytic-files-taf"><span class="Hyperlink">CMS T-MSIS</span></a> (scroll to tables)</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://nchsdata.cdc.gov/dqs?topic=coronary-heart-disease&amp;subtopic=&amp;group=health-insurance-coverage-younger-than-65-years&amp;subgroup=&amp;range=&amp;estimate=&amp;topic_id=110160"><span class="Hyperlink">NCHS Data Query System</span></a><a class="InternalLink" href="#_Ref324900143"><sup></sup><sup><span class="TableTextFootnoteReference">g</span></sup></a> </p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://statehealthcompare.shadac.org/table/11/health-insurance-coverage-type-by-total?clean=False#1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52/10,86,9,8,6/83/21,22,moe"><span class="Hyperlink">State Health Compare</span></a> (choose characteristics under "Breakdown")<a class="InternalLink" href="#_Ref324900144"><sup></sup><sup><span class="TableTextFootnoteReference">h</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/data-systems/macbis/medicaid-chip-research-files/transformed-medicaid-statistical-information-system-t-msis-analytic-files-taf"><span class="Hyperlink">CMS T-MSIS</span></a> (scroll to data briefs and tables)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:29.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://statehealthcompare.shadac.org/table/11/health-insurance-coverage-type-by-total?clean=False#1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52/10,86,9,8,6/83/21,22,moe"><span class="Hyperlink">State Health Compare</span></a> (choose characteristics under "Breakdown")<a class="InternalLink" href="#_Ref324900144"><sup></sup><sup><span class="TableTextFootnoteReference">h</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:43.55pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Historical enrollment data</strong></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/medicaid-enrollment-and-total-spending-levels-and-annual-growth/"><span class="Hyperlink">MACStats Exhibit 10 </span></a>(average monthly, since FY1974; see also <a class="ExternalLink" href="https://www.macpac.gov/wp-content/uploads/2015/12/MACStats-Medicaid-CHIP-Data-Book-December-2017.pdf#page=41"><span class="Hyperlink">FY1966-FY2016</span></a>)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/other/state-indicator/medicaid-and-chip-monthly-enrollment/?currentTimeframe=0&amp;sortModel=%7B%22colId%22:%22Location%22,%22sort%22:%22asc%22%7D"><span class="Hyperlink">KFF</span></a> (monthly since June 2017, select "Time Frame" or "Trend graph")</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=s2704"><span class="Hyperlink">ACS Table S2704</span></a> (since 2015)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a> </p>
+</td>
+</tr>
+<tr style="height:43.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.cdc.gov/nchs/nhis/health-insurance/Trend-HealthInsurance1968-2024.pdf"><span class="Hyperlink">NCHS National Health Interview Survey</span></a> (under age 65, numbers and percentages, selected years since 1972)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.kff.org/affordable-care-act/state-indicator/total-monthly-medicaid-and-chip-enrollment/?currentTimeframe=0&amp;sortModel=%7B%22colId%22:%22Location%22,%22sort%22:%22asc%22%7D"><span class="Hyperlink">KFF</span></a> (monthly Medicaid/CHIP enrollment since 2014, select "Time Frame" or "Trend graph")</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007</span></a> (age/sex, since 2010)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a> </p>
+</td>
+</tr>
+<tr style="height:43.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.census.gov/data/tables/time-series/demo/health-insurance/historical-series/hic.html#:~:text=HIC%20ACS%20tables.-,Health%20Insurance%20Historical%20Tables,-%2D%20HHI%20CPS%20(2017"><span class="Hyperlink">CPS ASEC </span><span class="Hyperlink">Health Insurance Historical Tables</span></a> (sex, age, race, ethnicity, nativity, since 2017)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.macpac.gov/publication/macstats-archive/"><span class="Hyperlink">MACStats</span></a> (by eligibility group since FY2008, see state table in each edition)</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:43.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">CMS MBES</span></a> (ACA expansion enrollees; see "VIII Group") (monthly, since 2014)</p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www2.census.gov/programs-surveys/demo/tables/health-insurance/time-series/acs/hic04_acs.xlsx"><span class="Hyperlink">ACS Table HIC-4</span></a> (numbers and percentages, since 2008)<a class="InternalLink" href="#_Ref324900148"><sup></sup><sup></sup><sup><span class="TableTextFootnoteReference">i</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:43.4pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://statehealthcompare.shadac.org/trend/11/health-insurance-coverage-type-by-total?clean=False#1/1/10,86,9,8,6/1,2,3,4,5,6,7,8,15,24,25,27,37,42,76,83/21"><span class="Hyperlink">State Health Compare</span></a> (since 2008, choose characteristics under "Breakdown")<a class="InternalLink" href="#_Ref324900144"><sup></sup><sup><span class="TableTextFootnoteReference">h</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007</span></a> (age/sex, since 2010)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a> </p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:16.95pt;">
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://data.census.gov/table?q=C27007"><span class="Hyperlink">ACS Table C27007</span></a> (age/sex, since 2010)<a class="InternalLink" href="#_Ref324900141"><sup></sup><sup><span class="TableTextFootnoteReference">d</span></sup></a></p>
+</td>
+<td style="width:47.9088pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">CMS MBES</span></a> (ACA expansion enrollees; see "VIII Group") (monthly, since 2014)</p>
+</td>
+<td style="width:47.87047296pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="height:16.9pt;">
+<td style="width:47.9088pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.94712704pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:47.9088pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><a class="ExternalLink" href="https://statehealthcompare.shadac.org/trend/11/health-insurance-coverage-type-by-total?clean=False#1/1/10,86,9,8,6/1,2,3,4,5,6,7,8,15,24,25,27,37,42,76,83/21"><span class="Hyperlink">State Health Compare</span></a> (since 2008, choose characteristics under "Breakdown")<a class="InternalLink" href="#_Ref324900144"><sup></sup><sup><span class="TableTextFootnoteReference">h</span></sup></a></p>
+</td>
+<td style="width:47.87047296pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source: </strong>Compiled by CRS based on sources available at time of publication.</p>
+<p class="TableNote"><strong>Notes: </strong>ACA = Patient Protection and Affordable Care Act. ACS = American Community Survey. CBPP = Center on Budget and Policy Priorities. CMS = Centers for Medicare &amp; Medicaid Services. CPS ASEC = Current Population Survey Annual Social and Economic Supplement. MBES = Medicaid Budget and Expenditure System. NCHS = National Center for Health Statistics. T-MSIS = Transformed Medicaid Statistical Information System. </p>
+<p class="TableNumberedNote">a. <a name="_Ref324900140"></a>Provides estimates for Medicaid/CHIP enrollees, combined. </p>
+<p class="TableNumberedNote">b. <a name="_Ref324900147"></a><a name="_Hlk196913438"></a>KFF's congressional district estimates rely in part on June 2025 enrollment data from MBES. KFF apportioned those enrolled at any point during June 2025 into congressional districts. (Email communication with KFF, October 16, 2026). </p>
+<p class="TableNumberedNote">c. <a name="_Ref324900145"></a>Includes both average monthly and ever-enrolled estimates for the fiscal year.</p>
+<p class="TableNumberedNote">d. <a name="_Ref324900141"></a>Select "all geographies" under the geography filter and pick the desired geographical designation (e.g., county, congressional district, city). Specific years and estimate types (one-year or five-year) can be changed by selecting the caret next to the table title. ACS provides estimates of "Medicaid/Means-Tested Public Coverage." ACS respondents are asked about their coverage "currently" at the time they respond to the survey. The health insurance question changed starting with the 2025 ACS. The Census Bureau recommends that data users compare 2025 health insurance estimates to previous years with caution. Brian Glassman, "Changes to the Health Insurance Question in the 2025 American Community Survey," October 15, 2026, <a class="ExternalLink" href="https://www.census.gov/newsroom/blogs/random-samplings/2026/10/2025-acs-health-insurance-question-changes.html"><span class="Hyperlink">https://www.census.gov/</span><span class="Hyperlink"></span><span class="Hyperlink">newsroom/</span><span class="Hyperlink"></span><span class="Hyperlink">blogs/</span><span class="Hyperlink"></span><span class="Hyperlink">random-samplings/</span><span class="Hyperlink"></span><span class="Hyperlink">2026/</span><span class="Hyperlink"></span><span class="Hyperlink">10/</span><span class="Hyperlink"></span><span class="Hyperlink">2025-acs-health-insurance-question-changes.html</span></a>. </p>
+<p class="TableNumberedNote">e. <a name="_Ref324900146"></a>Includes estimates for ever-enrolled and point-in-time for the most recent available fiscal year and point-in-time for the most recent available calendar year.</p>
+<p class="TableNumberedNote">f. <a name="_Ref324900142"></a>Beneficiaries are enrollees for whom payments are made during the fiscal year. </p>
+<p class="TableNumberedNote">g. <a name="_Ref324900143"></a>For some health topics, data are available by type of "Health insurance coverage" under "Select a group." </p>
+<p class="TableNumberedNote">h. <a name="_Ref324900144"></a>Provides estimates of the number of and percentages of persons with various characteristics whose "primary source of coverage" is Medicaid/CHIP, alongside other health coverage types. Most Medicaid/CHIP data in this tool reflect the under-65 population, because the tool assigns most persons age 65 and older to Medicare for their primary source of coverage.</p>
+<p class="TableNumberedNote">i. <a name="_Ref324900148"></a>The health insurance question changed starting with the 2025 ACS. The Census Bureau recommends that data users compare 2025 health insurance estimates to previous years with caution. Glassman, "Changes to the Health Insurance Question in the 2025 American Community Survey." </p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+</div>
+<div class="Acknowledgments">
+<a name="contactauthors"></a><br/><a name="acknowledgments"></a></div>
+<div class="Footnotes">
+<h1>Footnotes</h1>
+<table border="0" cellpadding="0" cellspacing="5" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn1" name="fn1">1</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> <a class="ExternalLink" href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/medicaid-enrollment-data-collected-through-mbes"><span class="Hyperlink">Medicaid Enrollment Data Collected Through MBES</span></a> (Medicaid Budget and Expenditure System) and <a class="ExternalLink" href="https://www.medicaid.gov/state-overviews/state-profiles"><span class="Hyperlink">Medicaid.gov State Profiles</span></a> are examples of Centers for Medicare &amp; Medicaid Services sources with territory enrollment data. Example sources with Puerto Rico enrollment data are Gobierno de Puerto Rico, Departamento de Salud, <a class="ExternalLink" href="https://www.medicaid.pr.gov/CMS/20"><span class="Hyperlink">Programa Medicaid: Estadísticas</span></a>, and some Census Bureau American Community Survey tables in <a class="ExternalLink" href="https://data.census.gov/"><span class="Hyperlink">data.census.gov</span></a> (e.g.,<a class="ExternalLink" href="https://data.census.gov/table/ACSST1Y2024.S2704?g=040XX00US72,72$0500000,72$1600000"><span class="Hyperlink"> Table S2704, Public Health Insurance Coverage by Type and Selected Characteristics</span></a>).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn2" name="fn2">2</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See, for example, Daniel B. Nelson et al., "Enrolled and Unaware: Characteristics of Medicaid Enrollees Misreporting Their Coverage Status," <em>Health Affairs Scholar</em>, vol. 4, no. 1 (January 21, 2026), <a class="ExternalLink" href="https://pubmed.ncbi.nlm.nih.gov/41573676/"><span class="Hyperlink">https://pubmed.ncbi.nlm.nih.gov/41573676/</span></a><span class="Hyperlink"></span>; Dong Ding et al., "Unwinding and the Medicaid Undercount: Millions Enrolled in Medicaid During the Pandemic Thought They Were Uninsured," <em>Health Affairs</em>, vol. 43, no. 5 (May 2024), pp. 725-731, <a class="ExternalLink" href="https://doi.org/10.1377/hlthaff.2023.01069"><span class="Hyperlink">https://doi.org/10.1377/hlthaff.2023.01069</span></a>; Robert Hest, "Tracking the Medicaid Undercount in the 2021 ACS Coverage Data," State Health Access Data Assistance Center, January 30, 2023, <a class="ExternalLink" href="https://www.shadac.org/tracking-medicaid-undercount-2021-acs-coverage-data"><span class="Hyperlink">https://www.shadac.org/tracking-medicaid-undercount-2021-acs-coverage-data</span></a>; and National Center for Health Statistics, Division of Analysis and Epidemiology, <em>The Linkage of National Center for Health Statistics Survey Data to Centers for Medicare &amp; Medicaid Services Transformed Medicaid Statistical Information System Claims Data (2014-2019): Matching Methodology and Analytic Considerations</em>, September 2024, <a class="ExternalLink" href="https://www.cdc.gov/nchs/data/datalinkage/NCHS-CMS-TMSIS-Linkage-Methodology_1.pdf"><span class="Hyperlink">https://www.cdc.gov/nchs/data/datalinkage/NCHS-CMS-TMSIS-Linkage-Methodology_1.pdf</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn3" name="fn3">3</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> See CRS Report R43564, <a class="ExternalLink" href="http://www.crs.gov/Reports/R43564"><em><span class="Hyperlink">The ACA Medicaid Expansion</span></em></a>, and CRS In Focus IF10399, <a class="ExternalLink" href="http://www.crs.gov/Reports/IF10399"><em><span class="Hyperlink">Overview of the ACA Medicaid Expansion</span></em></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn4" name="fn4">4</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> These data are also known as monthly <a class="ExternalLink" href="https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360"><span class="Hyperlink">State M</span><span class="Hyperlink">edicaid </span><span class="Hyperlink">and</span><span class="Hyperlink"> CHIP Application</span><span class="Hyperlink">s</span><span class="Hyperlink">, Eligibility Determination</span><span class="Hyperlink">s</span><span class="Hyperlink">, &amp; Enrollment </span><span class="Hyperlink">D</span><span class="Hyperlink">ata.</span></a></p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn5" name="fn5">5</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Group VIII group is named after Section 1902(a)(10)(A)(i)(VIII) of the Social Security Act, which defines this population. Most of these adults are considered "newly eligible." However, some states expanded Medicaid eligibility to certain adults prior to 2014. In these cases, some of the VIII Group members presented in the data are considered "not newly eligible."</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn6" name="fn6">6</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Includes ever-enrolled and point-in-time estimates.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn7" name="fn7">7</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Beneficiaries are enrollees for whom payments are made during the fiscal year.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn8" name="fn8">8</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Some Medicaid enrollees with disabilities are not counted in the "Disabled" eligibility category. For example, some persons with disabilities qualify for Medicaid through the ACA Medicaid expansion, which might have different financial eligibility criteria than disability eligibility pathways in their states. See CRS Report R43564, <a class="ExternalLink" href="http://www.crs.gov/Reports/R43564"><em><span class="Hyperlink">The ACA Medicaid Expansion</span></em></a>, and CRS Report R46111, <a class="ExternalLink" href="http://www.crs.gov/Reports/R46111"><em><span class="Hyperlink">Medicaid Eligibility: Older Adults and Individuals with Disabilities</span></em></a>. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn9" name="fn9">9</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Generally, at least once a fiscal year, with some exceptions. CBO, "Details About Baseline Projections for Selected Programs," Medicaid, <a class="ExternalLink" href="https://www.cbo.gov/data/baseline-projections-selected-programs#9"><span class="Hyperlink">https://www.cbo.gov/data/baseline-projections-selected-programs#9</span></a>. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn10" name="fn10">10</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The Census Bureau expects to publish five-year health insurance estimates with the 2022-2026 ACS five-year data. Brian Glassman, "Changes to the Health Insurance Question in the 2025 American Community Survey," October 15, 2026, <a class="ExternalLink" href="https://www.census.gov/newsroom/blogs/random-samplings/2026/10/2025-acs-health-insurance-question-changes.html"><span class="Hyperlink">https://www.census.gov/newsroom/blogs/random-samplings/2026/10/2025-acs-health-insurance-question-changes.html</span></a>. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn11" name="fn11">11</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The health insurance question changed starting with the 2025 ACS. The Census Bureau recommends that data users compare 2025 health insurance estimates to previous years with caution. Glassman, "Changes to the Health Insurance Question in the 2025 American Community Survey."</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn12" name="fn12">12</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Kevin C. Heslin, "Health Insurance Coverage Measurement in Two Major Surveys," U.S. Census Bureau, September 4, 2024, <a class="ExternalLink" href="https://www.census.gov/newsroom/blogs/random-samplings/2024/09/health-insurance-coverage-measurement.html"><span class="Hyperlink">https://www.census.gov/newsroom/blogs/random-samplings/2024/09/health-insurance-coverage-measurement.html</span></a>. The health insurance question changed starting with the 2025 ACS. The Census Bureau recommends that data users compare 2025 health insurance estimates to previous years with caution. Glassman, "Changes to the Health Insurance Question in the 2025 American Community Survey."</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn13" name="fn13">13</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Because CPS ASEC's sample size is smaller than ACS's, CPS ASEC is less useful for smaller geographies. See U.S. Census Bureau, "<a class="ExternalLink" href="https://www.census.gov/topics/health/health-insurance/guidance.html"><span class="Hyperlink">Guidance for Health Insurance Data Users</span></a>," <a class="ExternalLink" href="https://www.census.gov/topics/health/health-insurance/guidance.html"><span class="Hyperlink">https://www.census.gov/topics/health/health-insurance/guidance.html</span></a>. Background on methodology is in Lisa N. Bunch and Halelujha Ketema, <a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=18"><em><span class="Hyperlink">Health Insurance Coverage in the United States: 2025</span></em></a>, U.S. Census Bureau, September 15, 2026, <a class="ExternalLink" href="https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=18"><span class="Hyperlink">https://www2.census.gov/library/publications/2026/demo/p60-291.pdf#page=18</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn14" name="fn14">14</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> NCHS also publishes a National Health Interview Survey table on <a class="ExternalLink" href="https://www.cdc.gov/nchs/nhis/health-insurance/Trend-HealthInsurance1968-2024.pdf"><span class="Hyperlink">Long-Term Trends in Health Insurance Coverage</span></a> with Medicaid coverage estimates since 1972 among persons younger than 65. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn15" name="fn15">15</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> More information about KFF as an organization is available at <a class="ExternalLink" href="https://www.kff.org/about-us/"><span class="Hyperlink">https://www.kff.org/about-us/</span></a><span class="Hyperlink"></span>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn16" name="fn16">16</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Rhiannon Euhus and Alice Burns, "Congressional District Interactive Map: Medicaid Enrollment by Eligibility Group," KFF, October 8, 2026, <a class="ExternalLink" href="https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/"><span class="Hyperlink">https://www.kff.org/medicaid/issue-brief/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn17" name="fn17">17</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Tammie Smith, Communications Officer, KFF, email with author, October 16, 2026.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn18" name="fn18">18</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> More information about the Congressional District Health Dashboard is available at <a class="ExternalLink" href="https://www.congressionaldistricthealthdashboard.org/about"><span class="Hyperlink">https://www.congressionaldistricthealthdashboard.org/about</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn19" name="fn19">19</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> More information about CBPP as an organization is available at <a class="ExternalLink" href="https://www.cbpp.org/about"><span class="Hyperlink">https://www.cbpp.org/about</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn20" name="fn20">20</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> More information about SHADAC as an organization is available at <a class="ExternalLink" href="https://www.shadac.org/about-us"><span class="Hyperlink">https://www.shadac.org/about-us</span></a>.</p>
+</td>
+</tr>
+</table>
+</div>
+</div>

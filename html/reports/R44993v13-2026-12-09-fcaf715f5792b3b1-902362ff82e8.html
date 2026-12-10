@@ -1,0 +1,1050 @@
+<head><meta charset="utf-8"/></head>
+    &lt;%@ Control Language="C#" ClassName="CRSgov.UI.Product" %&gt;
+    <script language="C#" runat="server" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+      public string REPORT_HTML_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_HTML_LOCATION"];
+      public string REPORT_PDF_LOCATION = System.Configuration.ConfigurationSettings.AppSettings["REPORT_PDF_LOCATION"];
+    </script><div class="Report" xmlns:ns1="http://schemas.crs.loc.gov/ap/metadata">
+<div class="HeaderLinks">
+<div></div>
+</div>
+<div class="ReportHeader">
+<div class="Title">Child and Dependent Care Tax Benefits: How They Work and Who Receives Them</div>
+<div class="CoverDate">Updated December 9, 2026
+            (R44993)
+          <br/><a href="#Content">Jump to Main Text of Report</a></div>
+
+</div>
+<hr color="#003399"/>
+<div class="TOC">
+<h1>Contents</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li class="TOC1"><a href="#_Toc247712822"><span class="Hyperlink">Introduction</span></a></li>
+<li class="TOC1"><a href="#_Toc247712823"><span class="Hyperlink">Child and Dependent Care Tax Credit</span></a></li>
+<li class="TOC2"><a href="#_Toc247712824"><span class="Hyperlink">Eligibility for the Credit</span></a></li>
+<li class="TOC3"><a href="#_Toc247712825"><span class="Hyperlink">Qualifying Individual</span></a></li>
+<li class="TOC3"><a href="#_Toc247712826"><span class="Hyperlink">Qualifying Expenses</span></a></li>
+<li class="TOC3"><a href="#_Toc247712827"><span class="Hyperlink">Earned Income Test</span></a></li>
+<li class="TOC3"><a href="#_Toc247712828"><span class="Hyperlink">Filing Status</span></a></li>
+<li class="TOC2"><a href="#_Toc247712829"><span class="Hyperlink">Calculating the Credit Amount</span></a></li>
+<li class="TOC3"><a href="#_Toc247712830"><span class="Hyperlink">Limitations Based on Earned Income</span></a></li>
+<li class="TOC1"><a href="#_Toc247712831"><span class="Hyperlink">Exclusion for Employer-Sponsored Child and Dependent Care Benefits</span></a></li>
+<li class="TOC2"><a href="#_Toc247712832"><span class="Hyperlink">Dependent Care FSAs</span></a></li>
+<li class="TOC2"><a href="#_Toc247712833"><span class="Hyperlink">Interaction Between the CDCTC and Exclusion for Employer-Sponsored Child and Dependent Care</span></a></li>
+<li class="TOC1"><a href="#_Toc247712834"><span class="Hyperlink">Data on the CDCTC</span></a></li>
+<li class="TOC2"><a href="#_Toc247712835"><span class="Hyperlink">Income Level of CDCTC Claimants and Average Credit Amount</span></a></li>
+<li class="TOC2"><a href="#_Toc247712836"><span class="Hyperlink">Average Credit Amount over Time</span></a></li>
+<li class="TOC2"><a href="#_Toc247712837"><span class="Hyperlink">Types of Qualifying Individuals Claimed for the Credit</span></a></li>
+<li class="TOC2"><a href="#_Toc247712838"><span class="Hyperlink">Percentage of Taxpayers Who Have Children and Claim the CDCTC</span></a></li>
+<li class="TOC1"><a href="#_Toc247712839"><span class="Hyperlink">Data on the Exclusion of Employer-Sponsored Child and Dependent Care</span></a></li>
+</ul>
+<div class="TableOfGeneric">
+<h1>Figures</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc247712813"><span class="Hyperlink">Figure 1. Child and Dependent Care Credit Rate and Maximum Amount, by Income Level and Filing Status</span></a></li>
+<li><a href="#_Toc247712814"><span class="Hyperlink">Figure 2. Real Aggregate Credit Dollars and Average Credit Amount, 1976-2023</span></a></li>
+<li><a href="#_Toc247712815"><span class="Hyperlink">Figure 3. Percentage of Taxpayers Who Have Children and Claim the CDCTC, 2026</span></a></li>
+</ul>
+</div>
+<div class="TableOfGeneric">
+<h1>Tables</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc247712816"><span class="Hyperlink">Table 1. Typical Expenses That May Qualify for the Child and Dependent Care Credit</span></a></li>
+<li><a href="#_Toc247712817"><span class="Hyperlink">Table 2. Distribution of Taxpayers, Credit Dollars, and Average Credit Amount by Adjusted Gross Income (AGI), 2023</span></a></li>
+<li><a href="#_Toc247712818"><span class="Hyperlink">Table 3. Distribution of Taxpayers and Credit Dollars by Age of Qualifying Individuals Claimed for CDCTC, 2023</span></a></li>
+<li><a href="#_Toc247712819"><span class="Hyperlink">Table 4. Percentage of Civilian Workers with Access to Employer-Sponsored Child and Dependent Care, 2026</span></a></li>
+<li><a href="#_Toc247712820"><span class="Hyperlink">Table A-1. Tests for Qualifying Child and Qualifying Relative</span></a></li>
+</ul>
+</div>
+<div class="TableOfGeneric">
+<h1>Appendixes</h1>
+<ul xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<li><a href="#_Toc247712821"><span class="Hyperlink">Appendix A. Who Is a "Dependent" for Tax Purposes?</span></a></li>
+</ul>
+</div>
+</div><a name="Summary"></a><div class="ReportSummary">
+<p class="SummaryHeading">Summary</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Two tax provisions subsidize the child and dependent care expenses of working parents: the child and dependent care tax credit (CDCTC) and the exclusion for employer-sponsored child and dependent care. </p>
+<p class="Heading2Summary" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The Child and Dependent Care Credit (CDCTC)</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The CDCTC is a nonrefundable tax credit that reduces a taxpayer's federal income tax liability based on child and dependent care expenses incurred by taxpayers who work or are looking for work. The CDCTC is calculated by multiplying the amount of qualifying expenses—a maximum of $3,000 if the taxpayer has one qualifying individual and up to $6,000 if the taxpayer has two or more qualifying individuals—by the appropriate credit rate. The credit rate varies by the taxpayer's adjusted gross income (AGI), with a maximum credit rate of 50% that declines, as AGI increases, to 35% for taxpayers with AGI between $43,000 and $75,000 (see <a class="InternalLink" href="#_Ref49517205"><strong></strong><strong>Figure 1</strong></a>). The rate then further declines for those with AGI over $75,000 ($150,000 if married filing jointly), until reaching 20% for those earning over $103,000 ($206,000 for those married, filing jointly). Even though the credit formula is more generous toward lower-income taxpayers (due to the higher credit rate), many lower-income taxpayers receive little or no credit because the credit is nonrefundable, as illustrated in <a class="InternalLink" href="#_Ref489280982"><strong></strong><strong>Table 2</strong></a>. </p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A taxpayer must meet a variety of eligibility criteria to claim the CDCTC, including incurring qualifying child and dependent care expenses for one or more qualifying individuals and having earned income. </p><ul><li class="ListBulletSummary" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Qualifying expenses</strong> for the CDCTC are generally defined as expenses incurred for the care of a qualifying individual so that a taxpayer (and their spouse, if filing jointly) can work or look for work.</li>
+<li class="ListBulletSummary" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>A qualifying individual</strong> for the CDCTC is either (1) the taxpayer's dependent child under 13 years of age for the entire year or (2) the taxpayer's spouse or dependent who is incapable of caring for themselves.</li>
+<li class="ListBulletSummary" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Earned income: </strong>A taxpayer must have earned income to claim the credit. For married couples, both spouses must have earnings unless one is a student or incapable of self-care.</li></ul><p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">CDCTC data indicate several key aspects of this tax benefit. First, middle- and upper-middle-income taxpayers claim the majority of tax credit dollars. Second, at most income levels, the average credit amount is roughly $600. Lower-income taxpayers receive less than the average amount. Third, the credit is used almost exclusively for the care of children under 13 years old (as opposed to older dependents). About 13% of taxpayers with children claim the CDCTC. This participation rate is significantly lower for lower-income taxpayers.</p>
+<p class="Heading2Summary" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Exclusion for Employer-Sponsored Child and Dependent Care/Dependent Care Flexible Spending Arrangements</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In addition to the CDCTC, taxpayers can exclude from their income up to $7,500 of employer-sponsored child and dependent care benefits. Many taxpayers receive the exclusion in the form of a dependent care flexible spending arrangement. Eligibility rules and definitions of the exclusion are virtually identical to those of the credit. However, one major difference between the exclusion and the CDCTC is that the $7,500 maximum for the exclusion applies irrespective of the number of qualifying individuals. Taxpayers can claim both the exclusion and the tax credit but not for the same out-of-pocket child and dependent care expenses. In addition, for every dollar of employer-sponsored child and dependent care excluded from income, the taxpayer must reduce the maximum amount of qualifying expenses claimed for the CDCTC.</p>
+<p class="BodySummaryText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Data from the Bureau of Labor Statistics indicate that about 46% of employees have access to a child and dependent care flexible spending account, while 14% have access to other types of employer-sponsored child care. Overall, these data indicate that these benefits are more widely available to higher-compensated employees at larger establishments. Data from the Internal Revenue Service based on W-2 information returns, however, suggest that actual use of these benefits is relatively low. The most recent data available indicate that about 1.6 million taxpayers received tax-free employer-sponsored dependent care benefits in 2018. In comparison, during the same year, there were about 154 million returns filed, and 6.5 million included the CDCTC.</p>
+<hr color="#003399"/>
+</div><a name="Content"></a><div class="ContentTitle"></div>
+<div class="ReportContent">
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Introduction</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">There are two tax provisions that subsidize the child and dependent care expenses of working parents: the child and dependent care tax credit (CDCTC) and the exclusion for employer-sponsored child and dependent care.<sup><a class="FootnoteLink" href="#fn1" name="ifn1" title="The two tax provisions discussed in this report are available to qualifying families. There is another tax benefit for child care available to employers under Internal Revenue Code (IRC) §45F, which is beyond the scope of this report. For more on the 45F credit, see CRS In Focus IF12379, The 45F Tax Credit for Employer-Provided Child Care , by Brendan McDermott .">1</a></sup> This report provides a general overview of these two tax benefits, focusing on eligibility requirements and benefit calculation. The report also includes summary data on these benefits that highlight several characteristics of claimants. </p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266445"></a><a name="_Toc489266516"></a><a name="_Toc489285352"></a><a name="_Toc489347934"></a><a name="_Toc489969139"></a><a name="_Toc489969184"></a><a name="_Toc493152906"></a><a name="_Toc493152999"></a><a name="_Toc493776979"></a><a name="_Toc494985596"></a><a name="_Toc496797316"></a><a name="_Toc496869167"></a><a name="_Toc507402876"></a><a name="_Toc507517033"></a><a name="_Toc507688094"></a><a name="_Toc508026690"></a><a name="_Toc508027286"></a><a name="_Toc508027520"></a><a name="_Toc525117831"></a><a name="_Toc525118435"></a><a name="_Toc53050938"></a><a name="_Toc53056473"></a><a name="_Toc54962365"></a><a name="_Toc56500515"></a><a name="_Toc58239225"></a><a name="_Toc58239925"></a><a name="_Toc58240101"></a><a name="_Toc58420372"></a><a name="_Toc63091621"></a><a name="_Toc63179130"></a><a name="_Toc63179344"></a><a name="_Toc63179660"></a><a name="_Toc63179936"></a><a name="_Toc71550096"></a><a name="_Toc243646853"></a><a name="_Toc247533654"></a><a name="_Toc247533876"></a><a name="_Toc247534163"></a><a name="_Toc247551606"></a><a name="_Toc247552172"></a><a name="_Toc247620015"></a><a name="_Toc247710362"></a><a name="_Toc247712823"></a>Child and Dependent Care Tax Credit</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The CDCTC (sometimes referred to as the child care credit) is a nonrefundable tax credit that reduces a taxpayer's federal income tax liability based on child and dependent care expenses incurred so the taxpayer can work or look for work.<sup><a class="FootnoteLink" href="#fn2" name="ifn2" title="IRC §21.">2</a></sup> Since the credit is nonrefundable, the amount of the credit cannot exceed a taxpayer's federal income tax liability. Taxpayers with little or no federal income tax liability—including many low-income taxpayers—generally receive little if any benefit from nonrefundable credits like the CDCTC.</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266446"></a><a name="_Toc489266517"></a><a name="_Toc489285353"></a><a name="_Toc489347935"></a><a name="_Toc489969140"></a><a name="_Toc489969185"></a><a name="_Toc493152907"></a><a name="_Toc493153000"></a><a name="_Toc493776980"></a><a name="_Toc494985597"></a><a name="_Toc496797317"></a><a name="_Toc496869168"></a><a name="_Toc507402877"></a><a name="_Toc507517035"></a><a name="_Toc507688096"></a><a name="_Toc508026692"></a><a name="_Toc508027288"></a><a name="_Toc508027522"></a><a name="_Toc525117833"></a><a name="_Toc525118437"></a><a name="_Toc53050939"></a><a name="_Toc53056474"></a><a name="_Toc54962366"></a><a name="_Toc56500516"></a><a name="_Toc58239226"></a><a name="_Toc58239926"></a><a name="_Toc58240102"></a><a name="_Toc58420373"></a><a name="_Toc63091622"></a><a name="_Toc63179131"></a><a name="_Toc63179345"></a><a name="_Toc63179661"></a><a name="_Toc63179937"></a><a name="_Toc71550097"></a><a name="_Toc243646854"></a><a name="_Toc247533655"></a><a name="_Toc247533877"></a><a name="_Toc247534164"></a><a name="_Toc247551607"></a><a name="_Toc247552173"></a><a name="_Toc247620016"></a><a name="_Toc247710363"></a><a name="_Toc247712824"></a>Eligibility for the Credit</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">To claim the child and dependent care credit, a taxpayer must meet a variety of eligibility criteria. The taxpayer must have qualifying expenses for a qualifying individual, have earned income, and file taxes with an allowable filing status. These terms are defined briefly below.</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Qualifying individual:</strong> A qualifying individual for the CDCTC is either (1) the taxpayer's dependent child under 13 years of age or (2) the taxpayer's spouse or dependent who is incapable of caring for themself.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Qualifying expenses:</strong> Qualifying expenses are generally defined as expenses incurred for the care of a qualifying individual so that a taxpayer (and their spouse, if filing jointly) can work or look for work. Payments made to a relative for child and dependent care may be eligible for the credit, unless the relative is the taxpayer's dependent, child under 19 years old, spouse, or the parent of a qualifying child. Taxpayers claiming the CDCTC generally must provide the name, address, and taxpayer identification number of any person or organization that provides care for a qualifying individual.<strong> </strong></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Earned income: </strong>A taxpayer must have earned income to claim the credit. The amount of qualifying expenses claimed for the credit cannot be greater than the taxpayer's earned income for the year (or the earned income of the lower-earning spouse in the case of married taxpayers). For married couples filing jointly, both spouses must have earnings unless one is either a student or incapable of self-care. </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Taxes filed with an allowable filing status:</strong> Taxpayers are generally ineligible for the CDCTC if they file their taxes as "married filing separately."</li></ul><p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489969144"></a><a name="_Toc489969187"></a><a name="_Toc493152909"></a><a name="_Toc493153002"></a><a name="_Toc493776982"></a><a name="_Toc494985599"></a><a name="_Toc496797319"></a><a name="_Toc496869170"></a><a name="_Toc507402879"></a><a name="_Toc507517037"></a><a name="_Toc507688098"></a><a name="_Toc508026694"></a><a name="_Toc508027290"></a><a name="_Toc508027524"></a><a name="_Toc525117835"></a><a name="_Toc525118439"></a><a name="_Toc53050941"></a><a name="_Toc53056476"></a><a name="_Toc54962367"></a><a name="_Toc56500517"></a><a name="_Toc58239227"></a><a name="_Toc58239927"></a><a name="_Toc58240103"></a><a name="_Toc58420374"></a><a name="_Toc63091623"></a><a name="_Toc63179132"></a><a name="_Toc63179346"></a><a name="_Toc63179662"></a><a name="_Toc63179938"></a><a name="_Toc71550098"></a><a name="_Toc243646855"></a><a name="_Toc247533656"></a><a name="_Toc247533878"></a><a name="_Toc247534165"></a><a name="_Toc247551608"></a><a name="_Toc247552174"></a><a name="_Toc247620017"></a><a name="_Toc247710364"></a><a name="_Toc247712825"></a>Qualifying Individual</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For the purposes of the child and dependent care credit, a qualifying individual is a</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Young child:</strong> The taxpayer's dependent child under 13 years of age.<sup><a class="FootnoteLink" href="#fn3" name="ifn3" title="T he dependent child must be the taxpayer's &quot;qualifying child&quot; for purposes of claiming the personal exemption with the additional requirement that the child be 12 years or younger when the qualifying expenses were paid or incurred. For more information on what a &quot;qualifying child&quot; is for the personal exemption, see Appendix A . Although the personal exemption was effectively suspended from 2018 through 2025, the definition of a &quot;qualifying child&quot; for the personal exemption is still...">3</a></sup> </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Spouse incapable of caring for themselves:</strong> The taxpayer's spouse who is physically or mentally incapable of self-care and has lived with the taxpayer for more than half the year. Incapable of self-care means that the individual cannot care for their own hygiene or nutritional needs or requires full-time attention for their own safety or the safety of others.<sup><a class="FootnoteLink" href="#fn4" name="ifn4" title="26 C.F.R. §1.21-1(b)(4).">4</a></sup></li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Other dependents incapable of caring for themselves: </strong>An individual who is physically or mentally incapable of self-care (as defined above), lived with the taxpayer for more than half of the year, and is generally the taxpayer's dependent.<sup><a class="FootnoteLink" href="#fn5" name="ifn5" title="Technically, the individual must be either (a) t he taxpayer's dependent or (b) a n individual who the taxpayer could have claimed as a dependent ex cept that (1) the individual has gross income that equals or exceeds the personal exemption amount (which is $5,300 for these purposes in 2026, although actual personal exemptions are permanently repealed), or (2) the individual files a joint return, or (3) t he individual (or their spouse, if filing jointly) could be claimed as a dep...">5</a></sup> Examples of individuals who may fall into this category include adult children who cannot care for themselves and elderly relatives who live with the taxpayer.</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The taxpayer must provide the taxpayer identification number—either a Social Security number (SSN), individual taxpayer identification number (ITIN), or adoption taxpayer identification number (ATIN)—of each qualifying individual for whom they claim the CDCTC. Failure to do so can result in the denial of the credit.</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266447"></a><a name="_Toc489266518"></a><a name="_Toc489285354"></a><a name="_Toc489347936"></a><a name="_Ref489876183"></a><a name="_Toc489969141"></a><a name="_Toc489969186"></a><a name="_Toc493152908"></a><a name="_Toc493153001"></a><a name="_Toc493776981"></a><a name="_Toc494985598"></a><a name="_Toc496797318"></a><a name="_Toc496869169"></a><a name="_Toc507402878"></a><a name="_Toc507517036"></a><a name="_Toc507688097"></a><a name="_Toc508026693"></a><a name="_Toc508027289"></a><a name="_Toc508027523"></a><a name="_Toc525117834"></a><a name="_Toc525118438"></a><a name="_Toc53050940"></a><a name="_Toc53056475"></a><a name="_Toc54962368"></a><a name="_Toc56500518"></a><a name="_Toc58239228"></a><a name="_Toc58239928"></a><a name="_Toc58240104"></a><a name="_Toc58420375"></a><a name="_Toc63091624"></a><a name="_Toc63179133"></a><a name="_Toc63179347"></a><a name="_Toc63179663"></a><a name="_Toc63179939"></a><a name="_Toc71550099"></a><a name="_Toc243646856"></a><a name="_Toc247533657"></a><a name="_Toc247533879"></a><a name="_Toc247534166"></a><a name="_Toc247551609"></a><a name="_Toc247552175"></a><a name="_Toc247620018"></a><a name="_Toc247710365"></a><a name="_Toc247712826"></a>Qualifying Expenses</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Qualifying expenses for the credit are generally defined as expenses for the care of a qualifying individual so that a taxpayer (and their spouse, if filing jointly) can work or look for work.<sup><a class="FootnoteLink" href="#fn6" name="ifn6" title="For the purposes of the credit, this includes full-time work, part-time work, and self-employment.">6</a></sup> An expense is not considered work-related merely because a taxpayer paid or incurred the expense while working or looking for work. The <em>purpose </em>of the expense must be to enable the taxpayer to work or look for work. Whether an expense has such a purpose is dependent on the facts and circumstances of each particular case. Qualifying expenses may include costs for a qualifying individual's care provided in or outside the taxpayer's home, as detailed below and in <a class="InternalLink" href="#_Ref489874510"><strong></strong><strong>Table 1</strong></a>. </p>
+<p class="Heading4" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In-Home Care Expenses </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In-home care expenses include costs of care provided in the taxpayer's home such as the cost of a nanny to look after a child or a housekeeper to look after an elderly parent. The payroll taxes associated with these services, as well as meals and lodging provided to the caregiver as part of their employment, may be qualifying expenses. For household services that are in part for the care of qualifying individuals and in part for other purposes, generally only the portion for the care of a qualifying individual can be used in determining the credit.<sup><a class="FootnoteLink" href="#fn7" name="ifn7" title="Treasury regulations provide that a taxpayer does not need to allocate expenses between care for a qualifying individual and other purposes if , for example, other goods and services are provided incidental to and inseparably a s part of the care (e.g., meals and snacks provided at day care) or if the expense for the other purpose is small. 26 C.F.R. § 1.21(d) .">7</a></sup></p>
+<p class="Heading4" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Out-of-Home Care Expenses</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Several types of care provided outside the taxpayer's home may be considered qualifying expenses for the purposes of the credit. To qualify, the care must be provided to the taxpayer's dependent child under age 13 or another qualifying person who regularly spends at least eight hours each day in the taxpayer's home (in other words, a nonchild dependent must generally live with the taxpayer even if that dependent spends the day at a care facility). This means, for example, that care provided at a live-in nursing home for a taxpayer's parent or spouse is not a qualifying expense. Common types of qualifying out-of-home care expenses include the following:</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Dependent care center:</strong> Care provided at a "dependent care center" can be considered a qualifying expense only if the center complies with all state and local regulations. A dependent care center is defined as a facility that provides care for more than six people (other than those who may reside at the facility) and receives a payment or grant for providing care services. </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Prekindergarten (Pre-K) education/before- and after-school care:</strong> Expenses for education below the kindergarten level (e.g., nursery school or preschool) may be qualifying expenses for the credit. Treasury regulations provide that expenses for education at the kindergarten level or higher do not qualify for the credit, and neither do summer school nor tutoring expenses.<sup><a class="FootnoteLink" href="#fn8" name="ifn8" title="26 C.F.R. §1.21(d)(5), (7).">8</a></sup> However, before- or after-school care of a child in kindergarten or higher grades may be a qualifying expense. </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Day camp: </strong>Day camp may be a qualifying expense. However, overnight camp is not a qualifying expense. </li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Transportation: </strong>Transportation by a care provider (i.e., not the taxpayer) to take a qualifying individual to or from a place where care is provided may be a qualifying expense. For example, the cost of a nanny driving a child to a day care center may be considered a qualifying expense.<sup><a class="FootnoteLink" href="#fn9" name="ifn9" title="According to the Internal Revenue Service, the cost of transportation for a care provider to the taxpayer's home is not a qualifying expense because the expense is n ot for the care of a qualifying person . See Internal Revenue Service, Publication 503 : Child and Dependent Care Expenses , November 18, 20 2 5 , p. 7 , https://www.irs.gov/pub/irs-pdf/p503.pdf .">9</a></sup> </li></ul><div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref489874510"></a><a name="_Toc489266440"></a><a name="_Toc489266511"></a><a name="_Toc489285345"></a><a name="_Toc489347927"></a><a name="_Toc489969131"></a><a name="_Toc489969176"></a><a name="_Toc493152898"></a><a name="_Toc493152991"></a><a name="_Toc493776971"></a><a name="_Toc494985588"></a><a name="_Toc496797308"></a><a name="_Toc496869159"></a><a name="_Toc507402868"></a><a name="_Toc507517025"></a><a name="_Toc507688086"></a><a name="_Toc508026682"></a><a name="_Toc508027278"></a><a name="_Toc508027512"></a><a name="_Toc525117823"></a><a name="_Toc525118427"></a><a name="_Toc53050930"></a><a name="_Toc53056465"></a><a name="_Toc54962355"></a><a name="_Toc56500505"></a><a name="_Toc58239215"></a><a name="_Toc58239915"></a><a name="_Toc58240091"></a><a name="_Toc58420362"></a><a name="_Toc63091611"></a><a name="_Toc63179120"></a><a name="_Toc63179334"></a><a name="_Toc63179650"></a><a name="_Toc63179926"></a><a name="_Toc71550086"></a><a name="_Toc243646846"></a><a name="_Toc247533647"></a><a name="_Toc247533869"></a><a name="_Toc247534156"></a><a name="_Toc247551599"></a><a name="_Toc247552165"></a><a name="_Toc247620008"></a><a name="_Toc247710355"></a><a name="_Toc247712816"></a>Table 1. Typical Expenses That May Qualify for the Child and Dependent Care Credit</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:53.69618304pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Type of Care</p>
+</td>
+<td style="width:84.77941248pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Child</p>
+</td>
+<td style="width:53.197931520000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Other Dependent </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:53.69618304pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">In-home care</p>
+</td>
+<td style="width:84.77941248pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"><ul><li class="ListBulletTableText">Nannies/housekeepers</li>
+<li class="ListBulletTableText">Au pairs </li></ul></td>
+<td style="width:53.197931520000004pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"><ul><li class="ListBulletTableText">Nannies/housekeepers</li>
+<li class="ListBulletTableText">Home health aid</li>
+<li class="ListBulletTableText">"Visiting angels"</li></ul></td>
+</tr>
+<tr style="">
+<td style="width:53.69618304pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Outside-the-home care</p>
+</td>
+<td style="width:84.77941248pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"><ul><li class="ListBulletTableText">Child care</li>
+<li class="ListBulletTableText">Nursery school</li>
+<li class="ListBulletTableText">Preschool</li>
+<li class="ListBulletTableText">Before- or after-school care for a child in kindergarten or higher grade</li>
+<li class="ListBulletTableText">Day camp (overnight camp is NOT a qualifying expense)</li></ul></td>
+<td style="width:53.197931520000004pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"><ul><li class="ListBulletTableText">Adult day care</li></ul></td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source: </strong><a name="_Toc489266448"></a><a name="_Toc489266519"></a><a name="_Toc489285355"></a><a name="_Toc489347937"></a><a name="_Ref489359091"></a>CRS, based on information in 26 C.F.R. §1.21.</p>
+<p class="TableSource"><strong>Note:</strong> The expense must meet all other criteria, including being paid or incurred so that the taxpayer can work or look for work. Whether an expense qualifies for the credit will depend on the facts and circumstances of each particular case.</p>
+</div>
+</div>
+<p class="Heading4" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266452"></a><a name="_Toc489347940"></a><a name="_Toc489969142"></a>Rules Regarding Payments Made to Relatives Who Provide Care</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Payments made to a relative for child and dependent care are generally eligible for the credit. However, payments made to the following types of relatives <em>would not be eligible</em> for the CDCTC. </p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Taxpayer's dependent:</strong> The relative is the taxpayer's dependent.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Child under 19 years old:</strong> The relative is the taxpayer's child and under 19 years old (irrespective of whether they are the taxpayer's dependent).</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Spouse:</strong> The relative is the taxpayer's spouse at any time during the year.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Parent of a qualifying child: </strong>The relative is the parent of the qualifying child for whom the expenses are incurred.<sup><a class="FootnoteLink" href="#fn10" name="ifn10" title="In this case, the qualifying child is defined specifically as the taxpayer's dependent child under the age of 13.">10</a></sup> </li></ul><p class="Heading4" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266453"></a><a name="_Toc489347941"></a><a name="_Toc489969143"></a>Care Provider Identification (ID) Test</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Taxpayers claiming the CDCTC generally must provide the name, address, and taxpayer identification number of any individual or entity that provides care for a qualifying individual, or the Internal Revenue Service (IRS) may deny the taxpayer's claim for the credit. Taxpayer identification numbers for individuals are either SSNs or ITINs. Entities' taxpayer identification numbers are generally employer identification numbers (EINs). Taxpayers are only required to provide the name and address (i.e., not the ITIN) of a care provider that is a tax-exempt 501(c)(3) organization. If a care provider refuses to provide information (e.g., an individual does not wish to provide the taxpayer with their SSN), the taxpayer can generally still claim the credit if they exercise due diligence in attempting to obtain the information and keep a record of their attempt to secure this information. </p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266450"></a><a name="_Toc489347938"></a><a name="_Toc489969145"></a><a name="_Toc489969188"></a><a name="_Toc493152910"></a><a name="_Toc493153003"></a><a name="_Toc493776983"></a><a name="_Toc494985600"></a><a name="_Toc496797320"></a><a name="_Toc496869171"></a><a name="_Toc507402880"></a><a name="_Toc507517038"></a><a name="_Toc507688099"></a><a name="_Toc508026695"></a><a name="_Toc508027291"></a><a name="_Toc508027525"></a><a name="_Toc525117836"></a><a name="_Toc525118440"></a><a name="_Toc53050942"></a><a name="_Toc53056477"></a><a name="_Toc54962369"></a><a name="_Toc56500519"></a><a name="_Toc58239229"></a><a name="_Toc58239929"></a><a name="_Toc58240105"></a><a name="_Toc58420376"></a><a name="_Toc63091625"></a><a name="_Toc63179134"></a><a name="_Toc63179348"></a><a name="_Toc63179664"></a><a name="_Toc63179940"></a><a name="_Toc71550100"></a><a name="_Toc243646857"></a><a name="_Toc247533658"></a><a name="_Toc247533880"></a><a name="_Toc247534167"></a><a name="_Toc247551610"></a><a name="_Toc247552176"></a><a name="_Toc247620019"></a><a name="_Toc247710366"></a><a name="_Toc247712827"></a>Earned Income Test</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">To claim the credit, a taxpayer (and if married, their spouse) must have earned income during the year. For taxpayers who do not work as a result of the taxpayer (or if married, their spouse) being incapable of self-care or a full-time student, special rules apply in calculating their annual earned income (see "<a class="InternalLink" href="#_Ref494985535">Deemed Income in Cases Where a Spouse Is Incapable of Self-Care or Is a Full-Time Student</a>").</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Earned income includes wages, salaries, tips, other taxable employee compensation, and net earnings from self-employment. In general only earned income that is taxable (i.e., wages, salaries, and tip income) is considered for this test. Hence nontaxable compensation like foreign earned income and Medicaid waiver payments does not count as earned income. However, taxpayers can elect to include nontaxable combat pay as earned income when claiming the credit.</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266451"></a><a name="_Toc489347939"></a><a name="_Toc489969146"></a><a name="_Toc489969189"></a><a name="_Toc493152911"></a><a name="_Toc493153004"></a><a name="_Toc493776984"></a><a name="_Toc494985601"></a><a name="_Toc496797321"></a><a name="_Toc496869172"></a><a name="_Toc507402881"></a><a name="_Toc507517039"></a><a name="_Toc507688100"></a><a name="_Toc508026696"></a><a name="_Toc508027292"></a><a name="_Toc508027526"></a><a name="_Toc525117837"></a><a name="_Toc525118441"></a><a name="_Toc53050943"></a><a name="_Toc53056478"></a><a name="_Toc54962370"></a><a name="_Toc56500520"></a><a name="_Toc58239230"></a><a name="_Toc58239930"></a><a name="_Toc58240106"></a><a name="_Toc58420377"></a><a name="_Toc63091626"></a><a name="_Toc63179135"></a><a name="_Toc63179349"></a><a name="_Toc63179665"></a><a name="_Toc63179941"></a><a name="_Toc71550101"></a><a name="_Toc243646858"></a><a name="_Toc247533659"></a><a name="_Toc247533881"></a><a name="_Toc247534168"></a><a name="_Toc247551611"></a><a name="_Toc247552177"></a><a name="_Toc247620020"></a><a name="_Toc247710367"></a><a name="_Toc247712828"></a>Filing Status</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Generally, taxpayers who file their federal income taxes as single, head of household, or married filing jointly are eligible to claim the credit,<sup><a class="FootnoteLink" href="#fn11" name="ifn11" title="A qualifying widow(er) with a dependent child is also an eligible filing status to claim the credit.">11</a></sup> while those who file using the status "married filing separately" are ineligible for the credit. However, in certain cases taxpayers who use the filing status "married filing separately" may be eligible for the credit if they live apart from their spouse for more than half the year and care for a qualifying individual.<sup><a class="FootnoteLink" href="#fn12" name="ifn12" title="Specifically, a married individual living apart from their spouse may be eligible for the credit if they fulfill the following requirements: (1) file a separate return from their spouse; (2) have a qualifying individual (for the purposes of the credit) who lives with them for more than half the year in their home; (3) pay more than half the cost of maintaining their home for the year; (4) and their spouse does not live with them in their home for the last six months of the year.">12</a></sup> (Spouses who are legally separated are generally not considered married for tax purposes.) </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266454"></a><a name="_Toc489266521"></a><a name="_Toc489285357"></a><a name="_Toc489347942"></a><a name="_Toc489969147"></a><a name="_Toc489969190"></a><a name="_Toc493152912"></a><a name="_Toc493153005"></a><a name="_Toc493776985"></a><a name="_Toc494985602"></a><a name="_Toc496797322"></a><a name="_Toc496869173"></a><a name="_Toc507402882"></a><a name="_Toc507517040"></a><a name="_Toc507688101"></a><a name="_Toc508026697"></a><a name="_Toc508027293"></a><a name="_Toc508027527"></a><a name="_Toc525117838"></a><a name="_Toc525118442"></a><a name="_Toc53050944"></a><a name="_Toc53056479"></a><a name="_Toc54962371"></a><a name="_Toc56500521"></a><a name="_Toc58239231"></a><a name="_Toc58239931"></a><a name="_Toc58240107"></a><a name="_Toc58420378"></a><a name="_Toc63091627"></a><a name="_Toc63179136"></a><a name="_Toc63179350"></a><a name="_Toc63179666"></a><a name="_Toc63179942"></a><a name="_Toc71550102"></a><a name="_Toc243646859"></a><a name="_Toc247533660"></a><a name="_Toc247533882"></a><a name="_Toc247534169"></a><a name="_Toc247551612"></a><a name="_Toc247552178"></a><a name="_Toc247620021"></a><a name="_Toc247710368"></a><a name="_Toc247712829"></a>Calculating the Credit Amount</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The amount of the CDCTC is calculated by multiplying the amount of qualifying expenses, after applying the dollar limits and earned income limits (discussed below), by the appropriate credit rate. Since the credit is nonrefundable, the actual amount of the credit claimed cannot exceed the taxpayer's income tax liability. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The credit rate used to calculate the credit is based on the taxpayer's adjusted gross income (AGI).<sup><a class="FootnoteLink" href="#fn13" name="ifn13" title="Adjusted gross income (AGI) , as defined in IRC §62 . For more information, see CRS Report RL30110, Federal Individual Income Tax Terms: An Explanation , by Mark P. Keightley .">13</a></sup> The credit rate is set at a maximum of 50% for taxpayers with AGI under $15,000. The credit rate then declines by one percentage point for each $2,000 (or fraction thereof) above $15,000 of AGI, until the credit rate reaches 35% for taxpayers with AGI between $43,000 and $75,000. The credit rate then declines further by one percentage point for each $2,000 (or fraction thereof) a household earns above $75,000, or for each $4,000 a household of married joint filers earns above $150,000, until reaching 20%. Unmarried filers earning over $103,000, or $206,000 for those married and filing jointly, all receive this 20% rate. </p>
+<div class="TableBox" style="margin-left:9pt;margin-right:9pt;" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table class="ReportTable" style="width:432pt;border-top:1pt;border-left:0;border-bottom:1pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:431pt;" valign="top">
+<p class="ShadedBoxHeading" style="">How Did the One Big Beautiful Bill Act Change the CDCTC? </p>
+<p class="TableText" style=""><a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a>, the FY2025 reconciliation law, popularly known as the One Big Beautiful Bill Act, or OBBBA, increased the credit rate for the CDCTC at most income levels. </p>
+<p class="TableText" style="">Prior to enactment of that law, the credit rate started at 35%, then declined by one percentage point for each $2,000 a filer earned over $15,000 until reaching a credit rate of 20% at $43,000. The law increased the maximum credit rate to 50% and had it phase out at the same rate until reaching 35%. It also created the second phaseout of the credit rate, whereby the rate declines from 35% to 20% for unmarried filers earning $75,000-$103,000 or married joint filers earning $150,000-$206,000.</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The maximum amount of expenses that can be multiplied by the credit rate is $3,000 if the taxpayer has one qualifying individual and $6,000 if the taxpayer has two or more qualifying individuals. These amounts are not adjusted annually for inflation, and have not changed since 2001 (when they were last changed by legislation). For taxpayers with two or more qualifying individuals, the maximum expense threshold is per taxpayer irrespective of actual child and dependent care expenses associated with each qualifying individual. Hence, if a taxpayer has two qualifying individuals, and they have incurred no qualifying expenses for one individual and $6,000 for the other, they can claim a credit based on up to $6,000 of qualifying expenses.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Even though the credit formula—due to the higher credit rate—is more generous toward lower-income taxpayers, many lower-income taxpayers receive little or no credit since the credit is nonrefundable, as illustrated in <a class="InternalLink" href="#_Ref49517205"><strong></strong><strong>Figure 1</strong></a>. Additionally, joint filers earning between $75,000 and $203,000 can claim a larger credit than other filers can, since they can apply a larger credit rate when calculating it. </p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Ref49517205"></a><a name="_Toc53050927"></a><a name="_Toc53056462"></a><a name="_Toc54962352"></a><a name="_Toc56500502"></a><a name="_Toc58239211"></a><a name="_Toc58239911"></a><a name="_Toc58240088"></a><a name="_Toc58420359"></a><a name="_Toc63091607"></a><a name="_Toc63179116"></a><a name="_Toc63179330"></a><a name="_Toc63179646"></a><a name="_Toc63179922"></a><a name="_Toc71550082"></a><a name="_Toc243646842"></a><a name="_Toc247533643"></a><a name="_Toc247533865"></a><a name="_Toc247534152"></a><a name="_Toc247551595"></a><a name="_Toc247552161"></a><a name="_Toc247620005"></a><a name="_Toc247710352"></a><a name="_Toc247712813"></a>Figure 1. Child and Dependent Care Credit Rate and Maximum Amount, by Income Level and Filing Status </p>
+<p class="FigureSubTitle">Married joint filers with two qualifying children and $6,000 of qualifying expenses</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image4.png" class="Figure" src="R44993_files/0.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source: </strong>CRS calculations based on Internal Revenue Code §21.</p>
+<p class="FigureNote"><strong>Notes:</strong> This is a stylized example of filers in 2026. It assumes that the filers claim the standard deduction and no other tax benefits. It also assumes the filers have $6,000 or more of qualifying dependent care expenses. All income is assumed to be from earned income, and earned income is assumed to equal adjusted gross income.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading3" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Ref494985504"></a><a name="_Toc494985603"></a><a name="_Toc496797323"></a><a name="_Toc496869174"></a><a name="_Toc507402883"></a><a name="_Toc507517041"></a><a name="_Toc507688102"></a><a name="_Toc508026698"></a><a name="_Toc508027294"></a><a name="_Toc508027528"></a><a name="_Toc525117839"></a><a name="_Toc525118443"></a><a name="_Toc53050945"></a><a name="_Toc53056480"></a><a name="_Toc54962372"></a><a name="_Toc56500522"></a><a name="_Toc58239232"></a><a name="_Toc58239932"></a><a name="_Toc58240108"></a><a name="_Toc58420379"></a><a name="_Toc63091628"></a><a name="_Toc63179137"></a><a name="_Toc63179351"></a><a name="_Toc63179667"></a><a name="_Toc63179943"></a><a name="_Toc71550103"></a><a name="_Toc243646860"></a><a name="_Toc247533661"></a><a name="_Toc247533883"></a><a name="_Toc247534170"></a><a name="_Toc247551613"></a><a name="_Toc247552179"></a><a name="_Toc247620022"></a><a name="_Toc247710369"></a><a name="_Toc247712830"></a>Limitations Based on Earned Income</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">There are limits on the amount of annual work-related expenses that can be used to calculate the credit, in addition to the maximum dollar amount of qualifying expenses limit that was previously discussed. Specifically, qualifying expenses used to claim the credit cannot be more than the greater of</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">the taxpayer's earned income for the year (for unmarried taxpayers) or</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">the lower-earning spouse's earned income for the year (for married taxpayers). </li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For example, if an unmarried taxpayer had two qualifying individuals and $6,000 of qualifying expenses but $4,000 of earned income, the maximum amount of expenses that could be applied toward the credit would be $4,000. Among married taxpayers, both spouses may need to calculate their earned income for the year to determine which spouse is the lower earner. If a two-earner married couple had two qualifying individuals and $6,000 of qualifying expenses, and one earner had $4,000 of income while the other had $2,000, the maximum amount of expenses that could be applied toward the credit would be $2,000.</p>
+<p class="Heading4" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Ref494985535"></a>Deemed Income in Cases Where a Spouse Is Incapable of Self-Care or Is a Full-Time Student</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In general, if an individual does not have earnings for each month of a calendar year, they calculate their total earned income for the year by summing up their earnings for those months in which they do have earned income.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Among married taxpayers, if one spouse does not have earnings for each month of a calendar year<em> </em>because they are incapable of self-care or are a full-time student, the married taxpayer calculates the nonworking spouse's earned income differently (i.e., it will not equal $0 in nonearning months).<sup><a class="FootnoteLink" href="#fn14" name="ifn14" title="Married taxpayers must file jointly in order to claim the credit.">14</a></sup> For months in which the spouse <em>does not have earnings</em> and is also incapable of self-care or a full-time student, their earned income for that month equals a "deemed" amount. Specifically, the spouse's earned income is "deemed" to be $250 per month if the couple has one qualifying individual or $500 per month if they have two or more qualifying individuals.<sup><a class="FootnoteLink" href="#fn15" name="ifn15" title="For example, if an unmarried taxpayer earned $500 for three months of the year, and did not work the remaining nine months of the year because they were a full-time student and they had one qualifying individual, their earned income for the purposes of the earned income limitation would be $1,500 ($500 x three months) plus $2,250 ($250 x nine months) which equals $3,750. Since this is more than the statutory maximum of $3,000 per one qualifying individual, the maximum amount of $3,000 is appli...">15</a></sup> Hence, if the lower-earning spouse of a two-earner couple is either a full-time student or not able to care for themselves <em>for the entire year</em>, the married couple may be eligible (depending on their actual expenses) to apply the maximum amount of expenses when calculating the credit. Specifically, $250 and $500 multiplied by 12 months will result in an annual amount of earned income of $3,000 if the married taxpayer has one qualifying individual or $6,000 if the married taxpayer has two or more qualifying individuals—the statutory maximum amount of qualifying expenses for the credit. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Importantly, only one spouse in any given month can be deemed to have earned income due to being incapable of self-care or being a full-time student. This implies that if <em>both </em>spouses are incapable of self-care or full-time students simultaneously for <em>every </em>month in a year, the couple will ultimately be ineligible for the credit. In this scenario, only one spouse would be considered as having earned income, and hence the couple would be ineligible for the credit. </p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489285364"></a><a name="_Toc489347949"></a><a name="_Toc489969154"></a><a name="_Toc489969197"></a><a name="_Toc493152914"></a><a name="_Toc493153007"></a><a name="_Toc493776987"></a><a name="_Toc494985604"></a><a name="_Toc496797324"></a><a name="_Toc496869175"></a><a name="_Toc507402884"></a><a name="_Toc507517042"></a><a name="_Toc507688103"></a><a name="_Toc508026699"></a><a name="_Toc508027295"></a><a name="_Toc508027529"></a><a name="_Toc525117840"></a><a name="_Toc525118444"></a><a name="_Toc53050946"></a><a name="_Toc53056481"></a><a name="_Toc54962373"></a><a name="_Toc56500523"></a><a name="_Toc58239233"></a><a name="_Toc58239933"></a><a name="_Toc58240109"></a><a name="_Toc58420380"></a><a name="_Toc63091629"></a><a name="_Toc63179138"></a><a name="_Toc63179352"></a><a name="_Toc63179668"></a><a name="_Toc63179944"></a><a name="_Toc71550104"></a><a name="_Toc243646861"></a><a name="_Toc247533662"></a><a name="_Toc247533884"></a><a name="_Toc247534171"></a><a name="_Toc247551614"></a><a name="_Toc247552180"></a><a name="_Toc247620023"></a><a name="_Toc247710370"></a><a name="_Toc247712831"></a>Exclusion for Employer-Sponsored Child and Dependent Care Benefits</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">In addition to the CDCTC, workers can exclude from their wages up to $7,500 of employer-sponsored child and dependent care benefits.<sup><a class="FootnoteLink" href="#fn16" name="ifn16" title="IRC §129. The maximum is halved, to $3,750, for those married, filing separately. Among other criteria, employer-sponsored child and dependent care must be provided under a written plan which meets certain conditions.">16</a></sup> Since the value of these benefits is excluded from wages, it is not subject to income or payroll taxes. As a result of the exclusion, workers owe less in income and payroll taxes. For example, a worker subject to a 22% income tax rate (and 7.65% payroll tax rate) who has $1,000 of employer-sponsored dependent care expenses would save $296.50 in federal taxes from the exclusion compared to paying out of pocket (i.e., with after-tax dollars).<sup><a class="FootnoteLink" href="#fn17" name="ifn17" title="This total incl udes $220 in federal income taxes and $76.50 in Social Security and Medicare payroll taxes.">17</a></sup></p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The exclusion of employer-sponsored care uses similar definitions and eligibility rules as the CDCTC. However, one key difference is that when a worker uses the exclusion, the $7,500 maximum applies irrespective of the number of qualifying individuals. For example, a family with one qualifying child and a family with two qualifying children could both use the exclusion to set aside up to $7,500 on a pretax basis for child care. With the child and dependent care credit, there are separate limits based on the number of qualifying individuals ($3,000 for one qualifying individual, $6,000 for two or more qualifying individuals).<sup><a class="FootnoteLink" href="#fn18" name="ifn18" title="IRC §21(c).">18</a></sup> In addition, married taxpayers who file their returns as married filing separately are eligible to benefit from this exclusion, whereas these married separate filers are ineligible for the CDCTC.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Employer-sponsored child and dependent care benefits can be provided in various forms, including</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">direct payments by an employer to a child care or adult day care provider,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">on-site child or dependent care offered by an employer,</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">employer reimbursement of employee child care costs, and</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">flexible spending arrangements (FSAs) that allow employees to set aside a portion of their salary on a pretax basis (i.e., under a "cafeteria plan") to be used for qualifying child and dependent care expenses.</li></ul><p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><span class="BodyTextChar">Survey data from the Bureau of Labor Statistics </span><span class="BodyTextChar">(BLS) </span><span class="BodyTextChar">suggest that dependent care FSAs are more frequently offered to workers than are other forms of employer-sponsored dependent care (comparable IRS data are not available</span>).<sup><a class="FootnoteLink" href="#fn19" name="ifn19" title="Bureau of Labor Statistics , National Compensation Survey: Employee Benefits in the United States , March 2026, Tables 39 and 40. For purposes of this survey, employer-sponsored child care is defined as a workplace program that &quot;provides for either the full or partial cost of caring for an employee's children in a nursery, day care center, or a baby sitter in facilities either on or off the employer's premises.&quot;">19</a></sup></p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc53050947"></a><a name="_Toc53056482"></a><a name="_Toc54962374"></a><a name="_Toc56500524"></a><a name="_Toc58239234"></a><a name="_Toc58239934"></a><a name="_Toc58240110"></a><a name="_Toc58420381"></a><a name="_Toc63091630"></a><a name="_Toc63179139"></a><a name="_Toc63179353"></a><a name="_Toc63179669"></a><a name="_Toc63179945"></a><a name="_Toc71550105"></a><a name="_Toc243646862"></a><a name="_Toc247533663"></a><a name="_Toc247533885"></a><a name="_Toc247534172"></a><a name="_Toc247551615"></a><a name="_Toc247552181"></a><a name="_Toc247620024"></a><a name="_Toc247710371"></a><a name="_Toc247712832"></a>Dependent Care FSAs</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Dependent care FSAs must meet the requirements of <em>both</em> Internal Revenue Code (IRC) Section 129, which governs employer-sponsored dependent care benefits broadly, and IRC Section 125, which governs cafeteria plans. As with most other benefits offered as part of a cafeteria plan, workers typically determine the amount they wish to contribute to a dependent care FSA at the beginning of a <em>plan year</em>. Plan years are usually annual periods during which workers may contribute to and be reimbursed from an FSA. Once a worker has set the amount they wish to contribute to an FSA for a plan year, changes are allowed only in limited circumstances (like the birth of a child or marriage).</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Dependent care FSA contributions are subject to a "use or lose" rule, whereby workers forfeit any unused contributions remaining in their FSA at the end of the plan year. The "use or lose" rule ensures that workers cannot use an FSA to defer compensation (and the taxes paid on that compensation) to a future date, which is generally prohibited under IRC Section 125.<sup><a class="FootnoteLink" href="#fn20" name="ifn20" title='In response to the COVID-19 pandemic, Congress provided additional temporary flexibilities for dependent care FSAs as part of P.L. 116-260 . Specifically, the law allowed employers to permit unused funds in 2020 and 2021 (i.e., FSAs with 2020 and 2021 "plan years") to be carried over to the next year (i.e., unused funds in a 2020 dependent care FSA could be carried over to 2021 and unused funds from 2021 could be carried over to 2022). The law also allowed employers that provided a grace per...'>20</a></sup> </p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266458"></a><a name="_Toc489266525"></a><a name="_Toc489285365"></a><a name="_Toc489347950"></a><a name="_Toc489969156"></a><a name="_Toc489969199"></a><a name="_Toc493152915"></a><a name="_Toc493153008"></a><a name="_Ref493153724"></a><a name="_Toc493776988"></a><a name="_Toc494985605"></a><a name="_Toc496797325"></a><a name="_Toc496869176"></a><a name="_Toc507402885"></a><a name="_Toc507517043"></a><a name="_Toc507688104"></a><a name="_Toc508026700"></a><a name="_Toc508027296"></a><a name="_Toc508027530"></a><a name="_Toc525117841"></a><a name="_Toc525118445"></a><a name="_Toc53050948"></a><a name="_Toc53056483"></a><a name="_Toc54962375"></a><a name="_Toc56500525"></a><a name="_Toc58239235"></a><a name="_Toc58239935"></a><a name="_Toc58240111"></a><a name="_Toc58420382"></a><a name="_Toc63091631"></a><a name="_Toc63179140"></a><a name="_Toc63179354"></a><a name="_Toc63179670"></a><a name="_Toc63179946"></a><a name="_Toc71550106"></a><a name="_Toc243646863"></a><a name="_Toc247533664"></a><a name="_Toc247533886"></a><a name="_Toc247534173"></a><a name="_Toc247551616"></a><a name="_Toc247552182"></a><a name="_Toc247620025"></a><a name="_Toc247710372"></a><a name="_Toc247712833"></a>Interaction Between the CDCTC and Exclusion for Employer-Sponsored Child and Dependent Care</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Taxpayers can claim both the exclusion and the tax credit, but not for the same out-of-pocket child and dependent care expenses. For every pretax (i.e., excluded) dollar of employer-sponsored child and dependent care, the taxpayer must reduce the maximum amount of qualifying expenses for the CDCTC (up to $3,000 for one child, $6,000 for two or more children). For example, if a family had one child, $10,000 in annual child care expenses, and contributed $5,000 annually to a dependent care FSA, the family could not claim the CDCTC.<sup><a class="FootnoteLink" href="#fn21" name="ifn21" title="Employer-sponsored child and dependent care must be provided under a written plan which meets certain conditions. Note that under a cafeteria plan, employees have the choice not to accept the exclusion, and hence could apply additional child and dependent care expenses toward the credit. However, in practice, most taxpayers will receive a greater marginal benefit from the exclusion than the credit. For example, if a taxpayer has $100,000 of AGI and is subject to a marginal income tax rate of...">21</a></sup> The amount of pretax dollars in the FSA ($5,000) would eliminate the maximum amount of expenses that could be applied to the credit ($3,000). If in the same year, the family had a second child, and all else remained the same, they could claim $5,000 tax-free through their FSA and claim the remaining allowable expense of $1,000 ($6,000 maximum for two or more children, minus $5,000 in the FSA) for the CDCTC.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table class="ReportTable" style="width:432pt;border-top:1pt;border-left:0;border-bottom:1pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:431pt;" valign="top">
+<p class="ShadedBoxHeading" style=""><a name="_Toc53056484"></a><a name="_Ref53056520"></a><a name="_Ref53071766"></a><a name="_Toc54962376"></a><a name="_Toc56500526"></a><a name="_Toc58239236"></a><a name="_Toc58239936"></a><a name="_Toc58240112"></a><a name="ShadedBox"></a>A Brief Overview of Major Legislative Changes to Child and Dependent Care Tax Benefits</p>
+<p class="TableText" style=""><strong>1976</strong><strong>:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/94/pub/455"><span class="Hyperlink">P.L. 94-455</span></a> enacted the nonrefundable child and dependent care credit.<sup><a class="FootnoteLink" href="#fn22" name="ifn22" title='Before the enactment of the child and dependent care credit, "taxpayers could claim as an itemized deduction certain expenses incurred for the care of a child or a disabled dependent or spouse up to $4,800 a year. The maximum deduction was reduced by one dollar for every two dollars of income in excess of $35,000." Joint Committee on Taxation, Tax Legislation Enacted in the 94 th Congress , October 1976, JCS-31-76, pp. 123-124. This itemized deduction was originally enacted in 1954. P.L. 94...'>22</a></sup> The credit formula was 20% of eligible expenditures subject to a maximum level of expenditures of $2,000 for one qualifying individual and $4,000 for two or more qualifying individuals. These amounts were not adjusted for inflation.</p>
+<p class="TableText" style=""><strong>1981:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/97/pub/34"><span class="Hyperlink">P.L. 97-34</span></a> created the current "sliding-scale" credit rate whereby the credit rate decreases as income increases. The sliding scale began at 30% for taxpayers with adjusted gross income of $10,000 or less, with the rate reduced by one percentage point for each $2,000 (or fraction thereof) above $10,000 until the lowest rate of 20% was reached at $28,000 of income. The law also increased the maximum expenditures from $2,000 to $2,400 for one qualifying individual and from $4,000 to $4,800 for two or more qualifying individuals.<sup><a class="FootnoteLink" href="#fn23" name="ifn23" title="Joint Committee on Taxation, General Explanation of the Economic Recovery Act of 1981 , December 31, 1981, JCS-71-81.">23</a></sup> The law also enacted the exclusion for employer-sponsored child and dependent care. </p>
+<p class="TableText" style=""><strong>1986:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/99/pub/514"><span class="Hyperlink">P.L. 99-514</span></a> limited the dollar amount of the exclusion to $5,000 per taxpayer. </p>
+<p class="TableText" style=""><strong>1988:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/100/pub/485"><span class="Hyperlink">P.L. 100-485</span></a> created a dollar-for-dollar reduction in the amount of expenses eligible for the CDCTC for amounts excluded under an employer-sponsored dependent care assistance program (see "<a class="InternalLink" href="#_Ref493153724">Interaction Between the CDCTC and Exclusion for Employer-Sponsored Child and Dependent Care</a>").</p>
+<p class="TableText" style=""><strong>2001:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/107/pub/16"><span class="Hyperlink">P.L. 107-16</span></a> modified the sliding scale credit rate. The top credit rate was increased from 30% to 35% and the income level for this credit rate was increased from $10,000 to $15,000. The law also increased the maximum expenditures from $2,400 to $3,000 for one qualifying individual and from $4,800 to $6,000 for two or more qualifying individuals. These amounts were not indexed for inflation. These were temporary changes scheduled to expire at the end of 2010.</p>
+<p class="TableText" style=""><strong>2010:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/111/pub/312"><span class="Hyperlink">P.L. 111-312</span></a> extended the 2001 changes for 2011 and 2012.</p>
+<p class="TableText" style=""><strong>2012:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/112/pub/240"><span class="Hyperlink">P.L. 112-240</span></a> made the 2001 changes permanent.</p>
+<p class="TableText" style=""><strong>2021:</strong> <a class="ExternalLink" href="http://www.congress.gov/law/117/pub/2"><span class="Hyperlink">P.L. 117-2</span></a> temporarily expanded the credit for the 2021 tax year. The law made the credit fully refundable and increased the maximum qualified expenses per filer from $3,000 to $8,000 for those with one qualifying individual and from $6,000 to $16,000 for those with two or more qualifying individuals. It also raised the credit rate to 50% for those earning below $125,000, declining until reaching 20% for those earning above $183,000, and declining again for those earning over $400,000 until reaching 0% for those earning $438,000 or more. These temporary changes applied only to the 2021 tax year. </p>
+<p class="TableText" style=""><strong>2025:</strong> <a class="ExternalLink" href="https://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> raised the maximum credit rate to 50% and set that rate to decline for those earning over $15,000 by one percentage point for each $2,000 earned until reaching 35%. The rate would then decline further by one percentage point for each $2,000 a filer earned above $75,000, or for each $4,000 earned above $150,000 in the case of a joint return, until reaching 20%. </p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489266456"></a><a name="_Toc489266523"></a><a name="_Toc489285359"></a><a name="_Toc489347944"></a><a name="_Toc489969149"></a><a name="_Toc489969192"></a><a name="_Toc493152916"></a><a name="_Toc493153009"></a><a name="_Toc493776989"></a><a name="_Toc494985606"></a><a name="_Toc496797326"></a><a name="_Toc496869177"></a><a name="_Toc507402886"></a><a name="_Toc507517044"></a><a name="_Toc507688105"></a><a name="_Toc508026701"></a><a name="_Toc508027297"></a><a name="_Toc508027531"></a><a name="_Toc525117842"></a><a name="_Toc525118446"></a><a name="_Toc53050949"></a><a name="_Toc53056485"></a><a name="_Toc54962377"></a><a name="_Toc56500527"></a><a name="_Toc58239237"></a><a name="_Toc58239937"></a><a name="_Toc58240113"></a><a name="_Toc58420383"></a><a name="_Toc63091632"></a><a name="_Toc63179141"></a><a name="_Toc63179355"></a><a name="_Toc63179671"></a><a name="_Toc63179947"></a><a name="_Toc71550107"></a><a name="_Toc243646864"></a><a name="_Toc247533665"></a><a name="_Toc247533887"></a><a name="_Toc247534174"></a><a name="_Toc247551617"></a><a name="_Toc247552183"></a><a name="_Toc247620026"></a><a name="_Toc247710373"></a><a name="_Toc247712834"></a>Data on the CDCTC</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The aggregate data for the child and dependent care credit illustrate several key aspects of this tax benefit.</p><ul><li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Income level of CDCTC claimants: </strong>Middle- and upper-middle-income taxpayers claim the majority of tax credit dollars.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Average credit amount:</strong> At most income levels, the average credit amount was roughly $600 in 2023. Lower-income taxpayers receive less than the average amount. This may change in future years because the credit rate is now higher for many middle-income taxpayers.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Average credit amount over time:</strong> Over the past 30 years, the average real (i.e., adjusted for inflation) credit amount per taxpayer has steadily declined and lost about one-third of its value.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Types of qualifying individuals claimed for the credit: </strong>While the credit is available for the care expenses of nonchild dependents (disabled family members or elderly parents), the credit is used almost exclusively for the care of children under 13 years old.</li>
+<li class="ListBullet" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><strong>Percentage of taxpayers </strong><strong>who have</strong><strong> </strong><strong>children </strong><strong>and</strong><strong> </strong><strong>claim the CDCTC: </strong>While the credit is claimed almost exclusively for the care of children, on average 13% of taxpayers with children claim the credit. This participation rate is significantly lower for lower-income taxpayers.</li></ul><p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489285360"></a><a name="_Toc489347945"></a><a name="_Toc489969150"></a><a name="_Toc489969193"></a><a name="_Toc493152917"></a><a name="_Toc493153010"></a><a name="_Toc493776990"></a><a name="_Toc494985607"></a><a name="_Toc496797327"></a><a name="_Toc496869178"></a><a name="_Toc507402887"></a><a name="_Toc507517045"></a><a name="_Toc507688106"></a><a name="_Toc508026702"></a><a name="_Toc508027298"></a><a name="_Toc508027532"></a><a name="_Toc525117843"></a><a name="_Toc525118447"></a><a name="_Toc53050950"></a><a name="_Toc53056486"></a><a name="_Toc54962378"></a><a name="_Toc56500528"></a><a name="_Toc58239238"></a><a name="_Toc58239938"></a><a name="_Toc58240114"></a><a name="_Toc58420384"></a><a name="_Toc63091633"></a><a name="_Toc63179142"></a><a name="_Toc63179356"></a><a name="_Toc63179672"></a><a name="_Toc63179948"></a><a name="_Toc71550108"></a><a name="_Toc243646865"></a><a name="_Toc247533666"></a><a name="_Toc247533888"></a><a name="_Toc247534175"></a><a name="_Toc247551618"></a><a name="_Toc247552184"></a><a name="_Toc247620027"></a><a name="_Toc247710374"></a><a name="_Toc247712835"></a>Income Level of CDCTC Claimants and Average Credit Amount</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The CDCTC tends to be claimed by middle- and upper-middle-income taxpayers. Comparatively few claimants are low-income or very high-income, as illustrated in <a class="InternalLink" href="#_Ref489280982"><strong></strong><strong>Table 2</strong></a>. For most taxpayers, the average credit amount is roughly $600, although low-income taxpayers that do claim the CDCTC tend to receive a smaller tax credit. Few lower-income taxpayers benefit from the CDCTC, since the credit is nonrefundable. As previously discussed, a nonrefundable credit is limited to the taxpayer's income tax liability. Hence, taxpayers with little to no income tax liability—including low-income taxpayers—receive little to no benefit from nonrefundable credits like the CDCTC. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For some taxpayers, especially higher-income taxpayers, the amount of their CDCTC will be affected by the amount of tax-free employer-sponsored child care they receive. If a taxpayer's marginal tax rate is greater than the applicable credit rate, the taxpayer will receive a larger tax savings from claiming the exclusion rather than the credit (in addition, the exclusion lowers their payroll taxes). For example, $100 of employer-sponsored child care saved in an FSA would lower a taxpayer's income tax bill by $35 if they were in the 35% tax bracket.<sup><a class="FootnoteLink" href="#fn24" name="ifn24" title="In 2018, a married couple filing jointly would be in the 35% bracket if their taxable income was over $400,000 but not over $600,000. This taxpayer's applicable credit rate for the CDCTC would be 20%.">24</a></sup> The tax savings associated with applying that $100 to the CDCTC would, by contrast, be $20. Hence, if employer-sponsored child care is offered by their employer, a taxpayer may claim this benefit first and apply any remaining eligible expenses (if applicable)<sup><a class="FootnoteLink" href="#fn25" name="ifn25" title="If a taxpayer has one child, and receives $5,000 in tax-free employer-sponsored child care from their employer, they will have $0 of qualifying expenses for the CDCTC.">25</a></sup> toward the credit, lowering their credit amount in comparison to if the exclusion was not available.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref489280982"></a><a name="_Toc489285347"></a><a name="_Toc489347929"></a><a name="_Toc489969133"></a><a name="_Toc489969178"></a><a name="_Toc493152900"></a><a name="_Toc493152993"></a><a name="_Toc493776973"></a><a name="_Toc494985590"></a><a name="_Toc496797310"></a><a name="_Toc496869161"></a><a name="_Toc507402870"></a><a name="_Toc507517027"></a><a name="_Toc507688088"></a><a name="_Toc508026684"></a><a name="_Toc508027280"></a><a name="_Toc508027514"></a><a name="_Toc525117825"></a><a name="_Toc525118429"></a><a name="_Toc53050932"></a><a name="_Toc53056467"></a><a name="_Toc54962357"></a><a name="_Toc56500507"></a><a name="_Toc58239217"></a><a name="_Toc58239917"></a><a name="_Toc58240093"></a><a name="_Toc243646847"></a><a name="_Toc58420364"></a><a name="_Toc63091613"></a><a name="_Toc63179122"></a><a name="_Toc63179336"></a><a name="_Toc63179652"></a><a name="_Toc63179928"></a><a name="_Toc71550088"></a><a name="_Toc247533648"></a><a name="_Toc247533870"></a><a name="_Toc247534157"></a><a name="_Toc247551600"></a><a name="_Toc247552166"></a><a name="_Toc247620009"></a><a name="_Toc247710356"></a><a name="_Toc247712817"></a>Table 2. Distribution of Taxpayers, Credit Dollars,<br/>and Average Credit Amount by Adjusted Gross Income (AGI), 2023</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:41.3932032pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">AGI</p>
+</td>
+<td style="width:35.41418496pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">% of All Returns</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">% of All Returns Claiming CDCTC</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">% of Aggregate CDCTC Dollars</p>
+</td>
+<td style="width:38.25038592pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Average Credit Amount</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$0-under $25K</p>
+</td>
+<td style="width:35.41418496pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">27%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">3%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">1%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$257 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$25K-under $50K</p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">23%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">17%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">17%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$594 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$50K-under $75K</p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">15.0%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">13%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">13%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$603 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$75K-under $100K</p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">10%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">11%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">11%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$620 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$100K-under $200K</p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">17%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">33%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">34%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$636 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$200K-under $500K</p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">7%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">19%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">20%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$617 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">$500K+</p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">2%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">4%</p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">4%</p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">$609 </p>
+</td>
+</tr>
+<tr style="">
+<td style="width:41.3932032pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>All</strong><em><strong> </strong></em><strong>Taxpayers</strong></p>
+</td>
+<td style="width:35.41418496pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;"><strong>100%</strong></p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;"><strong>100%</strong></p>
+</td>
+<td style="width:38.28871296pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;"><strong>100%</strong></p>
+</td>
+<td style="width:38.25038592pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;"><strong>$596 </strong></p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableNote"><strong>Source: </strong>Internal Revenue Service <em>Statistics of Income</em><em>:</em><em> Table </em><em></em><em>3.3</em>, 2023.</p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Some low- and moderate-income taxpayers may have received a smaller benefit from the CDCTC after enactment of <a class="ExternalLink" href="https://www.congress.gov/law/115/pub/97"><span class="Hyperlink">P.L. 115-97</span></a> (often referred to as the Tax Cuts and Job Act, or TCJA), which went into effect in 2018. Although the law did not directly modify CDCTC, other changes made by the law—specifically those made to a different credit, the child tax credit (CTC)—effectively mean that some low- and moderate-income families owe the same amount of income taxes with or without the CDCTC. In other words, some low- and moderate-income families may no longer receive a net benefit from the credit. The Tax Policy Center estimated that between 2017 and 2018, the share of taxpayers with incomes between $20,000 and $30,000 who benefited from the CDCTC fell from 5% to 2%. Similarly, the group estimated that for taxpayers with income between $30,000 and $40,000, the share who benefited from the CDCTC fell from 9% to 6%.<sup><a class="FootnoteLink" href="#fn26" name="ifn26" title='Elaine Maag, " How t he Tax Cuts a nd Jobs Act Reduced t he Value o f t he Child Care Credit ," Tax Policy Center , November 27, 2018, https://taxpolicycenter.org/taxvox/how-tax-cuts-and-jobs-act-reduced-value-child-care-credit .'>26</a></sup> Since this effect was caused by lower tax liabilities reducing the value of the nonrefundable credit, the loss of this credit did not necessarily reduce such taxpayers' after-tax income. The changes in this law were made permanent, and in some cases expanded upon, by <a class="ExternalLink" href="http://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a> (the FY2025 reconciliation law commonly known as the One Big Beautiful Bill Act, or OBBBA).</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489285361"></a><a name="_Toc489347946"></a><a name="_Toc489969151"></a><a name="_Toc489969194"></a><a name="_Toc493152918"></a><a name="_Toc493153011"></a><a name="_Toc493776991"></a><a name="_Toc494985608"></a><a name="_Toc496797328"></a><a name="_Toc496869179"></a><a name="_Toc507402888"></a><a name="_Toc507517046"></a><a name="_Toc507688107"></a><a name="_Toc508026704"></a><a name="_Toc508027300"></a><a name="_Toc508027534"></a><a name="_Toc525117845"></a><a name="_Toc525118449"></a><a name="_Toc53050951"></a><a name="_Toc53056487"></a><a name="_Toc54962379"></a><a name="_Toc56500529"></a><a name="_Toc58239239"></a><a name="_Toc58239939"></a><a name="_Toc58240115"></a><a name="_Ref58247529"></a><a name="_Toc58420385"></a><a name="_Toc63091634"></a><a name="_Toc63179143"></a><a name="_Toc63179357"></a><a name="_Toc63179673"></a><a name="_Toc63179949"></a><a name="_Toc71550109"></a><a name="_Toc243646866"></a><a name="_Toc247533667"></a><a name="_Toc247533889"></a><a name="_Toc247534176"></a><a name="_Toc247551619"></a><a name="_Toc247552185"></a><a name="_Toc247620028"></a><a name="_Toc247710375"></a><a name="_Toc247712836"></a>Average Credit Amount over Time</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The CDCTC was enacted in 1976. Subsequent legislative changes increased the size of the credit by increasing the maximum amount of allowable expenses and the credit rate (see "<a class="InternalLink" href="#ShadedBox">A Brief Overview of Major Legislative Changes to Child and Dependent Care Tax Benefits</a>").</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Between 1976 and 1988, the average credit amount and aggregate amount of the credit steadily increased in real (i.e., inflation adjusted) dollars, as illustrated in <a class="InternalLink" href="#_Ref489283194"><strong></strong><strong>Figure 2</strong></a>. Beginning in 1989, both the average and aggregate credit amount began to decline, with a sharp drop in the aggregate amount claimed. This decline over such a short time period may be due to measures adopted by the IRS to reduce improper claims of tax benefits, as well as legislative changes. First, beginning in 1987, taxpayers were required to provide the SSN of dependents on their federal income tax returns.<sup><a class="FootnoteLink" href="#fn27" name="ifn27" title='In 1987, 7 million fewer children were claimed as dependents on federal income tax returns according to data summarized by Jeffrey Liebman. Jeffrey Liebman, "Who A re the Ineligible EITC Recipients?" National Tax Journal , vol. 53, no. 4 (December 2000), p. 1171.'>27</a></sup> Second, beginning in 1989, taxpayers had to provide the caregiver's taxpayer ID number (generally for individuals, their SSNs).<sup><a class="FootnoteLink" href="#fn28" name="ifn28" title="P.L. 100-485 .">28</a></sup> According to one IRS researcher, "What probably happened in most cases is that people were paying their babysitter off the books, and their babysitter would not provide their SSNs or go on the books, so the family had to choose between finding a new babysitter, or giving up the credit."<sup><a class="FootnoteLink" href="#fn29" name="ifn29" title='John Szilagyi, an IRS researcher quoted in Tamar Lewin, "I.R.S. Sees Evidence of Wide Tax Cheating on Child Care," New York Times , January 6, 1991.'>29</a></sup> Finally, in 1988, Congress enacted a provision as part of <a class="ExternalLink" href="https://www.congress.gov/law/100/pub/485"><span class="Hyperlink">P.L. 100-485</span></a> (see "<a class="InternalLink" href="#ShadedBox">A Brief Overview of Major Legislative Changes to Child and Dependent Care Tax Benefits</a>") that required taxpayers to reduce the amount of expenses applied to the credit by amounts received under the exclusion. This may have resulted in a substantial reduction in the amount of expenses many taxpayers applied toward the credit, and hence a smaller credit. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Since 1988, the real average value of the CDCTC has generally fallen, except for a one-time spike in 2021 (see <a class="InternalLink" href="#_Ref489283194"><strong></strong><strong>Figure 2</strong></a>). The longer-term decline may be driven by several factors. First, as previously discussed, the parameters of the credit, including the maximum amount of qualifying expenses and the income brackets for each applicable credit rate are not indexed for inflation. The last time the credit rate and maximum level of expenses was increased was in 2001 as part of the Economic Growth and Tax Relief Reconciliation Act of 2001 (EGTRRA; <a class="ExternalLink" href="https://www.congress.gov/law/107/pub/16"><span class="Hyperlink">P.L. 107-16</span></a>). Before EGTRRA, the parameters of the credit had not been increased since 1981 (see "<a class="InternalLink" href="#_Ref53071766">A Brief Overview of Major Legislative Changes to Child and Dependent Care Tax Benefits</a>"). If the credit as enacted in 1976 had been adjusted annually for inflation, the $800 maximum credit amount for two or more children in 1976 would have equaled more than $4,280 in 2023.<sup><a class="FootnoteLink" href="#fn30" name="ifn30" title="This amount was calculated using the inflation calculator from the Bureau of Labor Statistics. This calculator is available at https://data.bls.gov/cgi-bin/cpicalc.pl .">30</a></sup> Hence, inflation has eroded a substantial amount of the credit's value.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The maximum credit spiked in 2021 as a result of temporary changes enacted in the American Rescue Plan Act of 2021 (ARPA; <a class="ExternalLink" href="http://www.congress.gov/law/117/pub/2"><span class="Hyperlink">P.L. 117-2</span></a>). That law increased the maximum credit for 2021 in three ways. First, it raised the maximum amount of countable qualified expenses to $8,000 for those with one qualifying individual and $16,000 for those with two or more qualifying individuals. Second, it raised the credit rate to 50% for those earning under $125,000, declining by one percentage point per $2,000 of income over that level until reaching 20% for those earning between $183,000 and $400,000. The credit rate then declined at the same rate for those earning over $400,000 until reaching 0% for those with income of $438,000 or higher. Together, these changes raised the maximum potential credit to $4,000 for those with one qualifying individual and $8,000 for those with two or more, up from a prior-law level of $1,050 and $2,100, respectively. Third, ARPA made the credit fully refundable for 2021, making its full value available to those with little or no tax liability. These temporary changes all expired at the end of 2021.<sup><a class="FootnoteLink" href="#fn31" name="ifn31" title="For more on the ARPA expansion of the CDCTC, see CRS Insight IN11645, The Child and Dependent Care Tax Credit (CDCTC): Temporary Expansion for 2021 Under the American Rescue Plan Act of 2021 (ARPA; P.L. 117-2) .">31</a></sup></p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Ref489283194"></a><a name="_Toc489285343"></a><a name="_Toc489347925"></a><a name="_Toc489969129"></a><a name="_Toc489969174"></a><a name="_Toc493152896"></a><a name="_Toc493152989"></a><a name="_Toc493776969"></a><a name="_Toc494985586"></a><a name="_Toc496797306"></a><a name="_Toc496869157"></a><a name="_Toc507402866"></a><a name="_Toc507517023"></a><a name="_Toc507688084"></a><a name="_Toc508026680"></a><a name="_Toc508027276"></a><a name="_Toc508027510"></a><a name="_Toc525117821"></a><a name="_Toc525118425"></a><a name="_Toc53050928"></a><a name="_Toc53056463"></a><a name="_Toc54962353"></a><a name="_Toc56500503"></a><a name="_Toc58239212"></a><a name="_Toc58239912"></a><a name="_Toc58240089"></a><a name="_Toc243646843"></a><a name="_Toc58420360"></a><a name="_Toc63091608"></a><a name="_Toc63179117"></a><a name="_Toc63179331"></a><a name="_Toc63179647"></a><a name="_Toc63179923"></a><a name="_Toc71550083"></a><a name="_Toc247533644"></a><a name="_Toc247533866"></a><a name="_Toc247534153"></a><a name="_Toc247551596"></a><a name="_Toc247552162"></a><a name="_Toc247620006"></a><a name="_Toc247710353"></a><a name="_Toc247712814"></a>Figure 2. Real Aggregate Credit Dollars and<br/>Average Credit Amount, 1976-2023</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image5.png" class="Figure" src="R44993_files/1.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source</strong><strong>s</strong><strong>:</strong> Internal Revenue Service, <em>Statistics of Income</em><em>:</em><em> Table </em><em></em><em>3.3</em>, and Bureau of Labor Statistics Consumer Prince Index for All Urban Consumers (CPI-U).<br/><strong>Note:</strong> Nominal data were adjusted for inflation to 2018 dollars using the CPI-U.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489285362"></a><a name="_Toc489347947"></a><a name="_Toc489969152"></a><a name="_Toc489969195"></a><a name="_Toc493152919"></a><a name="_Toc493153012"></a><a name="_Toc493776992"></a><a name="_Toc494985609"></a><a name="_Toc496797329"></a><a name="_Toc496869180"></a><a name="_Toc507402889"></a><a name="_Toc507517047"></a><a name="_Toc507688108"></a><a name="_Toc508026705"></a><a name="_Toc508027301"></a><a name="_Toc508027535"></a><a name="_Toc525117846"></a><a name="_Toc525118450"></a><a name="_Toc53050952"></a><a name="_Toc53056488"></a><a name="_Toc54962380"></a><a name="_Toc56500530"></a><a name="_Toc58239240"></a><a name="_Toc58239940"></a><a name="_Toc58240116"></a><a name="_Toc58420386"></a><a name="_Toc63091635"></a><a name="_Toc63179144"></a><a name="_Toc63179358"></a><a name="_Toc63179674"></a><a name="_Toc63179950"></a><a name="_Toc71550110"></a><a name="_Toc243646867"></a><a name="_Toc247533668"></a><a name="_Toc247533890"></a><a name="_Toc247534177"></a><a name="_Toc247551620"></a><a name="_Toc247552186"></a><a name="_Toc247620029"></a><a name="_Toc247710376"></a><a name="_Toc247712837"></a>Types of Qualifying Individuals Claimed for the Credit</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Administrative data from the IRS, summarized in <a class="InternalLink" href="#_Ref489282851"><strong></strong><strong>Table 3</strong></a>, indicate that the CDCTC is used primarily for the care expenses of children under 13 years old. </p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref489282851"></a><a name="_Toc489285348"></a><a name="_Toc489347930"></a><a name="_Toc489969134"></a><a name="_Toc489969179"></a><a name="_Toc493152901"></a><a name="_Toc493152994"></a><a name="_Toc493776974"></a><a name="_Toc494985591"></a><a name="_Toc496797311"></a><a name="_Toc496869162"></a><a name="_Toc507402871"></a><a name="_Toc507517028"></a><a name="_Toc507688089"></a><a name="_Toc508026685"></a><a name="_Toc508027281"></a><a name="_Toc508027515"></a><a name="_Toc525117826"></a><a name="_Toc525118430"></a><a name="_Toc53050933"></a><a name="_Toc53056468"></a><a name="_Toc54962358"></a><a name="_Toc56500508"></a><a name="_Toc58239218"></a><a name="_Toc58239918"></a><a name="_Toc58240094"></a><a name="_Toc243646848"></a><a name="_Toc58420365"></a><a name="_Toc63091614"></a><a name="_Toc63179123"></a><a name="_Toc63179337"></a><a name="_Toc63179653"></a><a name="_Toc63179929"></a><a name="_Toc71550089"></a><a name="_Toc247533649"></a><a name="_Toc247533871"></a><a name="_Toc247534158"></a><a name="_Toc247551601"></a><a name="_Toc247552167"></a><a name="_Toc247620010"></a><a name="_Toc247710357"></a><a name="_Toc247712818"></a>Table 3. Distribution of Taxpayers and Credit Dollars by<br/>Age of Qualifying Individuals Claimed for CDCTC, 2023</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0.5pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="height:15.35pt;">
+<td style="width:66.68904959999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom"> <p class="TableTextHeading" style="text-align:center;"></p>
+</td>
+<td colspan="2" style="border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:single;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">Tax Returns</p>
+</td>
+<td colspan="2" style="border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:single;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">Total Credit Dollars</p>
+</td>
+</tr>
+<tr style="height:12.65pt;">
+<td style="width:66.68904959999999pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Age of Qualifying Individual(s)</p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Number</p>
+</td>
+<td style="width:33.07623552pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Percentage</p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Billions $</p>
+</td>
+<td style="width:29.62680192pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Percentage</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:66.68904959999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Exclusively under 13 years old</p>
+</td>
+<td style="width:31.12155648pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">5,667,763</p>
+</td>
+<td style="width:33.07623552pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">99.1%</p>
+</td>
+<td style="width:31.12155648pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$3.43 </p>
+</td>
+<td style="width:29.62680192pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">98.8%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:66.68904959999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Exclusively 13 years old or older</p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">40,328</p>
+</td>
+<td style="width:33.07623552pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.7%</p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$0.03 </p>
+</td>
+<td style="width:29.62680192pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.8%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:66.68904959999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Mix of over and under 13 years old</p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">12,203</p>
+</td>
+<td style="width:33.07623552pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.2%</p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">$0.01 </p>
+</td>
+<td style="width:29.62680192pt;border-top:0;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;">0.4%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:66.68904959999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Total</strong></p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>5,720,294</strong></p>
+</td>
+<td style="width:33.07623552pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>100%</strong></p>
+</td>
+<td style="width:31.12155648pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>$3.47 </strong></p>
+</td>
+<td style="width:29.62680192pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:right;"><strong>100%</strong></p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source: </strong>Data provided to CRS from the Internal Revenue Service, <em>Statistics of Income</em>. Data available to congressional clients from the authors upon request.</p>
+<p class="TableNote"><strong>Notes:</strong> Items may not sum to totals because of rounding.</p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Few taxpayers claim the CDCTC for older dependents. This may be a result of several factors. First, most dependents are children. For example, in 2017 (the most recent year for which data are available), over 83 million dependents were children, while approximately 11 million were older (including parents).<sup><a class="FootnoteLink" href="#fn32" name="ifn32" title="Internal Revenue Service, Individual Income Tax Returns Line Item Estimates, 2017, Publication 1304, Table 2 .3.">32</a></sup> Second, the definition of qualifying expenses excludes many expenses incurred for older dependents. For example, if older dependents are being cared for by a stay-at-home taxpayer, any expenses incurred for their care will not be considered qualifying expenses (because the caregiver is not considered to be working or looking for work). In addition, certain eldercare expenses, like nursing home expenses, are not considered qualifying expenses for the CDCTC because the individual being cared for is not living with the taxpayer for at least eight hours each day (see "<a class="InternalLink" href="#_Ref489876183">Qualifying Expenses</a>").</p>
+<p class="Heading2" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489285363"></a><a name="_Toc489347948"></a><a name="_Toc489969153"></a><a name="_Toc489969196"></a><a name="_Toc493152920"></a><a name="_Toc493153013"></a><a name="_Toc493776993"></a><a name="_Toc494985610"></a><a name="_Toc496797330"></a><a name="_Toc496869181"></a><a name="_Toc507402890"></a><a name="_Toc507517048"></a><a name="_Toc507688109"></a><a name="_Toc508026706"></a><a name="_Toc508027302"></a><a name="_Toc508027536"></a><a name="_Toc525117847"></a><a name="_Toc525118451"></a><a name="_Toc53050953"></a><a name="_Toc53056489"></a><a name="_Toc54962381"></a><a name="_Toc56500531"></a><a name="_Toc58239241"></a><a name="_Toc58239941"></a><a name="_Toc58240117"></a><a name="_Toc58420387"></a><a name="_Toc63091636"></a><a name="_Toc63179145"></a><a name="_Toc63179359"></a><a name="_Toc63179675"></a><a name="_Toc63179951"></a><a name="_Toc71550111"></a><a name="_Toc243646868"></a><a name="_Toc247533669"></a><a name="_Toc247533891"></a><a name="_Toc247534178"></a><a name="_Toc247551621"></a><a name="_Toc247552187"></a><a name="_Toc247620030"></a><a name="_Toc247710377"></a><a name="_Toc247712838"></a>Percentage of Taxpayers Who Have Children and Claim the CDCTC</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Data from the Tax Policy Center indicate that on average about 12% of taxpayers with children claim the CDCTC, as illustrated in <strong><a class="InternalLink" href="#_Ref489283018"></a></strong><strong></strong><strong></strong><strong></strong><strong>Figure 3</strong><strong></strong>.<sup><a class="FootnoteLink" href="#fn33" name="ifn33" title="It is important to note that children as defined by the T ax P olicy C enter in this example are children for whom that taxpayer can claim a dependent exemption or for whom th at taxpayer can claim the c hild t ax c redit or earned income tax credit ( EITC ) . Some of these children will not be qualifying individuals for the purposes of the CDCTC , because , for exam ple, they are 13 years or older.">33</a></sup> A greater proportion of higher-income taxpayers with children claim the credit than lower-income taxpayers. One possible explanation for why relatively few families with children claim the credit is that they do not have child care expenses (perhaps because their children are older). Another possible explanation is that care expenses that are incurred are not considered qualifying expenses for the credit. For example, families with a stay-at-home parent would generally be ineligible for the CDCTC. In addition, families paying an older child to look after a younger child would not be able to claim those expenses for the CDCTC. Finally, families eligible for the exclusion and with only one child may benefit more from the exclusion for employer-provided dependent care and simply not claim the CDCTC. </p>
+<p class="Figure" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<table align="" border="0" cellpadding="0" cellspacing="0" class="FigureBox" width="5">
+<tr>
+<td>
+<p class="FigureTitle"><a name="_Ref489283018"></a><a name="_Toc489285344"></a><a name="_Toc489347926"></a><a name="_Toc489969130"></a><a name="_Toc489969175"></a><a name="_Toc493152897"></a><a name="_Toc493152990"></a><a name="_Toc493776970"></a><a name="_Toc494985587"></a><a name="_Toc496797307"></a><a name="_Toc496869158"></a><a name="_Toc507402867"></a><a name="_Toc507517024"></a><a name="_Toc507688085"></a><a name="_Toc508026681"></a><a name="_Toc508027277"></a><a name="_Toc508027511"></a><a name="_Toc525117822"></a><a name="_Toc525118426"></a><a name="_Toc53050929"></a><a name="_Toc53056464"></a><a name="_Toc54962354"></a><a name="_Toc56500504"></a><a name="_Toc58239213"></a><a name="_Toc58239913"></a><a name="_Toc58240090"></a><a name="_Toc243646844"></a><a name="_Toc58420361"></a><a name="_Toc63091609"></a><a name="_Toc63179118"></a><a name="_Toc63179332"></a><a name="_Toc63179648"></a><a name="_Toc63179924"></a><a name="_Toc71550084"></a><a name="_Toc247533645"></a><a name="_Toc247533867"></a><a name="_Toc247534154"></a><a name="_Toc247551597"></a><a name="_Toc247552163"></a><a name="_Toc247620007"></a><a name="_Toc247710354"></a><a name="_Toc247712815"></a>Figure 3. Percentage of Taxpayers Who Have Children and Claim the CDCTC, 2026</p>
+<p class="FigureSubTitle">By income quintile</p>
+</td>
+</tr>
+<tr>
+<td><img alt="media/image6.png" class="Figure" src="R44993_files/2.png" style="border-top:1pt solid #000000;border-bottom:1pt solid #000000;border-left:1pt solid #000000;border-right:1pt solid #000000;"/></td>
+</tr>
+<tr>
+<td>
+<p class="FigureSource"><strong>Source:</strong> Tax Policy Center, Microsimulation Model (Version 0325-2).</p>
+<p class="FigureNote"><strong>Notes:</strong> Each quintile contains 20% of the population ranked by expanded cash income.<sup><a class="FootnoteLink" href="#fn34" name="ifn34" title='For distributional analyses, the Tax Policy Center uses an income concept called "expanded cash income" (ECI). ECI is a broad measure of pretax income, and is used both to rank tax units in distribution tables and to calculate effective tax rates. According to the Tax Policy Center , "We define ECI as adjusted gross income (AGI) plus: above-the-line adjustments (e.g., IRA deductions, student loan interest, self-employed health insurance deduction, etc.), employer-paid health insurance and oth...'>34</a></sup><a name="_Toc489266457"></a><a name="_Toc489266524"></a> Percentages are rounded to the nearest whole number. For purposes of this figure, "taxpayers with children" may include certain children who are not qualifying individuals for the CDCTC, including children 13 years old and older.</p>
+</td>
+</tr>
+</table>
+</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Fewer lower-income families with children benefit from the CDCTC, because the credit is nonrefundable. A nonrefundable credit is limited to the taxpayer's income tax liability. Taxpayers with little to no income tax liability, including low-income taxpayers, hence receive little to no benefit from nonrefundable credits.</p>
+<p class="Heading1" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"><a name="_Toc489969155"></a><a name="_Toc489969198"></a><a name="_Toc493152921"></a><a name="_Toc493153014"></a><a name="_Toc493776994"></a><a name="_Toc494985611"></a><a name="_Toc496797331"></a><a name="_Toc496869182"></a><a name="_Toc507402891"></a><a name="_Toc507517049"></a><a name="_Toc507688110"></a><a name="_Toc508026707"></a><a name="_Toc508027303"></a><a name="_Toc508027537"></a><a name="_Toc525117848"></a><a name="_Toc525118452"></a><a name="_Toc53050954"></a><a name="_Toc53056490"></a><a name="_Toc54962382"></a><a name="_Toc56500532"></a><a name="_Toc58239242"></a><a name="_Toc58239942"></a><a name="_Toc58240118"></a><a name="_Toc58420388"></a><a name="_Toc63091637"></a><a name="_Toc63179146"></a><a name="_Toc63179360"></a><a name="_Toc63179676"></a><a name="_Toc63179952"></a><a name="_Toc71550112"></a><a name="_Toc243646869"></a><a name="_Toc247533670"></a><a name="_Toc247533892"></a><a name="_Toc247534179"></a><a name="_Toc247551622"></a><a name="_Toc247552188"></a><a name="_Toc247620031"></a><a name="_Toc247710378"></a><a name="_Toc247712839"></a>Data on the Exclusion of Employer-Sponsored Child and Dependent Care</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Survey data from the BLS indicate that about 43% of employees have access to child and dependent care flexible spending accounts, while 14% have access to employer-sponsored child care.<sup><a class="FootnoteLink" href="#fn35" name="ifn35" title="Bureau of Labor Statistics, National Compensation Survey: Employee Benefits in the United States , March 2026 , September 2026, https://www.bls.gov/ebs/publications/employee-benefits-in-the-united-states-march-2026.htm . For purposes of this survey, employer-sponsored child care is defined as a workplace program that &quot; provides either full or partial reimbursement for the cost of caring for an employee ' s children in a nursery, daycare center, or by a babysitter. Care can be provided...">35</a></sup> The survey also found that availability of these benefits differed based on a variety of factors, including the average wage paid to the employee and size of employer, as summarized in <a class="InternalLink" href="#_Ref489882683"><strong></strong><strong>Table 4</strong></a>. Overall, the data indicate that these benefits are more widely available to more highly compensated employees and employees at larger establishments.</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:335.232pt;">
+<p class="TableTitle"><a name="_Ref489882683"></a><a name="_Toc489969135"></a><a name="_Toc489969180"></a><a name="_Toc493152902"></a><a name="_Toc493152995"></a><a name="_Toc493776975"></a><a name="_Toc494985592"></a><a name="_Toc496797312"></a><a name="_Toc496869163"></a><a name="_Toc507402872"></a><a name="_Toc507517029"></a><a name="_Toc507688090"></a><a name="_Toc508026686"></a><a name="_Toc508027282"></a><a name="_Toc508027516"></a><a name="_Toc525117827"></a><a name="_Toc525118431"></a><a name="_Toc53050934"></a><a name="_Toc53056469"></a><a name="_Toc54962359"></a><a name="_Toc56500509"></a><a name="_Toc58239219"></a><a name="_Toc58239919"></a><a name="_Toc58240095"></a><a name="_Toc243646849"></a><a name="_Toc58420366"></a><a name="_Toc63091615"></a><a name="_Toc63179124"></a><a name="_Toc63179338"></a><a name="_Toc63179654"></a><a name="_Toc63179930"></a><a name="_Toc71550090"></a><a name="_Toc247533650"></a><a name="_Toc247533872"></a><a name="_Toc247534159"></a><a name="_Toc247551602"></a><a name="_Toc247552168"></a><a name="_Toc247620011"></a><a name="_Toc247710358"></a><a name="_Toc247712819"></a>Table 4. Percentage of Civilian Workers with Access to<br/>Employer-Sponsored Child and Dependent Care, 2026</p>
+</div>
+<table class="ReportTable" style="width:335.232pt;border-top:0pt;border-left:0;border-bottom:0pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:58.257100799999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom"> <p class="TableTextHeading" style="text-align:center;"></p>
+</td>
+<td style="width:65.11764096pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Access to Dependent Care Flexible Spending Account (FSA)<sup><a class="InternalLink" href="#_Ref496796947"></a></sup><sup></sup><sup></sup><sup></sup><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup><sup></sup></p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Access to Employer-Provided Child Care</p>
+</td>
+</tr>
+<tr style="height:7.7pt;">
+<td style="width:58.257100799999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Average Wage</strong><strong><a class="InternalLink" href="#_Ref496796948"></a></strong><sup></sup><strong></strong><strong></strong><strong></strong><sup><span class="TableTextFootnoteReference">b</span></sup><strong></strong></p>
+</td>
+<td style="width:65.11764096pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style=""></p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Lowest 10%</p>
+</td>
+<td style="width:65.11764096pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">16%</p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">7%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Lowest 25%</p>
+</td>
+<td style="width:65.11764096pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">23%</p>
+</td>
+<td style="width:68.22213119999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">7%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Second 25%</p>
+</td>
+<td style="width:65.11764096pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">44%</p>
+</td>
+<td style="width:68.22213119999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">12%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Third 25%</p>
+</td>
+<td style="width:65.11764096pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">55%</p>
+</td>
+<td style="width:68.22213119999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">16%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Highest 25%</p>
+</td>
+<td style="width:65.11764096pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">68%</p>
+</td>
+<td style="width:68.22213119999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">23%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">Highest 10%</p>
+</td>
+<td style="width:65.11764096pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">74%</p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">28%</p>
+</td>
+</tr>
+<tr style="height:9.05pt;">
+<td style="width:58.257100799999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Size of Employer</strong></p>
+</td>
+<td style="width:65.11764096pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style="text-align:center;"></p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top"> <p class="TableText" style="text-align:center;"></p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">1-49 workers</p>
+</td>
+<td style="width:65.11764096pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">26%</p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">8%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">50-99 workers</p>
+</td>
+<td style="width:65.11764096pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">38%</p>
+</td>
+<td style="width:68.22213119999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">13%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">100-499 workers</p>
+</td>
+<td style="width:65.11764096pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">52%</p>
+</td>
+<td style="width:68.22213119999999pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">11%</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:58.257100799999996pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="">500 workers or more</p>
+</td>
+<td style="width:65.11764096pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">73%</p>
+</td>
+<td style="width:68.22213119999999pt;border-top:0;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style="text-align:center;">27%</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:335.232pt;">
+<p class="TableSource"><strong>Source: </strong>Bureau of Labor Statistics, <em>National Compensation Survey: Employee Benefits in the United States</em>, March 2026.</p>
+<p class="TableNote"><strong>Notes: </strong>These results are for civilian employees only. </p>
+<p class="TableNumberedNote">a. <a name="_Ref496796947"></a>These data reflect access to FSAs provided as part of a Section 125 cafeteria plan.</p>
+<p class="TableNumberedNote">b. <a name="_Ref496796948"></a>Surveyed occupations are classified into wage categories based on the average wage for the occupation, which may include workers with earnings both above and below the threshold.</p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">The BLS data provide information on dependent care benefits that are available to workers. Data from the IRS based on W-2 information returns, however, suggest actual use of these benefits is relatively low. The most recent data available indicate about 1.6 million taxpayers received tax-free employer-sponsored dependent care benefits in 2018.<sup><a class="FootnoteLink" href="#fn36" name="ifn36" title="Internal Revenue Service, SOI Tax Stats : Data on Individual Information Return Form W-2, 2008-2018 XLS , Table 5A, https://www.irs.gov/statistics/soi-tax-stats-individual-information-return-form-w-2-statistics-current-article-and-prior-data-releases-and-articles .">36</a></sup> In comparison, during the same year there were about 154 million returns filed, 6.5 million of which included the CDCTC.<sup><a class="FootnoteLink" href="#fn37" name="ifn37" title="Internal Revenue Service, SOI Tax Stats : Individual Statistical Tables by Size of Adjusted Gross Income , Table 3 .3, https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income .">37</a></sup> Results from one recent survey of low- and moderate-income taxpayers suggest that low employee participation in dependent care FSAs may be due to (1) employees' confusion about the rules governing dependent care FSAs, (2) employees' difficulties in determining whether they would benefit from participating in a dependent care FSA, and (3) employees confounding dependent care FSAs with similar plans such as health FSAs and health savings accounts (HSAs).<sup><a class="FootnoteLink" href="#fn38" name="ifn38" title="Ellen Frank-Miller et al. , Dependent Care FSAs: The Uneven Playing Field for Employers and Workers , Washington University in St. Louis Social Policy Institute White Paper , 19-01, https://openscholarship.wustl.edu/cgi/viewcontent.cgi?article=1002&amp;context=spi_research .">38</a></sup> In addition, a recent study on participation in health FSAs found evidence that employees may be particularly concerned about the risk of losing unused funds at the end of the plan year (the "use or lose" rule) when determining whether to participate in a FSA.<sup><a class="FootnoteLink" href="#fn39" name="ifn39" title='James H. Cardon, "Status Q uo B ias in F lexible S pending A ccount U sage," Journal of Behavioral and Experimental Economics , vol. 81 ( 2019 ) , https://doi.org/10.1016/j.socec.2019.05.007 .'>39</a></sup></p>
+<p class="Heading6" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Appendix A.
+
+  <a name="_Ref54960454"></a><a name="_Toc54962362"></a><a name="_Toc56500512"></a><a name="_Toc58239222"></a><a name="_Toc58239922"></a><a name="_Toc58240098"></a><a name="_Toc58420369"></a><a name="_Toc63091618"></a><a name="_Toc63179127"></a><a name="_Toc63179341"></a><a name="_Toc63179657"></a><a name="_Toc63179933"></a><a name="_Toc71550093"></a><a name="_Toc243646851"></a><a name="_Toc247533652"></a><a name="_Toc247533874"></a><a name="_Toc247534161"></a><a name="_Toc247551604"></a><a name="_Toc247552170"></a><a name="_Toc247620013"></a><a name="_Toc247710360"></a><a name="_Toc247712821"></a>Who Is a "Dependent" for Tax Purposes?</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">Prior to enactment of <a class="ExternalLink" href="https://www.congress.gov/law/115/pub/97"><span class="Hyperlink">P.L. 115-97</span></a>, taxpayers could subtract from their adjusted gross income (AGI) the standard deduction or sum of their itemized deductions (whichever is greater) and the appropriate number of personal exemptions for themselves, their spouse (if married), and their dependents. </p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">For 2017, the personal exemption amount was $4,050 per person. <a class="ExternalLink" href="https://www.congress.gov/law/115/pub/97"><span class="Hyperlink">P.L. 115-97</span></a> reduced the personal exemption amount to zero from 2018 through the end of 2025, and that elimination was made permanent by <a class="ExternalLink" href="http://www.congress.gov/law/119/pub/21"><span class="Hyperlink">P.L. 119-21</span></a>. While the personal exemption is now largely repealed, the definition of dependent for the exemption was retained and other provisions in the tax code still refer to this definition.</p>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">A dependent is either (1) a qualifying child or (2) a qualifying relative. There are several tests to determine whether an individual is a taxpayer's qualifying child or relative, outlined in <a class="InternalLink" href="#_Ref54964436"><strong></strong><strong>Table A-1</strong></a>. An individual must fulfill all these requirements to be considered a qualifying child or qualifying relative (e.g., an individual must fulfill the relationship, residence, age, support, and joint return test to be considered a qualifying child for tax purposes).</p>
+<div class="TableBox" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<div class="TableTitle" style="width:432pt;">
+<p class="TableTitle"><a name="_Ref54964436"></a><a name="_Toc54962360"></a><a name="_Toc56500510"></a><a name="_Toc58239220"></a><a name="_Toc58239920"></a><a name="_Toc58240096"></a><a name="_Toc58420367"></a><a name="_Toc63091616"></a><a name="_Toc63179125"></a><a name="_Toc63179339"></a><a name="_Toc63179655"></a><a name="_Toc63179931"></a><a name="_Toc71550091"></a><a name="_Toc243646850"></a><a name="_Toc247533651"></a><a name="_Toc247533873"></a><a name="_Toc247534160"></a><a name="_Toc247551603"></a><a name="_Toc247552169"></a><a name="_Toc247620012"></a><a name="_Toc247710359"></a><a name="_Toc247712820"></a>Table A-1. Tests for Qualifying Child and Qualifying Relative</p>
+</div>
+<table class="ReportTable" style="width:432pt;border-top:0pt;border-left:0;border-bottom:0.5pt;border-right:0;border-style:outset;border-color:#000000;border-collapse:collapse;">
+<tr style="">
+<td style="width:95.8176pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Qualifying Child</p>
+</td>
+<td style="width:95.8176pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0.5pt;border-bottom-style:solid;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="bottom">
+<p class="TableTextHeading" style="text-align:center;">Qualifying Relative</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:95.8176pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Relationship:</strong> The child is the taxpayer's son, daughter, stepchild, foster child, brother, sister, half-brother, half-sister, stepbrother, stepsister, or a descendant of any of them.</p>
+</td>
+<td style="width:95.8176pt;border-top:0.5pt;border-top-style:solid;border-left:0;border-bottom:0;border-right:0;border-color:#000000;border-collapse:collapse;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Member of Household or Relationship: </strong>The individual must be either (a) a member of the taxpayer's household for the entire year or, (b) if they do not live with the taxpayer, a relative of the taxpayer.<a class="InternalLink" href="#_Ref496796952"><sup></sup><sup><span class="TableTextFootnoteReference">a</span></sup></a></p>
+</td>
+</tr>
+<tr style="">
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Residence:</strong> The child must have lived with the taxpayer for more than half the year.</p>
+</td>
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Gross Income Test:</strong> The individual's gross income must be less than the personal exemption amount ($4,050 in 2017).</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Age:</strong> The child is either (a) under 19 years old at the end of the year; (b) under 24 years old at the end of the year and a full-time student; or (c) any age if permanently and totally disabled.</p>
+</td>
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Age:</strong> None</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Support: </strong>The child must not have provided more than half of his or her own support for the year.</p>
+</td>
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Support:</strong> The taxpayer must provide more than half of the qualifying individual's support for the year.</p>
+</td>
+</tr>
+<tr style="">
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Joint Return:</strong> The child must not be filing a joint return for the year (unless that joint return is filed only to claim a refund of withheld income tax or estimated tax paid).</p>
+</td>
+<td style="width:95.8176pt;padding-left:5.75pt;padding-right:5.75pt;" valign="top">
+<p class="TableText" style=""><strong>Not a qualifying child:</strong> The individual cannot be claimed as a qualifying child by any taxpayer.</p>
+</td>
+</tr>
+</table>
+<div class="TableNotes" style="width:432pt;">
+<p class="TableSource"><strong>Source</strong><strong>s</strong><strong>: </strong>Internal Revenue Service, <em>Publication 501</em><em>: Dependents, Standard Deduction, and Filing Information</em>, February 4, 2026, and Internal Revenue Code §152.</p>
+<p class="TableNumberedNote">a. <a name="_Ref496796952"></a>The individual is related to the taxpayer as their son, daughter, stepchild, foster child, brother, sister, half-brother, half-sister, stepbrother, stepsister, or a descendant of any of them; father, mother, grandparent, or other direct ancestor; stepfather or stepmother; son or daughter of the taxpayer's brother or sister; son or daughter of the taxpayer's half-brother or half-sister; the taxpayer's aunt or uncle, the taxpayer's son-in-law, daughter-in-law, father-in-law, mother-in-law, brother-in-law, or sister-in-law.</p>
+</div>
+</div>
+<p class="BodyText" style="" xmlns:ns2="http://schemas.microsoft.com/vsto/samples"></p>
+</div>
+<div class="Acknowledgments">
+<a name="contactauthors"></a><br/><a name="acknowledgments"></a></div>
+<div class="Footnotes">
+<h1>Footnotes</h1>
+<table border="0" cellpadding="0" cellspacing="5" xmlns:ns2="http://schemas.microsoft.com/vsto/samples">
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn1" name="fn1">1</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The two tax provisions discussed in this report are available to qualifying families. There is another tax benefit for child care available to employers under Internal Revenue Code (IRC) §45F, which is beyond the scope of this report. For more on the 45F credit, see CRS In Focus IF12379, <a class="ExternalLink" href="http://www.crs.gov/Reports/IF12379"><em><span class="Hyperlink">The 45F Tax Credit for Employer-Provided Child Care</span></em></a>, by Brendan McDermott. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn2" name="fn2">2</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> IRC §21.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn3" name="fn3">3</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> The dependent child must be the taxpayer's "qualifying child" for purposes of claiming the personal exemption with the additional requirement that the child be 12 years or younger when the qualifying expenses were paid or incurred. For more information on what a "qualifying child" is for the personal exemption, see <a class="InternalLink" href="#_Ref54960454"><strong></strong><strong>Appendix A</strong></a>. Although the personal exemption was effectively suspended from 2018 through 2025, the definition of a "qualifying child" for the personal exemption is still in effect.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn4" name="fn4">4</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> 26 C.F.R. §1.21-1(b)(4).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn5" name="fn5">5</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Technically, the individual must be either (a) the taxpayer's dependent or (b) an individual who the taxpayer could have claimed as a dependent except that (1) the individual has gross income that equals or exceeds the personal exemption amount (which is $5,300 for these purposes in 2026, although actual personal exemptions are permanently repealed), or (2) the individual files a joint return, or (3) the individual (or their spouse, if filing jointly) could be claimed as a dependent on another taxpayer's return.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn6" name="fn6">6</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For the purposes of the credit, this includes full-time work, part-time work, and self-employment.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn7" name="fn7">7</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Treasury regulations provide that a taxpayer does not need to allocate expenses between care for a qualifying individual and other purposes if, for example, other goods and services are provided incidental to and inseparably as part of the care (e.g., meals and snacks provided at day care) or if the expense for the other purpose is small. 26 C.F.R. §1.21(d). </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn8" name="fn8">8</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> 26 C.F.R. §1.21(d)(5), (7).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn9" name="fn9">9</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> According to the Internal Revenue Service, the cost of transportation for a care provider to the taxpayer's home is not a qualifying expense because the expense is not for the care of a qualifying person. See Internal Revenue Service, <em>Publication 503</em><em>:</em><em> Child and Dependent Care Expenses</em>, November 18, 2025, p. 7, <a class="ExternalLink" href="https://www.irs.gov/pub/irs-pdf/p503.pdf"><span class="Hyperlink">https://www.irs.gov/pub/irs-pdf/p503.pdf</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn10" name="fn10">10</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In this case, the qualifying child is defined specifically as the taxpayer's dependent child under the age of 13.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn11" name="fn11">11</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> A qualifying widow(er) with a dependent child is also an eligible filing status to claim the credit. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn12" name="fn12">12</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Specifically, a married individual living apart from their spouse may be eligible for the credit if they fulfill the following requirements: (1) file a separate return from their spouse; (2) have a qualifying individual (for the purposes of the credit) who lives with them for more than half the year in their home; (3) pay more than half the cost of maintaining their home for the year; (4) and their spouse does not live with them in their home for the last six months of the year. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn13" name="fn13">13</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Adjusted gross income (AGI), as defined in IRC §62. For more information, see CRS Report RL30110, <a class="ExternalLink" href="http://www.crs.gov/Reports/RL30110"><em><span class="Hyperlink">Federal Individual Income Tax Terms: An Explanation</span></em></a>, by Mark P. Keightley.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn14" name="fn14">14</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Married taxpayers must file jointly in order to claim the credit.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn15" name="fn15">15</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For example, if an unmarried taxpayer earned $500 for three months of the year, and did not work the remaining nine months of the year because they were a full-time student and they had one qualifying individual, their earned income for the purposes of the earned income limitation would be $1,500 ($500 x three months) plus $2,250 ($250 x nine months) which equals $3,750. Since this is more than the statutory maximum of $3,000 per one qualifying individual, the maximum amount of $3,000 is applicable.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn16" name="fn16">16</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> IRC §129. The maximum is halved, to $3,750, for those married, filing separately. Among other criteria, employer-sponsored child and dependent care must be provided under a written plan which meets certain conditions.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn17" name="fn17">17</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> This total includes $220 in federal income taxes and $76.50 in Social Security and Medicare payroll taxes.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn18" name="fn18">18</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> IRC §21(c).</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn19" name="fn19">19</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Bureau of Labor Statistics, <em>National Compensation Survey: Employee Benefits in the United States</em>, March 2026, Tables 39 and 40. For purposes of this survey, employer-sponsored child care is defined as a workplace program that "provides for either the full or partial cost of caring for an employee's children in a nursery, day care center, or a baby sitter in facilities either on or off the employer's premises."</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn20" name="fn20">20</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In response to the COVID-19 pandemic, Congress provided additional temporary flexibilities for dependent care FSAs as part of <a class="ExternalLink" href="https://www.congress.gov/law/116/pub/260"><span class="Hyperlink">P.L. 116-260</span></a>. Specifically, the law allowed employers to permit unused funds in 2020 and 2021 (i.e., FSAs with 2020 and 2021 "plan years") to be carried over to the next year (i.e., unused funds in a 2020 dependent care FSA could be carried over to 2021 and unused funds from 2021 could be carried over to 2022). The law also allowed employers that provided a grace period for using unused funds to extend such grace period in 2020 and 2021 from 2.5 to 12 months (i.e., if there were unused balances in a plan that ends in 2020 or 2021, they could be used for up to 12 additional months after the end of the plan year). In addition, <a class="ExternalLink" href="https://www.congress.gov/law/116/pub/260"><span class="Hyperlink">P.L. 116-260</span></a> provided special age rules for dependent care FSA coverage of otherwise qualifying children who exceeded the current age limit (under 13 years old) during the pandemic. Finally, the law allowed employers to provide employees with the opportunity to make midyear, prospective FSA contribution changes for plans ending in 2021.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn21" name="fn21">21</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""><sup> </sup>Employer-sponsored child and dependent care must be provided under a written plan which meets certain conditions. Note that under a cafeteria plan, employees have the choice not to accept the exclusion, and hence could apply additional child and dependent care expenses toward the credit. However, in practice, most taxpayers will receive a greater marginal benefit from the exclusion than the credit. For example, if a taxpayer has $100,000 of AGI and is subject to a marginal income tax rate of 25% and 7.65% of payroll taxes, they would reduce their tax bill by 32.65 (25+7.65) cents for every dollar put in the FSA. In comparison, the credit would lower their tax bill by 20 cents for every dollar applied toward the credit. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn22" name="fn22">22</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Before the enactment of the child and dependent care credit, "taxpayers could claim as an itemized deduction certain expenses incurred for the care of a child or a disabled dependent or spouse up to $4,800 a year. The maximum deduction was reduced by one dollar for every two dollars of income in excess of $35,000." Joint Committee on Taxation, <em>Tax Legislation Enacted in the 94</em><em><sup>th</sup></em><em> Congress</em>, October 1976, JCS-31-76, pp. 123-124. This itemized deduction was originally enacted in 1954. <a class="ExternalLink" href="https://www.congress.gov/law/94/pub/455"><span class="Hyperlink">P.L. 94-455</span></a> converted the deduction to a credit. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn23" name="fn23">23</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Joint Committee on Taxation, <em>General Explanation of the Economic Recovery Act of 1981</em>, December 31, 1981, JCS-71-81.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn24" name="fn24">24</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In 2018, a married couple filing jointly would be in the 35% bracket if their taxable income was over $400,000 but not over $600,000. This taxpayer's applicable credit rate for the CDCTC would be 20%. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn25" name="fn25">25</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> If a taxpayer has one child, and receives $5,000 in tax-free employer-sponsored child care from their employer, they will have $0 of qualifying expenses for the CDCTC. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn26" name="fn26">26</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Elaine Maag, "How the Tax Cuts and Jobs Act Reduced the Value of the Child Care Credit," Tax Policy Center, November 27, 2018, <a class="ExternalLink" href="https://taxpolicycenter.org/taxvox/how-tax-cuts-and-jobs-act-reduced-value-child-care-credit"><span class="Hyperlink">https://taxpolicycenter.org/taxvox/how-tax-cuts-and-jobs-act-reduced-value-child-care-credit</span></a>. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn27" name="fn27">27</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> In 1987, 7 million fewer children were claimed as dependents on federal income tax returns according to data summarized by Jeffrey Liebman. Jeffrey Liebman, "Who Are the Ineligible EITC Recipients?" <em>National Tax Journal</em>, vol. 53, no. 4 (December 2000), p. 1171.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn28" name="fn28">28</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> <a class="ExternalLink" href="https://www.congress.gov/law/100/pub/485"><span class="Hyperlink">P.L. 100-485</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn29" name="fn29">29</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> John Szilagyi, an IRS researcher quoted in Tamar Lewin, "I.R.S. Sees Evidence of Wide Tax Cheating on Child Care," <em>New York Times</em>, January 6, 1991.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn30" name="fn30">30</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> This amount was calculated using the inflation calculator from the Bureau of Labor Statistics. This calculator is available at <a class="ExternalLink" href="https://data.bls.gov/cgi-bin/cpicalc.pl"><span class="Hyperlink">https://data.bls.gov/cgi-bin/cpicalc.pl</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn31" name="fn31">31</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For more on the ARPA expansion of the CDCTC, see CRS Insight IN11645, <a class="ExternalLink" href="http://www.crs.gov/Reports/IN11645"><em><span class="Hyperlink">The Child and Dependent Care Tax Credit (CDCTC): Temporary Expansion for 2021 Under the American Rescue Plan Act of 2021 (ARPA; P.L. 117-2)</span></em></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn32" name="fn32">32</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Internal Revenue Service, Individual Income Tax Returns Line Item Estimates, 2017, Publication 1304, Table 2.3.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn33" name="fn33">33</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> It is important to note that children as defined by the Tax Policy Center in this example are children for whom that taxpayer can claim a dependent exemption or for whom that taxpayer can claim the child tax credit or earned income tax credit (EITC). Some of these children will not be qualifying individuals for the purposes of the CDCTC, because, for example, they are 13 years or older.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn34" name="fn34">34</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> For distributional analyses, the Tax Policy Center uses an income concept called "expanded cash income" (ECI). ECI is a broad measure of pretax income, and is used both to rank tax units in distribution tables and to calculate effective tax rates. According to the Tax Policy Center, "We define ECI as adjusted gross income (AGI) plus: above-the-line adjustments (e.g., IRA deductions, student loan interest, self-employed health insurance deduction, etc.), employer-paid health insurance and other nontaxable fringe benefits, employee and employer contributions to tax-deferred retirement savings plans, tax-exempt interest, nontaxable Social Security benefits, nontaxable pension and retirement income, accruals within defined benefit pension plans, inside buildup within defined contribution retirement accounts, cash and cash-like (e.g., SNAP) transfer income, employer's share of payroll taxes, and imputed corporate income tax liability." For more information, see Tax Policy Center, "Microsimulation Model FAQ," <a class="ExternalLink" href="http://www.taxpolicycenter.org/resources/tpcs-microsimulation-model-faq"><span class="Hyperlink">http://www.taxpolicycenter.org/resources/tpcs-microsimulation-model-faq</span></a>. The income percentile classes used in this table are based on the income distribution for the entire population and contain an equal number of people, not tax units. The incomes used are adjusted for family size by dividing by the square root of the number of people in the tax unit. The resulting percentile breaks are (in 2026 dollars): 20% $32,500; 40% $67,200; 60% $119,700; 80% $226,600.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn35" name="fn35">35</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Bureau of Labor Statistics, <em>National Compensation Survey: Employee Benefits in the United </em><em>States</em><em>, March 2026</em>, September 2026, <a class="ExternalLink" href="https://www.bls.gov/%E2%80%8Bebs/%E2%80%8Bpublications/%E2%80%8Bemployee-benefits-in-the-united-states-march-2026.htm"><span class="Hyperlink">https://www.bls.gov/ebs/publications/employee-benefits-in-the-united-states-march-2026.htm</span></a>. For purposes of this survey, employer-sponsored child care is defined as a workplace program that "provides either full or partial reimbursement for the cost of caring for an employee's children in a nursery, daycare center, or by a babysitter. Care can be provided in facilities that are either on or off the employer's premises." See Bureau of Labor Statistics, <em>National Compensation Survey: Glossary of Employee Benefit Terms</em>, September 2026, <a class="ExternalLink" href="https://www.bls.gov/ebs/publications/pdf/national-compensation-survey-glossary-of-employee-benefit-terms.pdf"><span class="Hyperlink">https://www.bls.gov/ebs/publications/pdf/national-compensation-survey-glossary-of-employee-benefit-terms.pdf</span></a>. </p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn36" name="fn36">36</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Internal Revenue Service, <em>SOI Tax Stats</em><em>:</em><em> Data on Individual Information Return Form W-2, 2008-2018 XLS</em>, Table 5A, <a class="ExternalLink" href="https://www.irs.gov/statistics/soi-tax-stats-individual-information-return-form-w-2-statistics-current-article-and-prior-data-releases-and-articles"><span class="Hyperlink">https://www.irs.gov/statistics/soi-tax-stats-individual-information-return-form-w-2-statistics-current-article-and-prior-data-releases-and-articles</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn37" name="fn37">37</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Internal Revenue Service, <em>SOI Tax Stats</em><em>:</em><em> Individual Statistical Tables by Size of Adjusted Gross Income</em>, Table 3.3, <a class="ExternalLink" href="https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income"><span class="Hyperlink">https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn38" name="fn38">38</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> Ellen Frank-Miller et al., <em>Dependent Care FSAs: The Uneven Playing Field for Employers and Workers</em>, Washington University in St. Louis Social Policy Institute White Paper, 19-01, <a class="ExternalLink" href="https://openscholarship.wustl.edu/cgi/viewcontent.cgi?article=1002&amp;context=spi_research"><span class="Hyperlink">https://openscholarship.wustl.edu/cgi/viewcontent.cgi?article=1002&amp;context=spi_research</span></a>.</p>
+</td>
+</tr>
+<tr>
+<td valign="top"><a class="FootnoteBL" href="#ifn39" name="fn39">39</a>.
+            </td>
+<td>
+<p class="FootnoteText" style=""> James H. Cardon, "Status Quo Bias in Flexible Spending Account Usage," <em>Journal of Behavioral and Experimental Economics</em>, vol. 81 (2019), <a class="ExternalLink" href="https://doi.org/10.1016/j.socec.2019.05.007"><span class="Hyperlink">https://doi.org/10.1016/j.socec.2019.05.007</span></a>.</p>
+</td>
+</tr>
+</table>
+</div>
+</div>
