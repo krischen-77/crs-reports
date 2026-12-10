@@ -11,29 +11,24 @@
   "errors": [
     "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
   ],
-  "finished_at": "2026-12-10T01:00:02.980354+00:00",
+  "finished_at": "2026-12-10T01:15:55.083370+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "48444229941",
-  "historical_new_pdf_versions": 2,
+  "github_run_id": "48446576648",
+  "historical_new_pdf_versions": 0,
   "historical_pending_versions": 169,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 7,
   "metadata_only_updates": 73,
-  "new_pdf_versions": 9,
-  "official_current_pending": 0,
-  "official_current_required": 71,
-  "official_current_verified": 71,
-  "official_new_pdf_versions": 7,
-  "official_reconciled_at": "2026-12-10T01:08:47.486137+00:00",
+  "new_pdf_versions": 0,
   "pending_reports": 0,
   "pending_versions": 1,
   "planned_versions": 79,
-  "primary_new_pdf_versions": 7,
+  "primary_new_pdf_versions": 0,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 1,
   "result": "failed",
-  "run_at": "2026-12-10T00:58:47.525377+00:00",
+  "run_at": "2026-12-10T01:14:49.615888+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
@@ -97,7 +92,6 @@
     }
   ],
   "total_archived_pdf_versions": 1323,
-  "total_html_original_versions": 2,
   "total_html_snapshots": 994,
   "total_pdf_bytes": 1067821429,
   "warnings": [
@@ -510,17 +504,15 @@
       ]
     },
     {
-      "id": "R44383",
+      "id": "IF12914",
       "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
+        "HTML unavailable; preserve PDF and extract its text: www.congress.gov: Source bytes differ from the catalogued version checksum; www.everycrsreport.com: www.everycrsreport.com: HTTP 404"
       ],
       "scope": "optional historical backfill"
     },
     {
-      "id": "R45190",
-      "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: unavailable for this run after access/rate-limit response"
-      ],
+      "error": "Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
+      "id": "R44231",
       "scope": "optional historical backfill"
     },
     {
