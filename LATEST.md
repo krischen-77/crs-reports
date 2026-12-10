@@ -1,19 +1,26 @@
+**Official-current verification: 84/85. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-03 to 2026-12-10**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-10 | RL34498 v36 | Federal Individual Income Tax Brackets, Standard Deductions, and Personal Exemption: 1988 to 2027 | [PDF](pdf/reports/RL34498v36-2026-12-10-a0c5d39b2f613961.pdf) | [Markdown](markdown/reports/RL34498v36-2026-12-10-a0c5d39b2f613961.md) |
 | 2026-12-10 | R49533 v1 | Climate Change Provisions in the Inflation Reduction Act as Amended by the One Big Beautiful Bill Act | [PDF](pdf/reports/R49533v1-2026-12-10-38667c976e2a7de5.pdf) | [Markdown](markdown/reports/R49533v1-2026-12-10-38667c976e2a7de5.md) |
+| 2026-12-10 | R44425 v33 | Health Insurance Premium Tax Credit and Cost-Sharing Reductions | [PDF](pdf/reports/R44425v33-2026-12-10-4193a6ab3c834dda.pdf) | [Markdown](markdown/reports/R44425v33-2026-12-10-4193a6ab3c834dda.md) |
 | 2026-12-10 | LSB11445 v6 | Food Additives and GRAS Substances: A Legal Framework | [PDF](pdf/sidebars/LSB11445v6-2026-12-10-5cf93ffe57e74d6a.pdf) | [Markdown](markdown/sidebars/LSB11445v6-2026-12-10-5cf93ffe57e74d6a.md) |
 | 2026-12-10 | IF13372 v1 | Current Issues in Artificial Intelligence (AI) and AI Regulation | [PDF](pdf/in-focus/IF13372v1-2026-12-10-623d9598ff7a05a3.pdf) | [Markdown](markdown/in-focus/IF13372v1-2026-12-10-623d9598ff7a05a3.md) |
 | 2026-12-10 | IF11797 v32 | The Army’s Multi-Domain Task Force | [PDF](pdf/in-focus/IF11797v32-2026-12-10-52a07e6af47a03c8.pdf) | [Markdown](markdown/in-focus/IF11797v32-2026-12-10-52a07e6af47a03c8.md) |
 | 2026-12-10 | IF11677 v8 | Defense Primer: DOD Title 10 Security Cooperation | [PDF](pdf/in-focus/IF11677v8-2026-12-10-98436f800688bd37.pdf) | [Markdown](markdown/in-focus/IF11677v8-2026-12-10-98436f800688bd37.md) |
+| 2026-12-10 | IF10590 v60 | Child Welfare: Purposes, Federal Programs, and Funding | [PDF](pdf/in-focus/IF10590v60-2026-12-10-bff82f6b951a3d22.pdf) | [Markdown](markdown/in-focus/IF10590v60-2026-12-10-bff82f6b951a3d22.md) |
 | 2026-12-09 | R48536 v6 | Medicaid: Selected Resources for National, State, and Local Enrollment Data | [PDF](pdf/reports/R48536v6-2026-12-09-03919e2357239f18.pdf) | [Markdown](markdown/reports/R48536v6-2026-12-09-03919e2357239f18.md) |
 | 2026-12-09 | R48444 v6 | The Reconciliation Process: Frequently Asked Questions | [PDF](pdf/reports/R48444v6-2026-12-09-502917c5ed1a1dd4.pdf) | [Markdown](markdown/reports/R48444v6-2026-12-09-502917c5ed1a1dd4.md) |
+| 2026-12-09 | R48435 v8 | Congressional and Presidential Authority to Impose Import Tariffs | [PDF](pdf/reports/R48435v8-2026-12-09-2cd2976a17f6e75a.pdf) | [Markdown](markdown/reports/R48435v8-2026-12-09-2cd2976a17f6e75a.md) |
 | 2026-12-09 | R48435 v7 | Congressional and Presidential Authority to Impose Import Tariffs | [PDF](pdf/reports/R48435v7-2026-12-09-2f97e0ff23f1ae2e.pdf) | [Markdown](markdown/reports/R48435v7-2026-12-09-2f97e0ff23f1ae2e.md) |
 | 2026-12-09 | R44993 v13 | Child and Dependent Care Tax Benefits: How They Work and Who Receives Them | [PDF](pdf/reports/R44993v13-2026-12-09-fcaf715f5792b3b1.pdf) | [Markdown](markdown/reports/R44993v13-2026-12-09-fcaf715f5792b3b1.md) |
 | 2026-12-09 | IG10075 v5 | How Federal Grant Funds Flow | [PDF](pdf/infographics/IG10075v5-2026-12-09-e8da450c1ff29d63.pdf) | [Markdown](markdown/infographics/IG10075v5-2026-12-09-e8da450c1ff29d63.md) |
+| 2026-12-09 | IF13371 v2 | Executive Branch Reviews of U.S. Nuclear Weapons Policy: Background and Considerations for Congress | [PDF](pdf/in-focus/IF13371v2-2026-12-09-595f77ee0026586a.pdf) | [Markdown](markdown/in-focus/IF13371v2-2026-12-09-595f77ee0026586a.md) |
 | 2026-12-09 | IF13371 v1 | Executive Branch Reviews of U.S. Nuclear Weapons Policy: Background and Considerations for Congress | [PDF](pdf/in-focus/IF13371v1-2026-12-09-f2f5981885e4cd5b.pdf) | [Markdown](markdown/in-focus/IF13371v1-2026-12-09-f2f5981885e4cd5b.md) |
 | 2026-12-09 | IF10685 v20 | Defense Primer: Military Officers | [PDF](pdf/in-focus/IF10685v20-2026-12-09-8c009ccceb7e7eb9.pdf) | [Markdown](markdown/in-focus/IF10685v20-2026-12-09-8c009ccceb7e7eb9.md) |
 | 2026-12-09 | IF10246 v27 | U.S.-North Korea Relations | [PDF](pdf/in-focus/IF10246v27-2026-12-09-088e9a41c39ea361.pdf) | [Markdown](markdown/in-focus/IF10246v27-2026-12-09-088e9a41c39ea361.md) |
@@ -27,6 +34,7 @@ Publication-date window (inclusive): **2026-12-03 to 2026-12-10**. Older archive
 | 2026-12-08 | R40424 v26 | Senate Committee Funding Requests and Authorizations, 106th-119th Congresses | [PDF](pdf/reports/R40424v26-2026-12-08-e8011a774a01bfd5.pdf) | [Markdown](markdown/reports/R40424v26-2026-12-08-e8011a774a01bfd5.md) |
 | 2026-12-08 | IN12761 v1 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v1-2026-12-08-6bbb690b984c6127.pdf) | [Markdown](markdown/insights/IN12761v1-2026-12-08-6bbb690b984c6127.md) |
 | 2026-12-08 | IN12761 v2 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v2-2026-12-08-db0cc67c98beab7d.pdf) | [Markdown](markdown/insights/IN12761v2-2026-12-08-db0cc67c98beab7d.md) |
+| 2026-12-08 | IN12761 v3 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v3-2026-12-08-e9798afb5c2dc6cf.pdf) | [Markdown](markdown/insights/IN12761v3-2026-12-08-e9798afb5c2dc6cf.md) |
 | 2026-12-08 | IN12723 v7 | Farm Bill Agreement Would Delay Onset of States Sharing SNAP Benefit Costs | [PDF](pdf/insights/IN12723v7-2026-12-08-98a72dc5b0b203b4.pdf) | [Markdown](markdown/insights/IN12723v7-2026-12-08-98a72dc5b0b203b4.md) |
 | 2026-12-08 | IF13370 v1 | Government Service Delivery Improvement Act: Brief Overview | [PDF](pdf/in-focus/IF13370v1-2026-12-08-e0e7fc2a8b052d56.pdf) | [Markdown](markdown/in-focus/IF13370v1-2026-12-08-e0e7fc2a8b052d56.md) |
 | 2026-12-08 | IF12044 v10 | The U.S. Department of State | [PDF](pdf/in-focus/IF12044v10-2026-12-08-b6a14fa3c4a33f38.pdf) | [Markdown](markdown/in-focus/IF12044v10-2026-12-08-b6a14fa3c4a33f38.md) |
@@ -85,12 +93,9 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-10 | 2026-04-21 | RL34498 v33 | Federal Individual Income Tax Brackets, Standard Deductions, and Personal Exemption: 1988 to 2026 | [PDF](pdf/reports/RL34498v33-2026-04-21-301a3a4d5adbcf2f.pdf) | [Markdown](markdown/reports/RL34498v33-2026-04-21-301a3a4d5adbcf2f.md) |
 | 2026-12-10 | 2024-12-16 | RL30725 v35 | The First Day of a New Congress: A Guide to Proceedings on the House Floor | [PDF](pdf/reports/RL30725v35-2024-12-16-14c84d88f8b3bfad.pdf) | [Markdown](markdown/reports/RL30725v35-2024-12-16-14c84d88f8b3bfad.md) |
-| 2026-12-10 | 2025-09-26 | R48724 v1 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v1-2025-09-26-034498efe203b78b.pdf) | [Markdown](markdown/reports/R48724v1-2025-09-26-034498efe203b78b.md) |
-| 2026-12-10 | 2026-02-19 | R44425 v29 | Health Insurance Premium Tax Credit and Cost-Sharing Reductions | [PDF](pdf/reports/R44425v29-2026-02-19-67c14f0ffbbfeb9c.pdf) | [Markdown](markdown/reports/R44425v29-2026-02-19-67c14f0ffbbfeb9c.md) |
-| 2026-12-10 | 2025-07-14 | R41153 v215 | Changes in the Arctic: Background and Issues for Congress | [PDF](pdf/reports/R41153v215-2025-07-14-01228ff2cb7f797e.pdf) | [Markdown](markdown/reports/R41153v215-2025-07-14-01228ff2cb7f797e.md) |
-| 2026-12-10 | 2026-08-10 | IF10590 v58 | Child Welfare: Purposes, Federal Programs, and Funding | [PDF](pdf/in-focus/IF10590v58-2026-08-10-76ef926fcd11d496.pdf) | [Markdown](markdown/in-focus/IF10590v58-2026-08-10-76ef926fcd11d496.md) |
+| 2026-12-10 | 2025-09-26 | R48724 v3 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v3-2025-09-26-efa381404c19854b.pdf) | [Markdown](markdown/reports/R48724v3-2025-09-26-efa381404c19854b.md) |
+| 2026-12-10 | 2025-07-14 | R41153 v217 | Changes in the Arctic: Background and Issues for Congress | [PDF](pdf/reports/R41153v217-2025-07-14-415463dde1fda591.pdf) | [Markdown](markdown/reports/R41153v217-2025-07-14-415463dde1fda591.md) |
 | 2026-12-09 | 2026-05-21 | R48953 v2 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.pdf) | [Markdown](markdown/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.md) |
 | 2026-12-08 | 2026-10-30 | R49498 v7 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions | [PDF](pdf/reports/R49498v7-2026-10-30-7b1430e66e05348e.pdf) | [Markdown](markdown/reports/R49498v7-2026-10-30-7b1430e66e05348e.md) |
 | 2026-12-05 | 2023-08-09 | RL33587 v22 | Medicare Secondary Payer: Coordination of Benefits | [PDF](pdf/reports/RL33587v22-2023-08-09-a85624345248dc86.pdf) | [Markdown](markdown/reports/RL33587v22-2023-08-09-a85624345248dc86.md) |
