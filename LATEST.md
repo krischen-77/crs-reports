@@ -1,3 +1,5 @@
+**Official-current verification: 71/71. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-03 to 2026-12-10**. Older archived files are retained.
@@ -13,21 +15,28 @@ Publication-date window (inclusive): **2026-12-03 to 2026-12-10**. Older archive
 | 2026-12-08 | RS20722 v32 | The First Day of a New Congress: A Guide to Proceedings on the Senate Floor | [PDF](pdf/reports/RS20722v32-2026-12-08-9ae6de6c7e0ee690.pdf) | [Markdown](markdown/reports/RS20722v32-2026-12-08-9ae6de6c7e0ee690.md) |
 | 2026-12-08 | R49532 v2 | Long-Duration Energy Storage and the Electric Grid: Considerations for Congress | [PDF](pdf/reports/R49532v2-2026-12-08-4e53bf08b96b112c.pdf) | [Markdown](markdown/reports/R49532v2-2026-12-08-4e53bf08b96b112c.md) |
 | 2026-12-08 | R49532 v1 | Long-Duration Energy Storage and the Electric Grid: Considerations for Congress | [PDF](pdf/reports/R49532v1-2026-12-08-670b41ffdc1dfe9b.pdf) | [Markdown](markdown/reports/R49532v1-2026-12-08-670b41ffdc1dfe9b.md) |
+| 2026-12-08 | R49532 v3 | Long-Duration Energy Storage and the Electric Grid: Considerations for Congress | [PDF](pdf/reports/R49532v3-2026-12-08-67c6231785f21618.pdf) | [Markdown](markdown/reports/R49532v3-2026-12-08-67c6231785f21618.md) |
+| 2026-12-08 | R49518 v8 | Saudi Arabia’s Nuclear Energy Program and Proposed U.S.-Saudi Nuclear Cooperation | [PDF](pdf/reports/R49518v8-2026-12-08-b65b6fdd1e6a8f0d.pdf) | [Markdown](markdown/reports/R49518v8-2026-12-08-b65b6fdd1e6a8f0d.md) |
 | 2026-12-08 | R49518 v7 | Saudi Arabia’s Nuclear Energy Program and Proposed U.S.-Saudi Nuclear Cooperation | [PDF](pdf/reports/R49518v7-2026-12-08-bd662cc062300b8d.pdf) | [Markdown](markdown/reports/R49518v7-2026-12-08-bd662cc062300b8d.md) |
 | 2026-12-08 | R46246 v5 | The SALT Cap: Overview and Analysis | [PDF](pdf/reports/R46246v5-2026-12-08-49a59cfdd8b00674.pdf) | [Markdown](markdown/reports/R46246v5-2026-12-08-49a59cfdd8b00674.md) |
 | 2026-12-08 | R40424 v26 | Senate Committee Funding Requests and Authorizations, 106th-119th Congresses | [PDF](pdf/reports/R40424v26-2026-12-08-e8011a774a01bfd5.pdf) | [Markdown](markdown/reports/R40424v26-2026-12-08-e8011a774a01bfd5.md) |
 | 2026-12-08 | IN12761 v1 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v1-2026-12-08-6bbb690b984c6127.pdf) | [Markdown](markdown/insights/IN12761v1-2026-12-08-6bbb690b984c6127.md) |
+| 2026-12-08 | IN12761 v2 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v2-2026-12-08-db0cc67c98beab7d.pdf) | [Markdown](markdown/insights/IN12761v2-2026-12-08-db0cc67c98beab7d.md) |
 | 2026-12-08 | IN12723 v7 | Farm Bill Agreement Would Delay Onset of States Sharing SNAP Benefit Costs | [PDF](pdf/insights/IN12723v7-2026-12-08-98a72dc5b0b203b4.pdf) | [Markdown](markdown/insights/IN12723v7-2026-12-08-98a72dc5b0b203b4.md) |
 | 2026-12-08 | IF13370 v1 | Government Service Delivery Improvement Act: Brief Overview | [PDF](pdf/in-focus/IF13370v1-2026-12-08-e0e7fc2a8b052d56.pdf) | [Markdown](markdown/in-focus/IF13370v1-2026-12-08-e0e7fc2a8b052d56.md) |
+| 2026-12-08 | IF12044 v10 | The U.S. Department of State | [PDF](pdf/in-focus/IF12044v10-2026-12-08-b6a14fa3c4a33f38.pdf) | [Markdown](markdown/in-focus/IF12044v10-2026-12-08-b6a14fa3c4a33f38.md) |
 | 2026-12-08 | IF12044 v8 | The U.S. Department of State | [PDF](pdf/in-focus/IF12044v8-2026-12-08-c304816e10aaa0eb.pdf) | [Markdown](markdown/in-focus/IF12044v8-2026-12-08-c304816e10aaa0eb.md) |
 | 2026-12-08 | IF11662 v7 | U.S. Nuclear Weapons Tests | [PDF](pdf/in-focus/IF11662v7-2026-12-08-63f7db63b6074308.pdf) | [Markdown](markdown/in-focus/IF11662v7-2026-12-08-63f7db63b6074308.md) |
+| 2026-12-08 | IF11662 v8 | U.S. Nuclear Weapons Tests | [PDF](pdf/in-focus/IF11662v8-2026-12-08-7197013fef2fed7c.pdf) | [Markdown](markdown/in-focus/IF11662v8-2026-12-08-7197013fef2fed7c.md) |
 | 2026-12-08 | IF10830 v21 | U.S. Health Care Coverage and Spending | [PDF](pdf/in-focus/IF10830v21-2026-12-08-af205503f579c458.pdf) | [Markdown](markdown/in-focus/IF10830v21-2026-12-08-af205503f579c458.md) |
 | 2026-12-07 | R49531 v2 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v2-2026-12-07-5bcc5eac0414e554.pdf) | [Markdown](markdown/reports/R49531v2-2026-12-07-5bcc5eac0414e554.md) |
 | 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
 | 2026-12-07 | LSB11506 v1 | Congressional Court Watcher: Circuit Splits from November 2026 | [PDF](pdf/sidebars/LSB11506v1-2026-12-07-050b8b0e3cff1af0.pdf) | [Markdown](markdown/sidebars/LSB11506v1-2026-12-07-050b8b0e3cff1af0.md) |
 | 2026-12-07 | IF11529 v15 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.pdf) | [Markdown](markdown/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.md) |
+| 2026-12-07 | IF11529 v17 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v17-2026-12-07-936e39d621755336.pdf) | [Markdown](markdown/in-focus/IF11529v17-2026-12-07-936e39d621755336.md) |
 | 2026-12-07 | IF11529 v16 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.pdf) | [Markdown](markdown/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.md) |
 | 2026-12-07 | IF10519 v32 | Defense Primer: Strategic Nuclear Forces | [PDF](pdf/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.pdf) | [Markdown](markdown/in-focus/IF10519v32-2026-12-07-e13be4cbe4dd5433.md) |
+| 2026-12-07 | IF10015 v9 | Congressional Oversight and Investigations | [PDF](pdf/in-focus/IF10015v9-2026-12-07-103fe884dcb5fa2b.pdf) | [Markdown](markdown/in-focus/IF10015v9-2026-12-07-103fe884dcb5fa2b.md) |
 | 2026-12-07 | IF10015 v8 | Congressional Oversight and Investigations | [PDF](pdf/in-focus/IF10015v8-2026-12-07-3ac7a1f552276304.pdf) | [Markdown](markdown/in-focus/IF10015v8-2026-12-07-3ac7a1f552276304.md) |
 | 2026-12-07 | IF10015 v7 | Congressional Oversight and Investigations | [PDF](pdf/in-focus/IF10015v7-2026-12-07-95499e46a9934b6d.pdf) | [Markdown](markdown/in-focus/IF10015v7-2026-12-07-95499e46a9934b6d.md) |
 | 2026-12-04 | R48956 v9 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v9-2026-12-04-3b64ff73fb0bf120.pdf) | [Markdown](markdown/reports/R48956v9-2026-12-04-3b64ff73fb0bf120.md) |
