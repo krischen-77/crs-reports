@@ -1,11 +1,14 @@
 # Official current CRS files
 
-Checked: 2026-12-10T23:09:13.589913+00:00. Official current entries verified: **84/85**.
+Checked: 2026-12-11T03:45:09.013417+00:00. Official current entries verified: **77/77**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-10 | 2026-12-10 | RL30725 v36 | The First Day of a New Congress: A Guide to Proceedings on the House Floor | [PDF](pdf/reports/RL30725v36-2026-12-10-5e3a576f8ff39cbd.pdf) | [Markdown](markdown/reports/RL30725v36-2026-12-10-5e3a576f8ff39cbd.md) |
+| 2026-12-10 | 2025-09-26 | R48724 v3 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v3-2025-09-26-efa381404c19854b.pdf) | [Markdown](markdown/reports/R48724v3-2025-09-26-efa381404c19854b.md) |
+| 2026-12-10 | 2026-12-08 | IN12761 v3 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v3-2026-12-08-e9798afb5c2dc6cf.pdf) | [Markdown](markdown/insights/IN12761v3-2026-12-08-e9798afb5c2dc6cf.md) |
 | 2026-12-10 | 2025-07-14 | R41153 v217 | Changes in the Arctic: Background and Issues for Congress | [PDF](pdf/reports/R41153v217-2025-07-14-415463dde1fda591.pdf) | [Markdown](markdown/reports/R41153v217-2025-07-14-415463dde1fda591.md) |
 | 2026-12-10 | 2026-12-10 | R44425 v33 | Health Insurance Premium Tax Credit and Cost-Sharing Reductions | [PDF](pdf/reports/R44425v33-2026-12-10-4193a6ab3c834dda.pdf) | [Markdown](markdown/reports/R44425v33-2026-12-10-4193a6ab3c834dda.md) |
 | 2026-12-10 | 2026-12-10 | IF11797 v32 | The Army’s Multi-Domain Task Force | [PDF](pdf/in-focus/IF11797v32-2026-12-10-52a07e6af47a03c8.pdf) | [Markdown](markdown/in-focus/IF11797v32-2026-12-10-52a07e6af47a03c8.md) |
@@ -20,9 +23,6 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-10 | 2026-12-09 | IF13371 v2 | Executive Branch Reviews of U.S. Nuclear Weapons Policy: Background and Considerations for Congress | [PDF](pdf/in-focus/IF13371v2-2026-12-09-595f77ee0026586a.pdf) | [Markdown](markdown/in-focus/IF13371v2-2026-12-09-595f77ee0026586a.md) |
 | 2026-12-10 | 2026-12-10 | IF11677 v8 | Defense Primer: DOD Title 10 Security Cooperation | [PDF](pdf/in-focus/IF11677v8-2026-12-10-98436f800688bd37.pdf) | [Markdown](markdown/in-focus/IF11677v8-2026-12-10-98436f800688bd37.md) |
 | 2026-12-10 | 2026-12-10 | IF10590 v60 | Child Welfare: Purposes, Federal Programs, and Funding | [PDF](pdf/in-focus/IF10590v60-2026-12-10-bff82f6b951a3d22.pdf) | [Markdown](markdown/in-focus/IF10590v60-2026-12-10-bff82f6b951a3d22.md) |
-| 2026-12-10 | 2026-12-10 | RL30725 v? | The First Day of a New Congress: A Guide to Proceedings on the House Floor | UNVERIFIED | Retry pending |
-| 2026-12-10 | 2025-09-26 | R48724 v3 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v3-2025-09-26-efa381404c19854b.pdf) | [Markdown](markdown/reports/R48724v3-2025-09-26-efa381404c19854b.md) |
-| 2026-12-10 | 2026-12-08 | IN12761 v3 | 2030 Decennial Census: Overview and Recent Developments | [PDF](pdf/insights/IN12761v3-2026-12-08-e9798afb5c2dc6cf.pdf) | [Markdown](markdown/insights/IN12761v3-2026-12-08-e9798afb5c2dc6cf.md) |
 | 2026-12-10 | 2026-12-09 | R48444 v6 | The Reconciliation Process: Frequently Asked Questions | [PDF](pdf/reports/R48444v6-2026-12-09-502917c5ed1a1dd4.pdf) | [Markdown](markdown/reports/R48444v6-2026-12-09-502917c5ed1a1dd4.md) |
 | 2026-12-10 | 2026-12-07 | IF10015 v9 | Congressional Oversight and Investigations | [PDF](pdf/in-focus/IF10015v9-2026-12-07-103fe884dcb5fa2b.pdf) | [Markdown](markdown/in-focus/IF10015v9-2026-12-07-103fe884dcb5fa2b.md) |
 | 2026-12-10 | 2026-12-09 | IG10075 v5 | How Federal Grant Funds Flow | [PDF](pdf/infographics/IG10075v5-2026-12-09-e8da450c1ff29d63.pdf) | [Markdown](markdown/infographics/IG10075v5-2026-12-09-e8da450c1ff29d63.md) |
@@ -83,11 +83,3 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-04 | 2026-10-29 | R46236 v14 | Brazil: Background and U.S. Relations | [PDF](pdf/reports/R46236v14-2026-10-29-338538717161c285.pdf) | [Markdown](markdown/reports/R46236v14-2026-10-29-338538717161c285.md) |
 | 2026-12-04 | 2026-10-20 | R49490 v2 | Algorithmic Discrimination: Legal Principles | [PDF](pdf/reports/R49490v2-2026-10-20-12ba7bc6731a007d.pdf) | [Markdown](markdown/reports/R49490v2-2026-10-20-12ba7bc6731a007d.md) |
 | 2026-12-04 | 2026-11-30 | IN12591 v4 | Preterm Infant Formula and Necrotizing Enterocolitis Litigation | [PDF](pdf/insights/IN12591v4-2026-11-30-a097715da9b9965e.pdf) | [Markdown](markdown/insights/IN12591v4-2026-11-30-a097715da9b9965e.md) |
-| 2026-12-03 | 2026-12-02 | R41330 v52 | National Monuments and the Antiquities Act | [PDF](pdf/reports/R41330v52-2026-12-02-507c8792bf7402c9.pdf) | [Markdown](markdown/reports/R41330v52-2026-12-02-507c8792bf7402c9.md) |
-| 2026-12-03 | 2026-12-02 | RL30959 v24 | Presidential Appointee Positions Requiring Senate Confirmation and Committees Handling Nominations | [PDF](pdf/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.pdf) | [Markdown](markdown/reports/RL30959v24-2026-12-02-bbdb8be8ce3e8940.md) |
-| 2026-12-03 | 2026-12-01 | R49506 v5 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections | [PDF](pdf/reports/R49506v5-2026-12-01-1e3349965246f3d8.pdf) | [Markdown](markdown/reports/R49506v5-2026-12-01-1e3349965246f3d8.md) |
-| 2026-12-03 | 2026-12-02 | IF13364 v1 | Social Security Solvency | [PDF](pdf/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.pdf) | [Markdown](markdown/in-focus/IF13364v1-2026-12-02-b2f507e90ff3d0a3.md) |
-| 2026-12-03 | 2026-12-02 | IF12023 v9 | Farm Bill Primer: Agricultural Research and Extension | [PDF](pdf/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.pdf) | [Markdown](markdown/in-focus/IF12023v9-2026-12-02-83c67842935f51dc.md) |
-| 2026-12-03 | 2026-12-01 | R49525 v3 | Categorical Eligibility in the Supplemental Nutrition Assistance Program (SNAP) and the 2026 USDA Proposed Rule: In Brief | [PDF](pdf/reports/R49525v3-2026-12-01-1390cc0ed8020d51.pdf) | [Markdown](markdown/reports/R49525v3-2026-12-01-1390cc0ed8020d51.md) |
-| 2026-12-03 | 2026-12-01 | IF13363 v2 | Data on Elective Deferrals in Defined Contribution Plans | [PDF](pdf/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.pdf) | [Markdown](markdown/in-focus/IF13363v2-2026-12-01-50e244da21a2ca10.md) |
-| 2026-12-03 | 2026-10-20 | IF13331 v2 | Geothermal Resources for Energy Development in the United States | [PDF](pdf/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.pdf) | [Markdown](markdown/in-focus/IF13331v2-2026-10-20-a91ca3f30b56721e.md) |
