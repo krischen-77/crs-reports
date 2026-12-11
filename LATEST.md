@@ -1,5 +1,3 @@
-**Official-current verification: 77/77. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-04 to 2026-12-11**. Older archived files are retained.
@@ -77,8 +75,8 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-10 | 2025-09-26 | R48724 v3 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v3-2025-09-26-efa381404c19854b.pdf) | [Markdown](markdown/reports/R48724v3-2025-09-26-efa381404c19854b.md) |
-| 2026-12-10 | 2025-07-14 | R41153 v217 | Changes in the Arctic: Background and Issues for Congress | [PDF](pdf/reports/R41153v217-2025-07-14-415463dde1fda591.pdf) | [Markdown](markdown/reports/R41153v217-2025-07-14-415463dde1fda591.md) |
+| 2026-12-11 | 2025-09-26 | R48724 v3 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v3-2025-09-26-efa381404c19854b.pdf) | [Markdown](markdown/reports/R48724v3-2025-09-26-efa381404c19854b.md) |
+| 2026-12-11 | 2025-07-14 | R41153 v217 | Changes in the Arctic: Background and Issues for Congress | [PDF](pdf/reports/R41153v217-2025-07-14-415463dde1fda591.pdf) | [Markdown](markdown/reports/R41153v217-2025-07-14-415463dde1fda591.md) |
 | 2026-12-09 | 2026-05-21 | R48953 v2 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.pdf) | [Markdown](markdown/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.md) |
 | 2026-12-09 | 2026-12-03 | IF10515 v26 | Defense Primer: The NDAA Process | [PDF](pdf/in-focus/IF10515v26-2026-12-03-34516d666855231d.pdf) | [Markdown](markdown/in-focus/IF10515v26-2026-12-03-34516d666855231d.md) |
 | 2026-12-08 | 2026-10-30 | R49498 v7 | Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Analysis of National Historic Preservation Act Provisions | [PDF](pdf/reports/R49498v7-2026-10-30-7b1430e66e05348e.pdf) | [Markdown](markdown/reports/R49498v7-2026-10-30-7b1430e66e05348e.md) |
