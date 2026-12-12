@@ -1,9 +1,15 @@
+**Official-current verification: 73/73. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-05 to 2026-12-12**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-11 | R49056 v5 | Reserve Component Duty Statuses: Background and Issues for Congress | [PDF](pdf/reports/R49056v5-2026-12-11-155bc4ab1e8940bd.pdf) | [Markdown](markdown/reports/R49056v5-2026-12-11-155bc4ab1e8940bd.md) |
+| 2026-12-11 | R48642 v11 | U.S. Export Controls and China: Advanced Semiconductors | [PDF](pdf/reports/R48642v11-2026-12-11-1b07af2a1cb31af0.pdf) | [Markdown](markdown/reports/R48642v11-2026-12-11-1b07af2a1cb31af0.md) |
+| 2026-12-11 | R48574 v7 | FY2025 Budget Reconciliation Law: Title I, Farm Safety Net and Miscellaneous Provisions | [PDF](pdf/reports/R48574v7-2026-12-11-5e9858a678866c63.pdf) | [Markdown](markdown/reports/R48574v7-2026-12-11-5e9858a678866c63.md) |
+| 2026-12-11 | R44948 v20 | Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI): Eligibility, Benefits, and Financing | [PDF](pdf/reports/R44948v20-2026-12-11-535170a3763a3b2c.pdf) | [Markdown](markdown/reports/R44948v20-2026-12-11-535170a3763a3b2c.md) |
 | 2026-12-11 | IN12684 v8 | Changes to CDC Vaccine Recommendations in 2025 and 2026 | [PDF](pdf/insights/IN12684v8-2026-12-11-442a74ada284fba9.pdf) | [Markdown](markdown/insights/IN12684v8-2026-12-11-442a74ada284fba9.md) |
 | 2026-12-11 | IF13375 v1 | Small Business Legal Structures and Federal Program Access | [PDF](pdf/in-focus/IF13375v1-2026-12-11-3ff92599d72579c7.pdf) | [Markdown](markdown/in-focus/IF13375v1-2026-12-11-3ff92599d72579c7.md) |
 | 2026-12-11 | IF13374 v2 | Pricing Mortgages and Mortgage-Backed Securities (MBS): A Primer | [PDF](pdf/in-focus/IF13374v2-2026-12-11-c4f8dc7a0dd6845f.pdf) | [Markdown](markdown/in-focus/IF13374v2-2026-12-11-c4f8dc7a0dd6845f.md) |
@@ -11,8 +17,10 @@ Publication-date window (inclusive): **2026-12-05 to 2026-12-12**. Older archive
 | 2026-12-11 | IF12040 v38 | U.S. Security Assistance to Ukraine Since 2022 | [PDF](pdf/in-focus/IF12040v38-2026-12-11-cfc3b7735630017c.pdf) | [Markdown](markdown/in-focus/IF12040v38-2026-12-11-cfc3b7735630017c.md) |
 | 2026-12-11 | IF10931 v14 | U.S. Trade Relations with the European Union | [PDF](pdf/in-focus/IF10931v14-2026-12-11-93e44b57d37f38f0.pdf) | [Markdown](markdown/in-focus/IF10931v14-2026-12-11-93e44b57d37f38f0.md) |
 | 2026-12-11 | IF10404 v61 | Iraq | [PDF](pdf/in-focus/IF10404v61-2026-12-11-0f03a0d25fb3e822.pdf) | [Markdown](markdown/in-focus/IF10404v61-2026-12-11-0f03a0d25fb3e822.md) |
+| 2026-12-10 | RL34498 v37 | Federal Individual Income Tax Brackets, Standard Deductions, and Personal Exemption: 1988 to 2027 | [PDF](pdf/reports/RL34498v37-2026-12-10-8608921fed2e9a9f.pdf) | [Markdown](markdown/reports/RL34498v37-2026-12-10-8608921fed2e9a9f.md) |
 | 2026-12-10 | RL34498 v36 | Federal Individual Income Tax Brackets, Standard Deductions, and Personal Exemption: 1988 to 2027 | [PDF](pdf/reports/RL34498v36-2026-12-10-a0c5d39b2f613961.pdf) | [Markdown](markdown/reports/RL34498v36-2026-12-10-a0c5d39b2f613961.md) |
 | 2026-12-10 | RL30725 v36 | The First Day of a New Congress: A Guide to Proceedings on the House Floor | [PDF](pdf/reports/RL30725v36-2026-12-10-5e3a576f8ff39cbd.pdf) | [Markdown](markdown/reports/RL30725v36-2026-12-10-5e3a576f8ff39cbd.md) |
+| 2026-12-10 | R49533 v2 | Climate Change Provisions in the Inflation Reduction Act as Amended by the One Big Beautiful Bill Act | [PDF](pdf/reports/R49533v2-2026-12-10-2d80b25b52a1adbd.pdf) | [Markdown](markdown/reports/R49533v2-2026-12-10-2d80b25b52a1adbd.md) |
 | 2026-12-10 | R49533 v1 | Climate Change Provisions in the Inflation Reduction Act as Amended by the One Big Beautiful Bill Act | [PDF](pdf/reports/R49533v1-2026-12-10-38667c976e2a7de5.pdf) | [Markdown](markdown/reports/R49533v1-2026-12-10-38667c976e2a7de5.md) |
 | 2026-12-10 | R44425 v33 | Health Insurance Premium Tax Credit and Cost-Sharing Reductions | [PDF](pdf/reports/R44425v33-2026-12-10-4193a6ab3c834dda.pdf) | [Markdown](markdown/reports/R44425v33-2026-12-10-4193a6ab3c834dda.md) |
 | 2026-12-10 | LSB11445 v6 | Food Additives and GRAS Substances: A Legal Framework | [PDF](pdf/sidebars/LSB11445v6-2026-12-10-5cf93ffe57e74d6a.pdf) | [Markdown](markdown/sidebars/LSB11445v6-2026-12-10-5cf93ffe57e74d6a.md) |
@@ -29,8 +37,10 @@ Publication-date window (inclusive): **2026-12-05 to 2026-12-12**. Older archive
 | 2026-12-09 | IG10075 v5 | How Federal Grant Funds Flow | [PDF](pdf/infographics/IG10075v5-2026-12-09-e8da450c1ff29d63.pdf) | [Markdown](markdown/infographics/IG10075v5-2026-12-09-e8da450c1ff29d63.md) |
 | 2026-12-09 | IF13371 v2 | Executive Branch Reviews of U.S. Nuclear Weapons Policy: Background and Considerations for Congress | [PDF](pdf/in-focus/IF13371v2-2026-12-09-595f77ee0026586a.pdf) | [Markdown](markdown/in-focus/IF13371v2-2026-12-09-595f77ee0026586a.md) |
 | 2026-12-09 | IF13371 v1 | Executive Branch Reviews of U.S. Nuclear Weapons Policy: Background and Considerations for Congress | [PDF](pdf/in-focus/IF13371v1-2026-12-09-f2f5981885e4cd5b.pdf) | [Markdown](markdown/in-focus/IF13371v1-2026-12-09-f2f5981885e4cd5b.md) |
+| 2026-12-09 | IF10685 v21 | Defense Primer: Military Officers | [PDF](pdf/in-focus/IF10685v21-2026-12-09-089f7ffc4577053e.pdf) | [Markdown](markdown/in-focus/IF10685v21-2026-12-09-089f7ffc4577053e.md) |
 | 2026-12-09 | IF10685 v20 | Defense Primer: Military Officers | [PDF](pdf/in-focus/IF10685v20-2026-12-09-8c009ccceb7e7eb9.pdf) | [Markdown](markdown/in-focus/IF10685v20-2026-12-09-8c009ccceb7e7eb9.md) |
 | 2026-12-09 | IF10246 v27 | U.S.-North Korea Relations | [PDF](pdf/in-focus/IF10246v27-2026-12-09-088e9a41c39ea361.pdf) | [Markdown](markdown/in-focus/IF10246v27-2026-12-09-088e9a41c39ea361.md) |
+| 2026-12-09 | IF10246 v28 | U.S.-North Korea Relations | [PDF](pdf/in-focus/IF10246v28-2026-12-09-14b7b2c5fe14281a.pdf) | [Markdown](markdown/in-focus/IF10246v28-2026-12-09-14b7b2c5fe14281a.md) |
 | 2026-12-08 | RS20722 v32 | The First Day of a New Congress: A Guide to Proceedings on the Senate Floor | [PDF](pdf/reports/RS20722v32-2026-12-08-9ae6de6c7e0ee690.pdf) | [Markdown](markdown/reports/RS20722v32-2026-12-08-9ae6de6c7e0ee690.md) |
 | 2026-12-08 | R49532 v2 | Long-Duration Energy Storage and the Electric Grid: Considerations for Congress | [PDF](pdf/reports/R49532v2-2026-12-08-4e53bf08b96b112c.pdf) | [Markdown](markdown/reports/R49532v2-2026-12-08-4e53bf08b96b112c.md) |
 | 2026-12-08 | R49532 v1 | Long-Duration Energy Storage and the Electric Grid: Considerations for Congress | [PDF](pdf/reports/R49532v1-2026-12-08-670b41ffdc1dfe9b.pdf) | [Markdown](markdown/reports/R49532v1-2026-12-08-670b41ffdc1dfe9b.md) |
@@ -53,6 +63,7 @@ Publication-date window (inclusive): **2026-12-05 to 2026-12-12**. Older archive
 | 2026-12-07 | R49531 v1 | Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions | [PDF](pdf/reports/R49531v1-2026-12-07-8b18980b1ab419d8.pdf) | [Markdown](markdown/reports/R49531v1-2026-12-07-8b18980b1ab419d8.md) |
 | 2026-12-07 | LSB11506 v1 | Congressional Court Watcher: Circuit Splits from November 2026 | [PDF](pdf/sidebars/LSB11506v1-2026-12-07-050b8b0e3cff1af0.pdf) | [Markdown](markdown/sidebars/LSB11506v1-2026-12-07-050b8b0e3cff1af0.md) |
 | 2026-12-07 | IF13373 v1 | Implications of AI Math Research for Encryption: Considerations for Policymakers | [PDF](pdf/in-focus/IF13373v1-2026-12-07-5d893b741a3d0d0e.pdf) | [Markdown](markdown/in-focus/IF13373v1-2026-12-07-5d893b741a3d0d0e.md) |
+| 2026-12-07 | IF13373 v2 | Implications of AI Math Research for Encryption: Considerations for Policymakers | [PDF](pdf/in-focus/IF13373v2-2026-12-07-9c0799605fcd4e27.pdf) | [Markdown](markdown/in-focus/IF13373v2-2026-12-07-9c0799605fcd4e27.md) |
 | 2026-12-07 | IF11529 v15 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.pdf) | [Markdown](markdown/in-focus/IF11529v15-2026-12-07-44b93c6774caecbb.md) |
 | 2026-12-07 | IF11529 v17 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v17-2026-12-07-936e39d621755336.pdf) | [Markdown](markdown/in-focus/IF11529v17-2026-12-07-936e39d621755336.md) |
 | 2026-12-07 | IF11529 v16 | A Brief Overview of FEMA’s Public Assistance Program | [PDF](pdf/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.pdf) | [Markdown](markdown/in-focus/IF11529v16-2026-12-07-d74dc9d6829c2895.md) |
@@ -67,10 +78,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-11 | 2026-08-03 | R49056 v3 | Reserve Component Duty Statuses: Background and Issues for Congress | [PDF](pdf/reports/R49056v3-2026-08-03-dcc634cd7c15fa52.pdf) | [Markdown](markdown/reports/R49056v3-2026-08-03-dcc634cd7c15fa52.md) |
 | 2026-12-11 | 2025-09-26 | R48724 v3 | Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law | [PDF](pdf/reports/R48724v3-2025-09-26-efa381404c19854b.pdf) | [Markdown](markdown/reports/R48724v3-2025-09-26-efa381404c19854b.md) |
-| 2026-12-11 | 2026-12-02 | R48642 v10 | U.S. Export Controls and China: Advanced Semiconductors | [PDF](pdf/reports/R48642v10-2026-12-02-2438a763f247482c.pdf) | [Markdown](markdown/reports/R48642v10-2026-12-02-2438a763f247482c.md) |
-| 2026-12-11 | 2025-06-23 | R48574 v4 | One Big Beautiful Bill Act (H.R. 1): Title I, Farm Safety Net and Miscellaneous Provisions | [PDF](pdf/reports/R48574v4-2025-06-23-4923e5c168c1e9dc.pdf) | [Markdown](markdown/reports/R48574v4-2025-06-23-4923e5c168c1e9dc.md) |
 | 2026-12-09 | 2026-12-04 | R48956 v9 | National Security, Department of State, and Related Programs: FY2027 Budget and Appropriations | [PDF](pdf/reports/R48956v9-2026-12-04-3b64ff73fb0bf120.pdf) | [Markdown](markdown/reports/R48956v9-2026-12-04-3b64ff73fb0bf120.md) |
 | 2026-12-09 | 2026-05-21 | R48953 v2 | FY2025 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA) | [PDF](pdf/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.pdf) | [Markdown](markdown/reports/R48953v2-2026-05-21-c16fb18a8f6e612c.md) |
 | 2026-12-09 | 2026-12-04 | R48472 v11 | The Highway Trust Fund’s Highway Account | [PDF](pdf/reports/R48472v11-2026-12-04-00a6a621d5e353ad.pdf) | [Markdown](markdown/reports/R48472v11-2026-12-04-00a6a621d5e353ad.md) |
