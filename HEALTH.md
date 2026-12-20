@@ -2,7 +2,7 @@
 
 **UNHEALTHY**
 
-Watchdog checked UTC: 2026-12-19T22:22:46.500613+00:00
+Watchdog checked UTC: 2026-12-20T01:07:29.394470+00:00
 
 Monitor commits are NOT source refreshes. No new reports can be normal; stale verification is not.
 
@@ -14,15 +14,11 @@ Monitor commits are NOT source refreshes. No new reports can be normal; stale ve
 
 ## Findings
 
-crs-backup.yml: no verified refresh within 26 hours
-official-reconcile.yml: no verified refresh within 26 hours
-coverage-audit.yml: no verified refresh within 26 hours
-crs-backup.yml: latest run failure
 Collector has unresolved required failures
 
 ## Recovery
 
-Retry cooldown/cap active; failure remains visible
+No recovery dispatch required.
 
 Hourly checks; overdue after 26 hours; retry at most once per stage per six hours and four times total per 24 hours.
 A GitHub-wide outage can also stop this watchdog. External monitoring is a separate safety net.
