@@ -1,31 +1,30 @@
 {
   "result": "unhealthy",
   "errors": [
+    "crs-backup.yml: no verified refresh within 26 hours",
+    "official-reconcile.yml: no verified refresh within 26 hours",
+    "coverage-audit.yml: no verified refresh within 26 hours",
+    "crs-backup.yml: latest run failure",
     "Collector has unresolved required failures"
   ],
-  "checked_at": "2026-12-23T02:40:22.975297+00:00",
+  "checked_at": "2026-12-23T02:50:08.550701+00:00",
   "monitor_result": "completed",
-  "notices": [
-    "Pipeline is running; do not launch duplicate work",
-    "Two-hour recovery grace for old success timestamps; completion is not yet verified"
-  ],
-  "recovery_stage": null,
+  "notices": [],
+  "recovery_stage": "crs-backup.yml",
   "source_times": {
     "crs-backup.yml": "2026-11-16T02:15:21.477049+00:00",
     "official-reconcile.yml": "2026-12-12T03:38:18.514073+00:00",
     "coverage-audit.yml": "2026-12-12T03:42:46.566520+00:00"
   },
-  "active_stages": [
-    "crs-backup.yml"
-  ],
+  "active_stages": [],
   "latest_runs": {
     "crs-backup.yml": {
       "id": 51229085647,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "failure",
       "html_url": "https://github.com/krischen-77/crs-reports/actions/runs/51229085647",
       "run_started_at": "2026-12-23T02:32:48Z",
-      "updated_at": "2026-12-23T02:40:20Z"
+      "updated_at": "2026-12-23T02:49:39Z"
     },
     "official-reconcile.yml": {
       "id": 48925443316,
@@ -44,6 +43,7 @@
       "updated_at": "2026-12-12T03:42:56Z"
     }
   },
+  "recovery_action": "Retry cooldown/cap active; failure remains visible",
   "daily_delivery": {
     "date_beijing": "2026-12-22",
     "new_original_versions": 0,
@@ -54,7 +54,7 @@
   "notification_required": true,
   "notification_policy": "Recoverable partial results remain visible and retryable, but do not fail Actions. Alert on integrity loss, disabled/stalled workflows, no successful refresh/verification for 26h, persistent required failures, or once per completed Beijing day with zero new originals.",
   "alert_issue": "https://github.com/krischen-77/crs-reports/issues/1",
-  "github_run_id": "51230263608",
+  "github_run_id": "51231755767",
   "stale_after_hours": 26,
   "recovery_due_hours": 14,
   "retry_cooldown_hours": 6,
