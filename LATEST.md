@@ -1,3 +1,5 @@
+**Official-current verification: 198/204. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-29**. Older archived files are retained.
@@ -5,15 +7,18 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-29**. Older archive
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
 | 2026-12-29 | RS22294 v34 | Social Security Survivors Benefits | [PDF](pdf/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.pdf) | [Markdown](markdown/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.md) |
+| 2026-12-29 | R49544 v2 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v2-2026-12-29-7f4ffb1642530870.pdf) | [Markdown](markdown/reports/R49544v2-2026-12-29-7f4ffb1642530870.md) |
 | 2026-12-29 | R49544 v1 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v1-2026-12-29-fc3760b34246748d.pdf) | [Markdown](markdown/reports/R49544v1-2026-12-29-fc3760b34246748d.md) |
 | 2026-12-29 | R49543 v1 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v1-2026-12-29-2e7c16df72a9d831.pdf) | [Markdown](markdown/reports/R49543v1-2026-12-29-2e7c16df72a9d831.md) |
 | 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-29 | R49542 v1 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.pdf) | [Markdown](markdown/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.md) |
 | 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
 | 2026-12-29 | IF13382 v1 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.pdf) | [Markdown](markdown/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.md) |
+| 2026-12-29 | IF12622 v4 | Defense Primer: U.S. Air Force | [PDF](pdf/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.pdf) | [Markdown](markdown/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.md) |
 | 2026-12-29 | IF10997 v25 | U.S.-Mexico-Canada Agreement (USMCA) | [PDF](pdf/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.pdf) | [Markdown](markdown/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.md) |
 | 2026-12-29 | IF10571 v14 | Defense Primer: Organization of U.S. Ground Forces | [PDF](pdf/in-focus/IF10571v14-2026-12-29-71a630d2b4fb695e.pdf) | [Markdown](markdown/in-focus/IF10571v14-2026-12-29-71a630d2b4fb695e.md) |
 | 2026-12-29 | IF10454 v9 | United Nations Issues: Appointing the UN Secretary-General | [PDF](pdf/in-focus/IF10454v9-2026-12-29-7058137d74f94413.pdf) | [Markdown](markdown/in-focus/IF10454v9-2026-12-29-7058137d74f94413.md) |
+| 2026-12-29 | IF10275 v94 | Taiwan: Background and U.S. Relations | [PDF](pdf/in-focus/IF10275v94-2026-12-29-7f8b16c96a8aecd8.pdf) | [Markdown](markdown/in-focus/IF10275v94-2026-12-29-7f8b16c96a8aecd8.md) |
 | 2026-12-28 | R49541 v1 | Department of Homeland Security Appropriations: Reconciliation Funding | [PDF](pdf/reports/R49541v1-2026-12-28-3f8dc7d8931b9d6f.pdf) | [Markdown](markdown/reports/R49541v1-2026-12-28-3f8dc7d8931b9d6f.md) |
 | 2026-12-28 | R47682 v7 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v7-2026-12-28-644d16ab04bc55ae.pdf) | [Markdown](markdown/reports/R47682v7-2026-12-28-644d16ab04bc55ae.md) |
 | 2026-12-28 | R44726 v9 | Constituent Services: Overview and Resources | [PDF](pdf/reports/R44726v9-2026-12-28-bc8be1f660e5de47.pdf) | [Markdown](markdown/reports/R44726v9-2026-12-28-bc8be1f660e5de47.md) |
@@ -22,10 +27,12 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-29**. Older archive
 | 2026-12-28 | IN12769 v1 | Environmental Review of HUD-Assisted Projects: Recent Actions | [PDF](pdf/insights/IN12769v1-2026-12-28-e3d446e42d503173.pdf) | [Markdown](markdown/insights/IN12769v1-2026-12-28-e3d446e42d503173.md) |
 | 2026-12-28 | IF13183 v3 | Federal Grant Pass-Through Entity Oversight of Subrecipients | [PDF](pdf/in-focus/IF13183v3-2026-12-28-c1f8a66e29e0243d.pdf) | [Markdown](markdown/in-focus/IF13183v3-2026-12-28-c1f8a66e29e0243d.md) |
 | 2026-12-28 | IF13138 v3 | Uniform Guidance for Federal Grants: An Overview | [PDF](pdf/in-focus/IF13138v3-2026-12-28-ba6752a1ada6d549.pdf) | [Markdown](markdown/in-focus/IF13138v3-2026-12-28-ba6752a1ada6d549.md) |
+| 2026-12-28 | IF13138 v4 | Uniform Guidance for Federal Grants: An Overview | [PDF](pdf/in-focus/IF13138v4-2026-12-28-df613be4952c94a4.pdf) | [Markdown](markdown/in-focus/IF13138v4-2026-12-28-df613be4952c94a4.md) |
 | 2026-12-28 | IF13125 v2 | Procurement Guidance for Federal Grants | [PDF](pdf/in-focus/IF13125v2-2026-12-28-7b3f2485df29c6d8.pdf) | [Markdown](markdown/in-focus/IF13125v2-2026-12-28-7b3f2485df29c6d8.md) |
 | 2026-12-28 | IF13106 v4 | Federal Grant Closeout | [PDF](pdf/in-focus/IF13106v4-2026-12-28-95afcb9366f9fe2c.pdf) | [Markdown](markdown/in-focus/IF13106v4-2026-12-28-95afcb9366f9fe2c.md) |
 | 2026-12-28 | IF12044 v11 | The U.S. Department of State | [PDF](pdf/in-focus/IF12044v11-2026-12-28-c9d49a978c5c7a8b.pdf) | [Markdown](markdown/in-focus/IF12044v11-2026-12-28-c9d49a978c5c7a8b.md) |
 | 2026-12-28 | IF10613 v19 | The Foreign Terrorist Organization (FTO) List | [PDF](pdf/in-focus/IF10613v19-2026-12-28-1d06280fe55a95b5.pdf) | [Markdown](markdown/in-focus/IF10613v19-2026-12-28-1d06280fe55a95b5.md) |
+| 2026-12-28 | IF10613 v20 | The Foreign Terrorist Organization (FTO) List | [PDF](pdf/in-focus/IF10613v20-2026-12-28-e111d8736b24ecd9.pdf) | [Markdown](markdown/in-focus/IF10613v20-2026-12-28-e111d8736b24ecd9.md) |
 | 2026-12-28 | IF10571 v13 | Defense Primer: Organization of U.S. Ground Forces | [PDF](pdf/in-focus/IF10571v13-2026-12-28-5db211e79f655191.pdf) | [Markdown](markdown/in-focus/IF10571v13-2026-12-28-5db211e79f655191.md) |
 | 2026-12-23 | R49520 v4 | Taxing AI: Alternative Approaches | [PDF](pdf/reports/R49520v4-2026-12-23-3782170b13c22260.pdf) | [Markdown](markdown/reports/R49520v4-2026-12-23-3782170b13c22260.md) |
 | 2026-12-23 | R43997 v16 | Deferred Maintenance of Federal Land Management Agencies: FY2016-FY2025 Estimates and Issues | [PDF](pdf/reports/R43997v16-2026-12-23-13d57ec35e96cb81.pdf) | [Markdown](markdown/reports/R43997v16-2026-12-23-13d57ec35e96cb81.md) |
@@ -180,7 +187,6 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-12-29 | 2025-08-04 | IN12021 v10 | Corps Water Infrastructure Financing Program (CWIFP) | [PDF](pdf/insights/IN12021v10-2025-08-04-f6d3522e0cd5a190.pdf) | [Markdown](markdown/insights/IN12021v10-2025-08-04-f6d3522e0cd5a190.md) |
 | 2026-12-29 | 2026-04-10 | IF13202 v2 | Section 408 Permission to Alter Army Corps Works: Developments and Congressional Considerations | [PDF](pdf/in-focus/IF13202v2-2026-04-10-6e8a5d4e03c9e67d.pdf) | [Markdown](markdown/in-focus/IF13202v2-2026-04-10-6e8a5d4e03c9e67d.md) |
 | 2026-12-29 | 2026-09-01 | IF12635 v12 | Continuing Authorities Programs (CAPs) of the U.S. Army Corps of Engineers | [PDF](pdf/in-focus/IF12635v12-2026-09-01-ecfeb3d0da759bfd.pdf) | [Markdown](markdown/in-focus/IF12635v12-2026-09-01-ecfeb3d0da759bfd.md) |
-| 2026-12-29 | 2025-08-11 | IF12622 v2 | Defense Primer: The United States Air Force | [PDF](pdf/in-focus/IF12622v2-2025-08-11-adce93fbe0fc086e.pdf) | [Markdown](markdown/in-focus/IF12622v2-2025-08-11-adce93fbe0fc086e.md) |
 | 2026-12-24 | 2026-04-08 | R46961 v8 | Social Security Coverage of State and Local Government Employees | [PDF](pdf/reports/R46961v8-2026-04-08-a62818b9573d8f7e.pdf) | [Markdown](markdown/reports/R46961v8-2026-04-08-a62818b9573d8f7e.md) |
 | 2026-12-24 | 2026-09-02 | IN12734 v2 | U.S.-Canada Relations: Current Tensions and Issues for Congress | [PDF](pdf/insights/IN12734v2-2026-09-02-d12c624d604ac4ba.pdf) | [Markdown](markdown/insights/IN12734v2-2026-09-02-d12c624d604ac4ba.md) |
 | 2026-12-24 | 2026-02-03 | IN12649 v5 | FY2026 NDAA: TRICARE Reimbursement to Children’s Hospitals | [PDF](pdf/insights/IN12649v5-2026-02-03-5e7a2e5eb6b18d8b.pdf) | [Markdown](markdown/insights/IN12649v5-2026-02-03-5e7a2e5eb6b18d8b.md) |
