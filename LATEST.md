@@ -1,10 +1,17 @@
+**Official-current verification: 196/202. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-29**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-29 | RS22294 v34 | Social Security Survivors Benefits | [PDF](pdf/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.pdf) | [Markdown](markdown/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.md) |
+| 2026-12-29 | R49544 v1 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v1-2026-12-29-fc3760b34246748d.pdf) | [Markdown](markdown/reports/R49544v1-2026-12-29-fc3760b34246748d.md) |
+| 2026-12-29 | R49543 v1 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v1-2026-12-29-2e7c16df72a9d831.pdf) | [Markdown](markdown/reports/R49543v1-2026-12-29-2e7c16df72a9d831.md) |
+| 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-29 | R49542 v1 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.pdf) | [Markdown](markdown/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.md) |
+| 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
 | 2026-12-29 | IF10997 v25 | U.S.-Mexico-Canada Agreement (USMCA) | [PDF](pdf/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.pdf) | [Markdown](markdown/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.md) |
 | 2026-12-29 | IF10571 v14 | Defense Primer: Organization of U.S. Ground Forces | [PDF](pdf/in-focus/IF10571v14-2026-12-29-71a630d2b4fb695e.pdf) | [Markdown](markdown/in-focus/IF10571v14-2026-12-29-71a630d2b4fb695e.md) |
 | 2026-12-29 | IF10454 v9 | United Nations Issues: Appointing the UN Secretary-General | [PDF](pdf/in-focus/IF10454v9-2026-12-29-7058137d74f94413.pdf) | [Markdown](markdown/in-focus/IF10454v9-2026-12-29-7058137d74f94413.md) |
@@ -160,20 +167,18 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-29 | 2022-05-16 | RS22294 v28 | Social Security Survivors Benefits | [PDF](pdf/reports/RS22294v28-2022-05-16-733e1c810bbcf93c.pdf) | [Markdown](markdown/reports/RS22294v28-2022-05-16-733e1c810bbcf93c.md) |
 | 2026-12-29 | 2026-11-06 | IN12755 v2 | FY2027 Proposed Military Construction Appropriations: A Summary | [PDF](pdf/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.pdf) | [Markdown](markdown/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.md) |
-| 2026-12-29 | 2026-08-31 | IN12733 v1 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v1-2026-08-31-94e95cb419277a58.pdf) | [Markdown](markdown/insights/IN12733v1-2026-08-31-94e95cb419277a58.md) |
+| 2026-12-29 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-29 | 2026-08-13 | IN12729 v2 | Legacy Restoration Fund for Deferred Maintenance: 119th Congress Reauthorization Bills | [PDF](pdf/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.pdf) | [Markdown](markdown/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.md) |
-| 2026-12-29 | 2026-03-02 | IN12664 v1 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v1-2026-03-02-edea40a9c454eca9.pdf) | [Markdown](markdown/insights/IN12664v1-2026-03-02-edea40a9c454eca9.md) |
-| 2026-12-29 | 2025-07-28 | IN12588 v5 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v5-2025-07-28-b2c6d26d822532e7.pdf) | [Markdown](markdown/insights/IN12588v5-2025-07-28-b2c6d26d822532e7.md) |
+| 2026-12-29 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
+| 2026-12-29 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
 | 2026-12-29 | 2026-04-17 | IN12516 v12 | NIH Indirect Costs Policy for Research Grants: Recent Developments | [PDF](pdf/insights/IN12516v12-2026-04-17-dbaa89fb697f8c00.pdf) | [Markdown](markdown/insights/IN12516v12-2026-04-17-dbaa89fb697f8c00.md) |
-| 2026-12-29 | 2025-01-24 | IN12492 v1 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v1-2025-01-24-83ee8ec7dda8d301.pdf) | [Markdown](markdown/insights/IN12492v1-2025-01-24-83ee8ec7dda8d301.md) |
+| 2026-12-29 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-29 | 2025-01-16 | IN12486 v3 | The Vaccine Adverse Events Reporting System: Understanding the Data | [PDF](pdf/insights/IN12486v3-2025-01-16-48ae9c6c2d87bf43.pdf) | [Markdown](markdown/insights/IN12486v3-2025-01-16-48ae9c6c2d87bf43.md) |
-| 2026-12-29 | 2025-06-12 | IN12468 v4 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v4-2025-06-12-ba29564b30d9027f.pdf) | [Markdown](markdown/insights/IN12468v4-2025-06-12-ba29564b30d9027f.md) |
+| 2026-12-29 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |
 | 2026-12-29 | 2025-11-21 | IN12378 v5 | Desalination: Converting Saline Water into a Municipal Water Source | [PDF](pdf/insights/IN12378v5-2025-11-21-f1bda1866bbe0c1b.pdf) | [Markdown](markdown/insights/IN12378v5-2025-11-21-f1bda1866bbe0c1b.md) |
-| 2026-12-29 | 2023-08-01 | IN12086 v3 | Xylazine: Considerations for Federal Control | [PDF](pdf/insights/IN12086v3-2023-08-01-0116ddd9c8257d1a.pdf) | [Markdown](markdown/insights/IN12086v3-2023-08-01-0116ddd9c8257d1a.md) |
+| 2026-12-29 | 2023-08-01 | IN12086 v4 | Xylazine: Considerations for Federal Control | [PDF](pdf/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.pdf) | [Markdown](markdown/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.md) |
 | 2026-12-29 | 2025-08-04 | IN12021 v10 | Corps Water Infrastructure Financing Program (CWIFP) | [PDF](pdf/insights/IN12021v10-2025-08-04-f6d3522e0cd5a190.pdf) | [Markdown](markdown/insights/IN12021v10-2025-08-04-f6d3522e0cd5a190.md) |
-| 2026-12-29 | 2026-09-11 | IN10835 v61 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v61-2026-09-11-006dc776edb147a4.pdf) | [Markdown](markdown/insights/IN10835v61-2026-09-11-006dc776edb147a4.md) |
 | 2026-12-29 | 2026-04-10 | IF13202 v2 | Section 408 Permission to Alter Army Corps Works: Developments and Congressional Considerations | [PDF](pdf/in-focus/IF13202v2-2026-04-10-6e8a5d4e03c9e67d.pdf) | [Markdown](markdown/in-focus/IF13202v2-2026-04-10-6e8a5d4e03c9e67d.md) |
 | 2026-12-29 | 2026-09-01 | IF12635 v12 | Continuing Authorities Programs (CAPs) of the U.S. Army Corps of Engineers | [PDF](pdf/in-focus/IF12635v12-2026-09-01-ecfeb3d0da759bfd.pdf) | [Markdown](markdown/in-focus/IF12635v12-2026-09-01-ecfeb3d0da759bfd.md) |
 | 2026-12-24 | 2026-04-08 | R46961 v8 | Social Security Coverage of State and Local Government Employees | [PDF](pdf/reports/R46961v8-2026-04-08-a62818b9573d8f7e.pdf) | [Markdown](markdown/reports/R46961v8-2026-04-08-a62818b9573d8f7e.md) |
