@@ -1,19 +1,19 @@
 {
-  "active_update_candidates": 202,
+  "active_update_candidates": 204,
   "active_updates_with_older_publication": 94,
   "api_remaining_quota": 0,
   "api_requests": 10,
   "archive_start_inclusive": "2026-09-17",
-  "attempted_versions": 200,
-  "candidate_reports": 203,
-  "catalog_reports": 23715,
+  "attempted_versions": 202,
+  "candidate_reports": 205,
+  "catalog_reports": 23716,
   "deferred_official_format_ids": [],
   "errors": [
     "IR10000: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10000: official detail advertises no supported original format",
     "IR10001: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10001: official detail advertises no supported original format",
     "IR10002: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10002: official detail advertises no supported original format",
     "IR10003: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10003: official detail advertises no supported original format",
-    "IR10004: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10004: official detail advertises no supported original format",
+    "IR10004: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10005: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49542: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49543: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
@@ -22,35 +22,30 @@
     "R44948: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
     "R43755: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request"
   ],
-  "finished_at": "2026-12-29T18:11:16.201276+00:00",
+  "finished_at": "2026-12-29T21:19:40.508761+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "52582162341",
-  "historical_new_pdf_versions": 2,
-  "historical_pending_versions": 172,
+  "github_run_id": "52615540305",
+  "historical_new_pdf_versions": 1,
+  "historical_pending_versions": 170,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 18,
   "metadata_only_updates": 115,
-  "new_pdf_versions": 12,
-  "official_current_pending": 6,
-  "official_current_required": 202,
-  "official_current_verified": 196,
-  "official_new_pdf_versions": 11,
-  "official_reconciled_at": "2026-12-29T18:21:56.474400+00:00",
+  "new_pdf_versions": 3,
   "pending_reports": 10,
   "pending_versions": 4,
-  "planned_versions": 202,
-  "primary_new_pdf_versions": 10,
+  "planned_versions": 204,
+  "primary_new_pdf_versions": 2,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 12,
   "result": "failed",
-  "run_at": "2026-12-29T18:08:49.041246+00:00",
+  "run_at": "2026-12-29T21:17:20.185593+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
       "ok": true,
-      "reported_count": 317,
-      "reports": 317,
+      "reported_count": 319,
+      "reports": 319,
       "scope": "update-date window"
     },
     "everycrsreport": {
@@ -64,7 +59,7 @@
       "scope": "supplement only; feed is not the complete catalog"
     }
   },
-  "successful_versions": 198,
+  "successful_versions": 200,
   "superseded_historical_versions": [
     {
       "historical_publication": "2026-09-01",
@@ -83,10 +78,9 @@
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     }
   ],
-  "total_archived_pdf_versions": 1629,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 1178,
-  "total_pdf_bytes": 1275368427,
+  "total_archived_pdf_versions": 1632,
+  "total_html_snapshots": 1181,
+  "total_pdf_bytes": 1278307234,
   "warnings": [
     {
       "api_version": 21,
@@ -398,6 +392,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "6"
+      ]
+    },
+    {
+      "api_version": 1,
+      "id": "IF12622",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "2"
       ]
     },
     {
@@ -1236,28 +1238,7 @@
       ]
     },
     {
-      "id": "IN10835",
-      "messages": [
-        "www.congress.gov: Source bytes differ from the catalogued version checksum",
-        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
-      ]
-    },
-    {
-      "id": "IN12733",
-      "messages": [
-        "www.congress.gov: Source bytes differ from the catalogued version checksum",
-        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
-      ]
-    },
-    {
-      "id": "IN12664",
-      "messages": [
-        "www.congress.gov: Source bytes differ from the catalogued version checksum",
-        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
-      ]
-    },
-    {
-      "id": "IN12468",
+      "id": "IF12622",
       "messages": [
         "www.congress.gov: Source bytes differ from the catalogued version checksum",
         "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
@@ -1270,38 +1251,13 @@
       ]
     },
     {
-      "id": "IN12492",
-      "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
-      ]
-    },
-    {
       "id": "IN12467",
       "messages": [
         "HTML unavailable; preserve PDF and extract its text: www.congress.gov: Source bytes differ from the catalogued version checksum; www.everycrsreport.com: www.everycrsreport.com: HTTP 404"
       ]
     },
     {
-      "id": "IN12086",
-      "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: unavailable for this run after access/rate-limit response"
-      ]
-    },
-    {
-      "id": "RS22294",
-      "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: unavailable for this run after access/rate-limit response"
-      ]
-    },
-    {
-      "id": "R44247",
-      "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: unavailable for this run after access/rate-limit response"
-      ],
-      "scope": "optional historical backfill"
-    },
-    {
-      "id": "R43744",
+      "id": "R48918",
       "messages": [
         "www.congress.gov: Source bytes differ from the catalogued version checksum",
         "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
@@ -1309,7 +1265,7 @@
       "scope": "optional historical backfill"
     },
     {
-      "historical_backfill_remaining": 172,
+      "historical_backfill_remaining": 170,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
