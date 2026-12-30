@@ -1,3 +1,5 @@
+**Official-current verification: 202/208. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archived files are retained.
@@ -10,6 +12,7 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archive
 | 2026-12-29 | R49543 v1 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v1-2026-12-29-2e7c16df72a9d831.pdf) | [Markdown](markdown/reports/R49543v1-2026-12-29-2e7c16df72a9d831.md) |
 | 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-29 | R49542 v1 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.pdf) | [Markdown](markdown/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.md) |
+| 2026-12-29 | R49489 v7 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v7-2026-12-29-773b761f930b40b8.pdf) | [Markdown](markdown/reports/R49489v7-2026-12-29-773b761f930b40b8.md) |
 | 2026-12-29 | IN12772 v1 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v1-2026-12-29-c91524ee585c34ce.pdf) | [Markdown](markdown/insights/IN12772v1-2026-12-29-c91524ee585c34ce.md) |
 | 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
 | 2026-12-29 | IF13384 v1 | Safety Partnership Programs for Aviation Manufacturers | [PDF](pdf/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.pdf) | [Markdown](markdown/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.md) |
@@ -21,6 +24,7 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archive
 | 2026-12-29 | IF10454 v9 | United Nations Issues: Appointing the UN Secretary-General | [PDF](pdf/in-focus/IF10454v9-2026-12-29-7058137d74f94413.pdf) | [Markdown](markdown/in-focus/IF10454v9-2026-12-29-7058137d74f94413.md) |
 | 2026-12-29 | IF10275 v94 | Taiwan: Background and U.S. Relations | [PDF](pdf/in-focus/IF10275v94-2026-12-29-7f8b16c96a8aecd8.pdf) | [Markdown](markdown/in-focus/IF10275v94-2026-12-29-7f8b16c96a8aecd8.md) |
 | 2026-12-28 | R49541 v1 | Department of Homeland Security Appropriations: Reconciliation Funding | [PDF](pdf/reports/R49541v1-2026-12-28-3f8dc7d8931b9d6f.pdf) | [Markdown](markdown/reports/R49541v1-2026-12-28-3f8dc7d8931b9d6f.md) |
+| 2026-12-28 | R47682 v8 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v8-2026-12-28-1272df829759f93e.pdf) | [Markdown](markdown/reports/R47682v8-2026-12-28-1272df829759f93e.md) |
 | 2026-12-28 | R47682 v7 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v7-2026-12-28-644d16ab04bc55ae.pdf) | [Markdown](markdown/reports/R47682v7-2026-12-28-644d16ab04bc55ae.md) |
 | 2026-12-28 | R44726 v9 | Constituent Services: Overview and Resources | [PDF](pdf/reports/R44726v9-2026-12-28-bc8be1f660e5de47.pdf) | [Markdown](markdown/reports/R44726v9-2026-12-28-bc8be1f660e5de47.md) |
 | 2026-12-28 | IN12771 v1 | Proposed Constitutional Amendments Related to Elections, 119th Congress | [PDF](pdf/insights/IN12771v1-2026-12-28-485697d1ec5198ec.pdf) | [Markdown](markdown/insights/IN12771v1-2026-12-28-485697d1ec5198ec.md) |
@@ -56,9 +60,11 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archive
 | 2026-12-23 | IF12466 v7 | U.S. Passport Services | [PDF](pdf/in-focus/IF12466v7-2026-12-23-5af66e3a01c4f7ec.pdf) | [Markdown](markdown/in-focus/IF12466v7-2026-12-23-5af66e3a01c4f7ec.md) |
 | 2026-12-23 | IF12360 v4 | Social Security Taxable Earnings Base: An Overview | [PDF](pdf/in-focus/IF12360v4-2026-12-23-275ba8f8d8a63f3c.pdf) | [Markdown](markdown/in-focus/IF12360v4-2026-12-23-275ba8f8d8a63f3c.md) |
 | 2026-12-23 | IF12360 v2 | Social Security Taxable Earnings Base: An Overview | [PDF](pdf/in-focus/IF12360v2-2026-12-23-66d3f41e439b71ec.pdf) | [Markdown](markdown/in-focus/IF12360v2-2026-12-23-66d3f41e439b71ec.md) |
+| 2026-12-23 | IF11937 v8 | Commemorative Works Act: Siting Memorials in the District of Columbia | [PDF](pdf/in-focus/IF11937v8-2026-12-23-466426cbabc18040.pdf) | [Markdown](markdown/in-focus/IF11937v8-2026-12-23-466426cbabc18040.md) |
 | 2026-12-23 | IF11937 v7 | Commemorative Works Act: Siting Memorials in the District of Columbia | [PDF](pdf/in-focus/IF11937v7-2026-12-23-7d6ba49754992dac.pdf) | [Markdown](markdown/in-focus/IF11937v7-2026-12-23-7d6ba49754992dac.md) |
 | 2026-12-23 | IF11064 v9 | Anti-Money Laundering and the Bank Secrecy Act | [PDF](pdf/in-focus/IF11064v9-2026-12-23-3bac1a915f35dced.pdf) | [Markdown](markdown/in-focus/IF11064v9-2026-12-23-3bac1a915f35dced.md) |
 | 2026-12-23 | IF10516 v17 | Defense Primer: Navigating the NDAA | [PDF](pdf/in-focus/IF10516v17-2026-12-23-5afa137ca276690d.pdf) | [Markdown](markdown/in-focus/IF10516v17-2026-12-23-5afa137ca276690d.md) |
+| 2026-12-23 | IF10165 v69 | South Korea: Background and U.S. Relations | [PDF](pdf/in-focus/IF10165v69-2026-12-23-4b31ba7ae181c4d6.pdf) | [Markdown](markdown/in-focus/IF10165v69-2026-12-23-4b31ba7ae181c4d6.md) |
 | 2026-12-23 | IF10165 v68 | South Korea: Background and U.S. Relations | [PDF](pdf/in-focus/IF10165v68-2026-12-23-5b47ea983637dfe2.pdf) | [Markdown](markdown/in-focus/IF10165v68-2026-12-23-5b47ea983637dfe2.md) |
 | 2026-12-22 | R48937 v9 | Congressional Votes on Surface Transportation Authorizations, 1978-2021 | [PDF](pdf/reports/R48937v9-2026-12-22-76c5dea51f94b239.pdf) | [Markdown](markdown/reports/R48937v9-2026-12-22-76c5dea51f94b239.md) |
 | 2026-12-22 | R48641 v21 | Proposals to Limit Member of Congress Financial Activities: Analysis of Introduced Legislation in the 119th Congress | [PDF](pdf/reports/R48641v21-2026-12-22-602212aa2ba067ca.pdf) | [Markdown](markdown/reports/R48641v21-2026-12-22-602212aa2ba067ca.md) |
@@ -174,7 +180,6 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-29 | 2026-10-20 | R49489 v6 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v6-2026-10-20-d14ebcacf96287aa.pdf) | [Markdown](markdown/reports/R49489v6-2026-10-20-d14ebcacf96287aa.md) |
 | 2026-12-29 | 2026-11-06 | IN12755 v2 | FY2027 Proposed Military Construction Appropriations: A Summary | [PDF](pdf/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.pdf) | [Markdown](markdown/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.md) |
 | 2026-12-29 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-29 | 2026-08-13 | IN12729 v2 | Legacy Restoration Fund for Deferred Maintenance: 119th Congress Reauthorization Bills | [PDF](pdf/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.pdf) | [Markdown](markdown/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.md) |
