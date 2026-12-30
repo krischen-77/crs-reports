@@ -1,5 +1,3 @@
-**Official-current verification: 202/208. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archived files are retained.
@@ -17,6 +15,7 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archive
 | 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
 | 2026-12-29 | IF13384 v1 | Safety Partnership Programs for Aviation Manufacturers | [PDF](pdf/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.pdf) | [Markdown](markdown/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.md) |
 | 2026-12-29 | IF13383 v1 | Introduction to the Equal Employment Opportunity Commission (EEOC) | [PDF](pdf/in-focus/IF13383v1-2026-12-29-991640c8eaddcb9a.pdf) | [Markdown](markdown/in-focus/IF13383v1-2026-12-29-991640c8eaddcb9a.md) |
+| 2026-12-29 | IF13382 v2 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v2-2026-12-29-4c794a031964c117.pdf) | [Markdown](markdown/in-focus/IF13382v2-2026-12-29-4c794a031964c117.md) |
 | 2026-12-29 | IF13382 v1 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.pdf) | [Markdown](markdown/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.md) |
 | 2026-12-29 | IF12622 v4 | Defense Primer: U.S. Air Force | [PDF](pdf/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.pdf) | [Markdown](markdown/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.md) |
 | 2026-12-29 | IF10997 v25 | U.S.-Mexico-Canada Agreement (USMCA) | [PDF](pdf/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.pdf) | [Markdown](markdown/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.md) |
@@ -180,8 +179,10 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
+| 2026-12-30 | 2026-12-02 | R49526 v3 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v3-2026-12-02-3645a03cd156de49.pdf) | [Markdown](markdown/reports/R49526v3-2026-12-02-3645a03cd156de49.md) |
 | 2026-12-30 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-30 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
+| 2026-12-30 | 2026-02-11 | IN12654 v1 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v1-2026-02-11-8d56980a24a0d2da.pdf) | [Markdown](markdown/insights/IN12654v1-2026-02-11-8d56980a24a0d2da.md) |
 | 2026-12-30 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
 | 2026-12-30 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-30 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |

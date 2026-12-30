@@ -1,11 +1,11 @@
 {
-  "active_update_candidates": 208,
-  "active_updates_with_older_publication": 94,
+  "active_update_candidates": 210,
+  "active_updates_with_older_publication": 95,
   "api_remaining_quota": 0,
   "api_requests": 10,
   "archive_start_inclusive": "2026-09-17",
-  "attempted_versions": 206,
-  "candidate_reports": 209,
+  "attempted_versions": 208,
+  "candidate_reports": 211,
   "catalog_reports": 23719,
   "deferred_official_format_ids": [],
   "errors": [
@@ -16,6 +16,7 @@
     "IR10004: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10005: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49489: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
+    "R49526: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49542: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49543: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49544: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
@@ -23,35 +24,30 @@
     "R44948: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
     "R43755: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request"
   ],
-  "finished_at": "2026-12-30T09:29:45.116860+00:00",
+  "finished_at": "2026-12-30T17:46:50.456418+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "52721025588",
-  "historical_new_pdf_versions": 1,
+  "github_run_id": "52805201350",
+  "historical_new_pdf_versions": 0,
   "historical_pending_versions": 169,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 19,
   "metadata_only_updates": 115,
-  "new_pdf_versions": 1,
-  "official_current_pending": 6,
-  "official_current_required": 208,
-  "official_current_verified": 202,
-  "official_new_pdf_versions": 0,
-  "official_reconciled_at": "2026-12-30T09:47:23.814397+00:00",
-  "pending_reports": 11,
+  "new_pdf_versions": 2,
+  "pending_reports": 12,
   "pending_versions": 4,
-  "planned_versions": 208,
-  "primary_new_pdf_versions": 0,
+  "planned_versions": 210,
+  "primary_new_pdf_versions": 2,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
-  "required_pdf_failures": 13,
+  "required_pdf_failures": 14,
   "result": "failed",
-  "run_at": "2026-12-30T09:27:42.335355+00:00",
+  "run_at": "2026-12-30T17:44:42.977919+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
       "ok": true,
-      "reported_count": 323,
-      "reports": 323,
+      "reported_count": 325,
+      "reports": 325,
       "scope": "update-date window"
     },
     "everycrsreport": {
@@ -65,7 +61,7 @@
       "scope": "supplement only; feed is not the complete catalog"
     }
   },
-  "successful_versions": 204,
+  "successful_versions": 206,
   "superseded_historical_versions": [
     {
       "historical_publication": "2026-09-01",
@@ -84,10 +80,9 @@
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     }
   ],
-  "total_archived_pdf_versions": 1645,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 1185,
-  "total_pdf_bytes": 1287918411,
+  "total_archived_pdf_versions": 1647,
+  "total_html_snapshots": 1187,
+  "total_pdf_bytes": 1288743460,
   "warnings": [
     {
       "api_version": 21,
@@ -1198,6 +1193,14 @@
     },
     {
       "api_version": 1,
+      "id": "R49526",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "2"
+      ]
+    },
+    {
+      "api_version": 1,
       "id": "R49531",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
@@ -1253,6 +1256,13 @@
       ]
     },
     {
+      "id": "IN12654",
+      "messages": [
+        "www.congress.gov: Source bytes differ from the catalogued version checksum",
+        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
+      ]
+    },
+    {
       "id": "IN12523",
       "messages": [
         "HTML unavailable; preserve PDF and extract its text: www.congress.gov: Source bytes differ from the catalogued version checksum; www.everycrsreport.com: www.everycrsreport.com: HTTP 404"
@@ -1265,15 +1275,13 @@
       ]
     },
     {
-      "id": "R47044",
-      "messages": [
-        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
-      ],
+      "error": "Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
+      "id": "R44733",
       "scope": "optional historical backfill"
     },
     {
       "error": "Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
-      "id": "R44732",
+      "id": "R44734",
       "scope": "optional historical backfill"
     },
     {
