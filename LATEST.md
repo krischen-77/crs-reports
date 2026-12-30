@@ -1,5 +1,3 @@
-**Official-current verification: 202/208. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archived files are retained.
@@ -180,17 +178,17 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
+| 2026-12-30 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
+| 2026-12-30 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
+| 2026-12-30 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
+| 2026-12-30 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
+| 2026-12-30 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |
+| 2026-12-30 | 2023-08-01 | IN12086 v4 | Xylazine: Considerations for Federal Control | [PDF](pdf/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.pdf) | [Markdown](markdown/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.md) |
 | 2026-12-29 | 2026-11-06 | IN12755 v2 | FY2027 Proposed Military Construction Appropriations: A Summary | [PDF](pdf/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.pdf) | [Markdown](markdown/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.md) |
-| 2026-12-29 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-29 | 2026-08-13 | IN12729 v2 | Legacy Restoration Fund for Deferred Maintenance: 119th Congress Reauthorization Bills | [PDF](pdf/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.pdf) | [Markdown](markdown/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.md) |
-| 2026-12-29 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
-| 2026-12-29 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
 | 2026-12-29 | 2026-04-17 | IN12516 v12 | NIH Indirect Costs Policy for Research Grants: Recent Developments | [PDF](pdf/insights/IN12516v12-2026-04-17-dbaa89fb697f8c00.pdf) | [Markdown](markdown/insights/IN12516v12-2026-04-17-dbaa89fb697f8c00.md) |
-| 2026-12-29 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-29 | 2025-01-16 | IN12486 v3 | The Vaccine Adverse Events Reporting System: Understanding the Data | [PDF](pdf/insights/IN12486v3-2025-01-16-48ae9c6c2d87bf43.pdf) | [Markdown](markdown/insights/IN12486v3-2025-01-16-48ae9c6c2d87bf43.md) |
-| 2026-12-29 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |
 | 2026-12-29 | 2025-11-21 | IN12378 v5 | Desalination: Converting Saline Water into a Municipal Water Source | [PDF](pdf/insights/IN12378v5-2025-11-21-f1bda1866bbe0c1b.pdf) | [Markdown](markdown/insights/IN12378v5-2025-11-21-f1bda1866bbe0c1b.md) |
-| 2026-12-29 | 2023-08-01 | IN12086 v4 | Xylazine: Considerations for Federal Control | [PDF](pdf/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.pdf) | [Markdown](markdown/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.md) |
 | 2026-12-29 | 2025-08-04 | IN12021 v10 | Corps Water Infrastructure Financing Program (CWIFP) | [PDF](pdf/insights/IN12021v10-2025-08-04-f6d3522e0cd5a190.pdf) | [Markdown](markdown/insights/IN12021v10-2025-08-04-f6d3522e0cd5a190.md) |
 | 2026-12-29 | 2026-04-10 | IF13202 v2 | Section 408 Permission to Alter Army Corps Works: Developments and Congressional Considerations | [PDF](pdf/in-focus/IF13202v2-2026-04-10-6e8a5d4e03c9e67d.pdf) | [Markdown](markdown/in-focus/IF13202v2-2026-04-10-6e8a5d4e03c9e67d.md) |
 | 2026-12-29 | 2026-09-01 | IF12635 v12 | Continuing Authorities Programs (CAPs) of the U.S. Army Corps of Engineers | [PDF](pdf/in-focus/IF12635v12-2026-09-01-ecfeb3d0da759bfd.pdf) | [Markdown](markdown/in-focus/IF12635v12-2026-09-01-ecfeb3d0da759bfd.md) |
