@@ -1,12 +1,16 @@
 # Official current CRS files
 
-Checked: 2026-12-30T09:47:23.814397+00:00. Official current entries verified: **202/208**.
+Checked: 2026-12-30T18:04:58.589667+00:00. Official current entries verified: **203/210**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
+| 2026-12-30 | 2026-12-30 | R49526 v? | U.S.-Cuba Policy: Selected Issues in the 120th Congress and Policy Outlook | UNVERIFIED | Retry pending |
+| 2026-12-30 | 2026-02-11 | IN12654 v2 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v2-2026-02-11-2d2c98c017937727.pdf) | [Markdown](markdown/insights/IN12654v2-2026-02-11-2d2c98c017937727.md) |
+| 2026-12-30 | 2026-12-29 | R49543 v2 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v2-2026-12-29-648d63ad4ab5b971.pdf) | [Markdown](markdown/reports/R49543v2-2026-12-29-648d63ad4ab5b971.md) |
 | 2026-12-30 | 2026-12-29 | IN12772 v1 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v1-2026-12-29-c91524ee585c34ce.pdf) | [Markdown](markdown/insights/IN12772v1-2026-12-29-c91524ee585c34ce.md) |
+| 2026-12-30 | 2026-12-29 | IF13382 v2 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v2-2026-12-29-4c794a031964c117.pdf) | [Markdown](markdown/in-focus/IF13382v2-2026-12-29-4c794a031964c117.md) |
 | 2026-12-30 | 2026-12-29 | R49489 v7 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v7-2026-12-29-773b761f930b40b8.pdf) | [Markdown](markdown/reports/R49489v7-2026-12-29-773b761f930b40b8.md) |
 | 2026-12-30 | 2026-12-23 | IF10165 v69 | South Korea: Background and U.S. Relations | [PDF](pdf/in-focus/IF10165v69-2026-12-23-4b31ba7ae181c4d6.pdf) | [Markdown](markdown/in-focus/IF10165v69-2026-12-23-4b31ba7ae181c4d6.md) |
 | 2026-12-30 | 2026-12-23 | IF11937 v8 | Commemorative Works Act: Siting Memorials in the District of Columbia | [PDF](pdf/in-focus/IF11937v8-2026-12-23-466426cbabc18040.pdf) | [Markdown](markdown/in-focus/IF11937v8-2026-12-23-466426cbabc18040.md) |
@@ -15,16 +19,15 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-30 | 2026-12-29 | IF13383 v1 | Introduction to the Equal Employment Opportunity Commission (EEOC) | [PDF](pdf/in-focus/IF13383v1-2026-12-29-991640c8eaddcb9a.pdf) | [Markdown](markdown/in-focus/IF13383v1-2026-12-29-991640c8eaddcb9a.md) |
 | 2026-12-30 | 2026-12-29 | IF10275 v94 | Taiwan: Background and U.S. Relations | [PDF](pdf/in-focus/IF10275v94-2026-12-29-7f8b16c96a8aecd8.pdf) | [Markdown](markdown/in-focus/IF10275v94-2026-12-29-7f8b16c96a8aecd8.md) |
 | 2026-12-30 | 2026-12-29 | IF12622 v4 | Defense Primer: U.S. Air Force | [PDF](pdf/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.pdf) | [Markdown](markdown/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.md) |
-| 2026-12-30 | 2026-12-29 | IF13382 v1 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.pdf) | [Markdown](markdown/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.md) |
 | 2026-12-30 | 2026-12-28 | IF10613 v20 | The Foreign Terrorist Organization (FTO) List | [PDF](pdf/in-focus/IF10613v20-2026-12-28-e111d8736b24ecd9.pdf) | [Markdown](markdown/in-focus/IF10613v20-2026-12-28-e111d8736b24ecd9.md) |
 | 2026-12-30 | 2026-12-28 | IF13138 v4 | Uniform Guidance for Federal Grants: An Overview | [PDF](pdf/in-focus/IF13138v4-2026-12-28-df613be4952c94a4.pdf) | [Markdown](markdown/in-focus/IF13138v4-2026-12-28-df613be4952c94a4.md) |
 | 2026-12-30 | 2026-12-29 | R49544 v2 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v2-2026-12-29-7f4ffb1642530870.pdf) | [Markdown](markdown/reports/R49544v2-2026-12-29-7f4ffb1642530870.md) |
 | 2026-12-30 | 2026-12-29 | IF10997 v25 | U.S.-Mexico-Canada Agreement (USMCA) | [PDF](pdf/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.pdf) | [Markdown](markdown/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.md) |
-| 2026-12-30 | 2026-12-29 | R49543 v1 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v1-2026-12-29-2e7c16df72a9d831.pdf) | [Markdown](markdown/reports/R49543v1-2026-12-29-2e7c16df72a9d831.md) |
 | 2026-12-30 | 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-30 | 2026-12-29 | IF10454 v9 | United Nations Issues: Appointing the UN Secretary-General | [PDF](pdf/in-focus/IF10454v9-2026-12-29-7058137d74f94413.pdf) | [Markdown](markdown/in-focus/IF10454v9-2026-12-29-7058137d74f94413.md) |
 | 2026-12-30 | 2026-12-29 | IF10571 v14 | Defense Primer: Organization of U.S. Ground Forces | [PDF](pdf/in-focus/IF10571v14-2026-12-29-71a630d2b4fb695e.pdf) | [Markdown](markdown/in-focus/IF10571v14-2026-12-29-71a630d2b4fb695e.md) |
 | 2026-12-30 | 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
+| 2026-12-30 | 2026-12-23 | IF13106 v5 | Federal Grant Closeout | [PDF](pdf/in-focus/IF13106v5-2026-12-23-1851bc82ea72589e.pdf) | [Markdown](markdown/in-focus/IF13106v5-2026-12-23-1851bc82ea72589e.md) |
 | 2026-12-30 | 2023-08-01 | IN12086 v4 | Xylazine: Considerations for Federal Control | [PDF](pdf/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.pdf) | [Markdown](markdown/insights/IN12086v4-2023-08-01-fc4ce03d2d939d6e.md) |
 | 2026-12-30 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-30 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |
@@ -48,7 +51,6 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-29 | 2026-12-28 | IF13125 v2 | Procurement Guidance for Federal Grants | [PDF](pdf/in-focus/IF13125v2-2026-12-28-7b3f2485df29c6d8.pdf) | [Markdown](markdown/in-focus/IF13125v2-2026-12-28-7b3f2485df29c6d8.md) |
 | 2026-12-29 | 2025-01-16 | IN12486 v3 | The Vaccine Adverse Events Reporting System: Understanding the Data | [PDF](pdf/insights/IN12486v3-2025-01-16-48ae9c6c2d87bf43.pdf) | [Markdown](markdown/insights/IN12486v3-2025-01-16-48ae9c6c2d87bf43.md) |
 | 2026-12-29 | 2026-04-17 | IN12516 v12 | NIH Indirect Costs Policy for Research Grants: Recent Developments | [PDF](pdf/insights/IN12516v12-2026-04-17-dbaa89fb697f8c00.pdf) | [Markdown](markdown/insights/IN12516v12-2026-04-17-dbaa89fb697f8c00.md) |
-| 2026-12-29 | 2026-12-23 | IF13106 v5 | Federal Grant Closeout | [PDF](pdf/in-focus/IF13106v5-2026-12-23-1851bc82ea72589e.pdf) | [Markdown](markdown/in-focus/IF13106v5-2026-12-23-1851bc82ea72589e.md) |
 | 2026-12-29 | 2025-11-21 | IN12378 v5 | Desalination: Converting Saline Water into a Municipal Water Source | [PDF](pdf/insights/IN12378v5-2025-11-21-f1bda1866bbe0c1b.pdf) | [Markdown](markdown/insights/IN12378v5-2025-11-21-f1bda1866bbe0c1b.md) |
 | 2026-12-29 | 2026-08-13 | IN12729 v2 | Legacy Restoration Fund for Deferred Maintenance: 119th Congress Reauthorization Bills | [PDF](pdf/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.pdf) | [Markdown](markdown/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.md) |
 | 2026-12-29 | 2026-12-28 | IF12044 v11 | The U.S. Department of State | [PDF](pdf/in-focus/IF12044v11-2026-12-28-c9d49a978c5c7a8b.pdf) | [Markdown](markdown/in-focus/IF12044v11-2026-12-28-c9d49a978c5c7a8b.md) |

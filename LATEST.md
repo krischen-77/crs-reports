@@ -1,3 +1,5 @@
+**Official-current verification: 203/210. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archived files are retained.
@@ -8,6 +10,7 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archive
 | 2026-12-29 | R49544 v2 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v2-2026-12-29-7f4ffb1642530870.pdf) | [Markdown](markdown/reports/R49544v2-2026-12-29-7f4ffb1642530870.md) |
 | 2026-12-29 | R49544 v1 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v1-2026-12-29-fc3760b34246748d.pdf) | [Markdown](markdown/reports/R49544v1-2026-12-29-fc3760b34246748d.md) |
 | 2026-12-29 | R49543 v1 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v1-2026-12-29-2e7c16df72a9d831.pdf) | [Markdown](markdown/reports/R49543v1-2026-12-29-2e7c16df72a9d831.md) |
+| 2026-12-29 | R49543 v2 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v2-2026-12-29-648d63ad4ab5b971.pdf) | [Markdown](markdown/reports/R49543v2-2026-12-29-648d63ad4ab5b971.md) |
 | 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-29 | R49542 v1 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.pdf) | [Markdown](markdown/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.md) |
 | 2026-12-29 | R49489 v7 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v7-2026-12-29-773b761f930b40b8.pdf) | [Markdown](markdown/reports/R49489v7-2026-12-29-773b761f930b40b8.md) |
@@ -182,7 +185,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-12-30 | 2026-12-02 | R49526 v3 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v3-2026-12-02-3645a03cd156de49.pdf) | [Markdown](markdown/reports/R49526v3-2026-12-02-3645a03cd156de49.md) |
 | 2026-12-30 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-30 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
-| 2026-12-30 | 2026-02-11 | IN12654 v1 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v1-2026-02-11-8d56980a24a0d2da.pdf) | [Markdown](markdown/insights/IN12654v1-2026-02-11-8d56980a24a0d2da.md) |
+| 2026-12-30 | 2026-02-11 | IN12654 v2 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v2-2026-02-11-2d2c98c017937727.pdf) | [Markdown](markdown/insights/IN12654v2-2026-02-11-2d2c98c017937727.md) |
 | 2026-12-30 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
 | 2026-12-30 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-30 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |
