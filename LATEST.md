@@ -1,8 +1,6 @@
-**Official-current verification: 198/204. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
-Publication-date window (inclusive): **2026-12-11 to 2026-12-29**. Older archived files are retained.
+Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
@@ -12,7 +10,10 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-29**. Older archive
 | 2026-12-29 | R49543 v1 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v1-2026-12-29-2e7c16df72a9d831.pdf) | [Markdown](markdown/reports/R49543v1-2026-12-29-2e7c16df72a9d831.md) |
 | 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-29 | R49542 v1 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.pdf) | [Markdown](markdown/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.md) |
+| 2026-12-29 | IN12772 v1 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v1-2026-12-29-c91524ee585c34ce.pdf) | [Markdown](markdown/insights/IN12772v1-2026-12-29-c91524ee585c34ce.md) |
 | 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
+| 2026-12-29 | IF13384 v1 | Safety Partnership Programs for Aviation Manufacturers | [PDF](pdf/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.pdf) | [Markdown](markdown/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.md) |
+| 2026-12-29 | IF13383 v1 | Introduction to the Equal Employment Opportunity Commission (EEOC) | [PDF](pdf/in-focus/IF13383v1-2026-12-29-991640c8eaddcb9a.pdf) | [Markdown](markdown/in-focus/IF13383v1-2026-12-29-991640c8eaddcb9a.md) |
 | 2026-12-29 | IF13382 v1 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.pdf) | [Markdown](markdown/in-focus/IF13382v1-2026-12-29-82097fc5bd532e87.md) |
 | 2026-12-29 | IF12622 v4 | Defense Primer: U.S. Air Force | [PDF](pdf/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.pdf) | [Markdown](markdown/in-focus/IF12622v4-2026-12-29-ed8798b2db9a3451.md) |
 | 2026-12-29 | IF10997 v25 | U.S.-Mexico-Canada Agreement (USMCA) | [PDF](pdf/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.pdf) | [Markdown](markdown/in-focus/IF10997v25-2026-12-29-b1752df8ea770b95.md) |
@@ -173,6 +174,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
+| 2026-12-29 | 2026-10-20 | R49489 v6 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v6-2026-10-20-d14ebcacf96287aa.pdf) | [Markdown](markdown/reports/R49489v6-2026-10-20-d14ebcacf96287aa.md) |
 | 2026-12-29 | 2026-11-06 | IN12755 v2 | FY2027 Proposed Military Construction Appropriations: A Summary | [PDF](pdf/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.pdf) | [Markdown](markdown/insights/IN12755v2-2026-11-06-a69de5432ab7f4fb.md) |
 | 2026-12-29 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-29 | 2026-08-13 | IN12729 v2 | Legacy Restoration Fund for Deferred Maintenance: 119th Congress Reauthorization Bills | [PDF](pdf/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.pdf) | [Markdown](markdown/insights/IN12729v2-2026-08-13-9ad475252a39bfdf.md) |
