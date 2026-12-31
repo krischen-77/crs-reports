@@ -1,6 +1,6 @@
 # Official current CRS files
 
-Checked: 2026-12-31T15:45:50.266252+00:00. Official current entries verified: **208/216**.
+Checked: 2026-12-31T18:11:57.939214+00:00. Official current entries verified: **210/216**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
@@ -16,8 +16,8 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-31 | 2026-12-29 | IN12772 v2 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v2-2026-12-29-b167f813126a4a3a.pdf) | [Markdown](markdown/insights/IN12772v2-2026-12-29-b167f813126a4a3a.md) |
 | 2026-12-31 | 2026-12-30 | R49526 v4 | U.S.-Cuba Policy: Selected Issues in the 120th Congress and Policy Outlook | [PDF](pdf/reports/R49526v4-2026-12-30-6b91bf567e7e7960.pdf) | [Markdown](markdown/reports/R49526v4-2026-12-30-6b91bf567e7e7960.md) |
 | 2026-12-31 | 2026-02-11 | IN12654 v2 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v2-2026-02-11-2d2c98c017937727.pdf) | [Markdown](markdown/insights/IN12654v2-2026-02-11-2d2c98c017937727.md) |
-| 2026-12-31 | 2026-12-29 | R49543 v? | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | UNVERIFIED | Retry pending |
-| 2026-12-31 | 2026-12-29 | IF13382 v? | U.S.-Iran Conflict: Regional Developments and Issues for Congress | UNVERIFIED | Retry pending |
+| 2026-12-31 | 2026-12-29 | R49543 v2 | Temporary Assistance for Needy Families (TANF): Issues Related to Domestic Violence | [PDF](pdf/reports/R49543v2-2026-12-29-648d63ad4ab5b971.pdf) | [Markdown](markdown/reports/R49543v2-2026-12-29-648d63ad4ab5b971.md) |
+| 2026-12-31 | 2026-12-29 | IF13382 v2 | U.S.-Iran Conflict: Regional Developments and Issues for Congress | [PDF](pdf/in-focus/IF13382v2-2026-12-29-4c794a031964c117.pdf) | [Markdown](markdown/in-focus/IF13382v2-2026-12-29-4c794a031964c117.md) |
 | 2026-12-30 | 2026-12-29 | R49489 v7 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v7-2026-12-29-773b761f930b40b8.pdf) | [Markdown](markdown/reports/R49489v7-2026-12-29-773b761f930b40b8.md) |
 | 2026-12-30 | 2026-12-23 | IF10165 v69 | South Korea: Background and U.S. Relations | [PDF](pdf/in-focus/IF10165v69-2026-12-23-4b31ba7ae181c4d6.pdf) | [Markdown](markdown/in-focus/IF10165v69-2026-12-23-4b31ba7ae181c4d6.md) |
 | 2026-12-30 | 2026-12-23 | IF11937 v8 | Commemorative Works Act: Siting Memorials in the District of Columbia | [PDF](pdf/in-focus/IF11937v8-2026-12-23-466426cbabc18040.pdf) | [Markdown](markdown/in-focus/IF11937v8-2026-12-23-466426cbabc18040.md) |
