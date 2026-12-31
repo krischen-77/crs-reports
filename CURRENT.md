@@ -1,6 +1,6 @@
 # Official current CRS files
 
-Checked: 2026-12-31T18:11:57.939214+00:00. Official current entries verified: **210/216**.
+Checked: 2026-12-31T22:17:06.529687+00:00. Official current entries verified: **210/216**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
@@ -11,8 +11,8 @@ The original cover date is distinct from the API update date. Only verified rows
 | 2026-12-31 | 2026-12-30 | IF13193 v3 | U.S. Retirement Assets: Data in Brief | [PDF](pdf/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.pdf) | [Markdown](markdown/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.md) |
 | 2026-12-31 | 2026-12-28 | R47682 v9 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v9-2026-12-28-a1cf22f3be1916e5.pdf) | [Markdown](markdown/reports/R47682v9-2026-12-28-a1cf22f3be1916e5.md) |
 | 2026-12-31 | 2026-12-30 | LSB11507 v1 | Assault Weapons Bans at the Supreme Court | [PDF](pdf/sidebars/LSB11507v1-2026-12-30-fde43fa43618b473.pdf) | [Markdown](markdown/sidebars/LSB11507v1-2026-12-30-fde43fa43618b473.md) |
-| 2026-12-31 | 2026-12-30 | IF13385 v1 | Retirement Assets and Defined Benefit Plans Among U.S. Households | [PDF](pdf/in-focus/IF13385v1-2026-12-30-ee9e481804b515e3.pdf) | [Markdown](markdown/in-focus/IF13385v1-2026-12-30-ee9e481804b515e3.md) |
 | 2026-12-31 | 2026-12-30 | IF13131 v6 | NIH Grants Policy Under the Second Trump Administration | [PDF](pdf/in-focus/IF13131v6-2026-12-30-9af7f717ce05ab3a.pdf) | [Markdown](markdown/in-focus/IF13131v6-2026-12-30-9af7f717ce05ab3a.md) |
+| 2026-12-31 | 2026-12-30 | IF13385 v1 | Retirement Assets and Defined Benefit Plans Among U.S. Households | [PDF](pdf/in-focus/IF13385v1-2026-12-30-ee9e481804b515e3.pdf) | [Markdown](markdown/in-focus/IF13385v1-2026-12-30-ee9e481804b515e3.md) |
 | 2026-12-31 | 2026-12-29 | IN12772 v2 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v2-2026-12-29-b167f813126a4a3a.pdf) | [Markdown](markdown/insights/IN12772v2-2026-12-29-b167f813126a4a3a.md) |
 | 2026-12-31 | 2026-12-30 | R49526 v4 | U.S.-Cuba Policy: Selected Issues in the 120th Congress and Policy Outlook | [PDF](pdf/reports/R49526v4-2026-12-30-6b91bf567e7e7960.pdf) | [Markdown](markdown/reports/R49526v4-2026-12-30-6b91bf567e7e7960.md) |
 | 2026-12-31 | 2026-02-11 | IN12654 v2 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v2-2026-02-11-2d2c98c017937727.pdf) | [Markdown](markdown/insights/IN12654v2-2026-02-11-2d2c98c017937727.md) |
