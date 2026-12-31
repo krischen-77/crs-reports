@@ -1,11 +1,11 @@
-**Official-current verification: 203/210. [View current official files](CURRENT.md).**
-
 # Recently archived CRS reports
 
-Publication-date window (inclusive): **2026-12-11 to 2026-12-30**. Older archived files are retained.
+Publication-date window (inclusive): **2026-12-11 to 2026-12-31**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-30 | IF13193 v3 | U.S. Retirement Assets: Data in Brief | [PDF](pdf/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.pdf) | [Markdown](markdown/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.md) |
+| 2026-12-30 | IF13131 v6 | NIH Grants Policy Under the Second Trump Administration | [PDF](pdf/in-focus/IF13131v6-2026-12-30-9af7f717ce05ab3a.pdf) | [Markdown](markdown/in-focus/IF13131v6-2026-12-30-9af7f717ce05ab3a.md) |
 | 2026-12-29 | RS22294 v34 | Social Security Survivors Benefits | [PDF](pdf/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.pdf) | [Markdown](markdown/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.md) |
 | 2026-12-29 | R49544 v2 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v2-2026-12-29-7f4ffb1642530870.pdf) | [Markdown](markdown/reports/R49544v2-2026-12-29-7f4ffb1642530870.md) |
 | 2026-12-29 | R49544 v1 | Second Trump Administration Actions Related to Solar and Wind Energy Policies | [PDF](pdf/reports/R49544v1-2026-12-29-fc3760b34246748d.pdf) | [Markdown](markdown/reports/R49544v1-2026-12-29-fc3760b34246748d.md) |
@@ -186,6 +186,7 @@ API update dates can describe metadata or file changes. These current PDF files 
 | 2026-12-30 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-30 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
 | 2026-12-30 | 2026-02-11 | IN12654 v2 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v2-2026-02-11-2d2c98c017937727.pdf) | [Markdown](markdown/insights/IN12654v2-2026-02-11-2d2c98c017937727.md) |
+| 2026-12-30 | 2026-10-27 | IN12598 v7 | Attempted Dismissals of Members of Puerto Rico’s Financial Oversight and Management Board | [PDF](pdf/insights/IN12598v7-2026-10-27-602892f8ec5fb756.pdf) | [Markdown](markdown/insights/IN12598v7-2026-10-27-602892f8ec5fb756.md) |
 | 2026-12-30 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
 | 2026-12-30 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-30 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |

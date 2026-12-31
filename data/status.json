@@ -1,58 +1,57 @@
 {
-  "active_update_candidates": 210,
-  "active_updates_with_older_publication": 95,
+  "active_update_candidates": 216,
+  "active_updates_with_older_publication": 96,
   "api_remaining_quota": 0,
   "api_requests": 10,
   "archive_start_inclusive": "2026-09-17",
-  "attempted_versions": 208,
-  "candidate_reports": 211,
-  "catalog_reports": 23719,
+  "attempted_versions": 210,
+  "candidate_reports": 217,
+  "catalog_reports": 23722,
   "deferred_official_format_ids": [],
   "errors": [
-    "IR10000: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10000: official detail advertises no supported original format",
+    "IF13385: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
+    "IN12772: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
+    "IR10000: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10001: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10002: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10003: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10004: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "IR10005: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
+    "LSB11507: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49489: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49526: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49542: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49543: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "R49544: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
+    "R49545: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: Congress API remaining quota is zero; defer without another request",
     "RS22294: metadata resolution failed: Congress API remaining quota is zero; defer without another request; official fallback: Congress API remaining quota is zero; defer without another request",
     "R44948: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
     "R43755: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request"
   ],
-  "finished_at": "2026-12-30T17:50:19.206410+00:00",
+  "finished_at": "2026-12-31T02:52:25.156273+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "52805525935",
-  "historical_new_pdf_versions": 0,
+  "github_run_id": "52889154627",
+  "historical_new_pdf_versions": 2,
   "historical_pending_versions": 168,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
-  "lookback_days": 19,
+  "lookback_days": 20,
   "metadata_only_updates": 115,
-  "new_pdf_versions": 0,
-  "official_current_pending": 7,
-  "official_current_required": 210,
-  "official_current_verified": 203,
-  "official_new_pdf_versions": 2,
-  "official_reconciled_at": "2026-12-30T18:04:58.589667+00:00",
-  "pending_reports": 12,
+  "new_pdf_versions": 4,
+  "pending_reports": 16,
   "pending_versions": 4,
-  "planned_versions": 210,
-  "primary_new_pdf_versions": 0,
+  "planned_versions": 214,
+  "primary_new_pdf_versions": 2,
   "primary_pdf_complete": false,
   "reconciled_pending_discoveries": [],
-  "required_pdf_failures": 14,
+  "required_pdf_failures": 18,
   "result": "failed",
-  "run_at": "2026-12-30T17:48:25.355168+00:00",
+  "run_at": "2026-12-31T02:50:17.324259+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
       "ok": true,
-      "reported_count": 325,
-      "reports": 325,
+      "reported_count": 331,
+      "reports": 331,
       "scope": "update-date window"
     },
     "everycrsreport": {
@@ -66,7 +65,7 @@
       "scope": "supplement only; feed is not the complete catalog"
     }
   },
-  "successful_versions": 206,
+  "successful_versions": 208,
   "superseded_historical_versions": [
     {
       "historical_publication": "2026-09-01",
@@ -74,6 +73,22 @@
       "official_pdf_sha256": "7058137d74f944133da3935b37c915bd527159c0af45e1583a87aece1a52601b",
       "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF10454/IF10454.9.pdf",
       "official_publication": "2026-12-29",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2026-04-17",
+      "id": "IF13131",
+      "official_pdf_sha256": "9af7f717ce05ab3aaa709997c9752c65b22052d057b656ec635d86688285d754",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF13131/IF13131.6.pdf",
+      "official_publication": "2026-12-30",
+      "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
+    },
+    {
+      "historical_publication": "2026-04-01",
+      "id": "IF13193",
+      "official_pdf_sha256": "6e4375aa63a30ac7b835445de4c75647c298e312f053c8691125da38f04e13e6",
+      "official_pdf_source": "https://www.congress.gov/crs_external_products/IF/PDF/IF13193/IF13193.3.pdf",
+      "official_publication": "2026-12-30",
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     },
     {
@@ -85,10 +100,9 @@
       "reason": "Newer freshly resolved official original is archived and hash-verified; obsolete mirror predates every requested archive window. Exact historical task retained, not claimed complete."
     }
   ],
-  "total_archived_pdf_versions": 1649,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 1187,
-  "total_pdf_bytes": 1289784419,
+  "total_archived_pdf_versions": 1653,
+  "total_html_snapshots": 1191,
+  "total_pdf_bytes": 1291978972,
   "warnings": [
     {
       "api_version": 21,
@@ -533,6 +547,14 @@
     },
     {
       "api_version": 1,
+      "id": "IF13131",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "3"
+      ]
+    },
+    {
+      "api_version": 1,
       "id": "IF13138",
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
@@ -545,6 +567,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "3"
+      ]
+    },
+    {
+      "api_version": 1,
+      "id": "IF13193",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "2"
       ]
     },
     {
@@ -730,6 +760,14 @@
       "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
       "pdf_revisions": [
         "2"
+      ]
+    },
+    {
+      "api_version": 1,
+      "id": "IN12598",
+      "note": "Version namespaces differ; publication coverage checked separately, not claimed byte-equivalent",
+      "pdf_revisions": [
+        "5"
       ]
     },
     {
@@ -1274,15 +1312,16 @@
       ]
     },
     {
-      "error": "Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
-      "id": "R44763",
+      "id": "IF11201",
+      "messages": [
+        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
+      ],
       "scope": "optional historical backfill"
     },
     {
-      "id": "98-684",
+      "id": "R48248",
       "messages": [
-        "www.congress.gov: Source bytes differ from the catalogued version checksum",
-        "Saved provider HTML derivative; bytes differ from upstream HTML SHA-1, original PDF remains authoritative"
+        "crsreports.congress.gov: crsreports.congress.gov: unavailable for this run after access/rate-limit response"
       ],
       "scope": "optional historical backfill"
     },
@@ -1291,6 +1330,6 @@
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
-  "window_end_inclusive": "2026-12-30",
+  "window_end_inclusive": "2026-12-31",
   "window_start_inclusive": "2026-12-11"
 }
