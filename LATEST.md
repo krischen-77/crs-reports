@@ -1,9 +1,16 @@
+**Official-current verification: 210/216. [View current official files](CURRENT.md).**
+
 # Recently archived CRS reports
 
 Publication-date window (inclusive): **2026-12-11 to 2026-12-31**. Older archived files are retained.
 
 | Date | Report | Title | Original | Text |
 |---|---|---|---|---|
+| 2026-12-30 | R49545 v1 | Downloadable Federal Fiscal Data by Agency and Functions: In Brief | [PDF](pdf/reports/R49545v1-2026-12-30-4dadaa74373c9d51.pdf) | [Markdown](markdown/reports/R49545v1-2026-12-30-4dadaa74373c9d51.md) |
+| 2026-12-30 | R49526 v4 | U.S.-Cuba Policy: Selected Issues in the 120th Congress and Policy Outlook | [PDF](pdf/reports/R49526v4-2026-12-30-6b91bf567e7e7960.pdf) | [Markdown](markdown/reports/R49526v4-2026-12-30-6b91bf567e7e7960.md) |
+| 2026-12-30 | LSB11507 v1 | Assault Weapons Bans at the Supreme Court | [PDF](pdf/sidebars/LSB11507v1-2026-12-30-fde43fa43618b473.pdf) | [Markdown](markdown/sidebars/LSB11507v1-2026-12-30-fde43fa43618b473.md) |
+| 2026-12-30 | IN12598 v8 | Attempted Dismissals of Members of Puerto Rico’s Financial Oversight and Management Board | [PDF](pdf/insights/IN12598v8-2026-12-30-822f8e07a7315fa3.pdf) | [Markdown](markdown/insights/IN12598v8-2026-12-30-822f8e07a7315fa3.md) |
+| 2026-12-30 | IF13385 v1 | Retirement Assets and Defined Benefit Plans Among U.S. Households | [PDF](pdf/in-focus/IF13385v1-2026-12-30-ee9e481804b515e3.pdf) | [Markdown](markdown/in-focus/IF13385v1-2026-12-30-ee9e481804b515e3.md) |
 | 2026-12-30 | IF13193 v3 | U.S. Retirement Assets: Data in Brief | [PDF](pdf/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.pdf) | [Markdown](markdown/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.md) |
 | 2026-12-30 | IF13131 v6 | NIH Grants Policy Under the Second Trump Administration | [PDF](pdf/in-focus/IF13131v6-2026-12-30-9af7f717ce05ab3a.pdf) | [Markdown](markdown/in-focus/IF13131v6-2026-12-30-9af7f717ce05ab3a.md) |
 | 2026-12-29 | RS22294 v34 | Social Security Survivors Benefits | [PDF](pdf/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.pdf) | [Markdown](markdown/reports/RS22294v34-2026-12-29-6e1e7c0a212757a5.md) |
@@ -14,6 +21,7 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-31**. Older archive
 | 2026-12-29 | R49542 v2 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.pdf) | [Markdown](markdown/reports/R49542v2-2026-12-29-a5e7fd14250c2c81.md) |
 | 2026-12-29 | R49542 v1 | The Advisory Committee on Immunization Practices (ACIP): In Brief | [PDF](pdf/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.pdf) | [Markdown](markdown/reports/R49542v1-2026-12-29-f7361f4b2a14bf8f.md) |
 | 2026-12-29 | R49489 v7 | Puerto Rico Electric Power Authority (PREPA): History and Finances | [PDF](pdf/reports/R49489v7-2026-12-29-773b761f930b40b8.pdf) | [Markdown](markdown/reports/R49489v7-2026-12-29-773b761f930b40b8.md) |
+| 2026-12-29 | IN12772 v2 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v2-2026-12-29-b167f813126a4a3a.pdf) | [Markdown](markdown/insights/IN12772v2-2026-12-29-b167f813126a4a3a.md) |
 | 2026-12-29 | IN12772 v1 | Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring | [PDF](pdf/insights/IN12772v1-2026-12-29-c91524ee585c34ce.pdf) | [Markdown](markdown/insights/IN12772v1-2026-12-29-c91524ee585c34ce.md) |
 | 2026-12-29 | IN10835 v63 | What Happens If the National Flood Insurance Program (NFIP) Lapses? | [PDF](pdf/insights/IN10835v63-2026-12-29-300f6560d98448a9.pdf) | [Markdown](markdown/insights/IN10835v63-2026-12-29-300f6560d98448a9.md) |
 | 2026-12-29 | IF13384 v1 | Safety Partnership Programs for Aviation Manufacturers | [PDF](pdf/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.pdf) | [Markdown](markdown/in-focus/IF13384v1-2026-12-29-bb44e859654308a4.md) |
@@ -28,6 +36,7 @@ Publication-date window (inclusive): **2026-12-11 to 2026-12-31**. Older archive
 | 2026-12-28 | R49541 v1 | Department of Homeland Security Appropriations: Reconciliation Funding | [PDF](pdf/reports/R49541v1-2026-12-28-3f8dc7d8931b9d6f.pdf) | [Markdown](markdown/reports/R49541v1-2026-12-28-3f8dc7d8931b9d6f.md) |
 | 2026-12-28 | R47682 v8 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v8-2026-12-28-1272df829759f93e.pdf) | [Markdown](markdown/reports/R47682v8-2026-12-28-1272df829759f93e.md) |
 | 2026-12-28 | R47682 v7 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v7-2026-12-28-644d16ab04bc55ae.pdf) | [Markdown](markdown/reports/R47682v7-2026-12-28-644d16ab04bc55ae.md) |
+| 2026-12-28 | R47682 v9 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v9-2026-12-28-a1cf22f3be1916e5.pdf) | [Markdown](markdown/reports/R47682v9-2026-12-28-a1cf22f3be1916e5.md) |
 | 2026-12-28 | R44726 v9 | Constituent Services: Overview and Resources | [PDF](pdf/reports/R44726v9-2026-12-28-bc8be1f660e5de47.pdf) | [Markdown](markdown/reports/R44726v9-2026-12-28-bc8be1f660e5de47.md) |
 | 2026-12-28 | IN12771 v1 | Proposed Constitutional Amendments Related to Elections, 119th Congress | [PDF](pdf/insights/IN12771v1-2026-12-28-485697d1ec5198ec.pdf) | [Markdown](markdown/insights/IN12771v1-2026-12-28-485697d1ec5198ec.md) |
 | 2026-12-28 | IN12770 v1 | Ethylene Oxide Emissions Standards for Commercial Sterilization Facilities | [PDF](pdf/insights/IN12770v1-2026-12-28-a3587dfa12355d00.pdf) | [Markdown](markdown/insights/IN12770v1-2026-12-28-a3587dfa12355d00.md) |
@@ -182,11 +191,9 @@ API update dates can describe metadata or file changes. These current PDF files 
 
 | API update | Original publication | Report | Title | Original | Text |
 |---|---|---|---|---|---|
-| 2026-12-30 | 2026-12-02 | R49526 v3 | U.S.-Cuba Policy: Selected Issues in the 119th Congress and Policy Outlook | [PDF](pdf/reports/R49526v3-2026-12-02-3645a03cd156de49.pdf) | [Markdown](markdown/reports/R49526v3-2026-12-02-3645a03cd156de49.md) |
 | 2026-12-30 | 2026-08-31 | IN12733 v3 | Immigration Enforcement Fines for Immigrants with Final Removal Orders | [PDF](pdf/insights/IN12733v3-2026-08-31-613195e8db63e71e.pdf) | [Markdown](markdown/insights/IN12733v3-2026-08-31-613195e8db63e71e.md) |
 | 2026-12-30 | 2026-03-02 | IN12664 v4 | Executive Office for Immigration Review Immigration Judge Staffing Issues | [PDF](pdf/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.pdf) | [Markdown](markdown/insights/IN12664v4-2026-03-02-d288b6c3eb4c3b5c.md) |
 | 2026-12-30 | 2026-02-11 | IN12654 v2 | Executive Order on Defense Contracting | [PDF](pdf/insights/IN12654v2-2026-02-11-2d2c98c017937727.pdf) | [Markdown](markdown/insights/IN12654v2-2026-02-11-2d2c98c017937727.md) |
-| 2026-12-30 | 2026-10-27 | IN12598 v7 | Attempted Dismissals of Members of Puerto Rico’s Financial Oversight and Management Board | [PDF](pdf/insights/IN12598v7-2026-10-27-602892f8ec5fb756.pdf) | [Markdown](markdown/insights/IN12598v7-2026-10-27-602892f8ec5fb756.md) |
 | 2026-12-30 | 2025-07-28 | IN12588 v7 | Immigration Court Legal Access Programs: Terminations and Related Litigation | [PDF](pdf/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.pdf) | [Markdown](markdown/insights/IN12588v7-2025-07-28-2dcc85071b7141d2.md) |
 | 2026-12-30 | 2025-01-24 | IN12492 v2 | FY2024 EOIR Immigration Court Data: Caseloads and the Pending Cases Backlog | [PDF](pdf/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.pdf) | [Markdown](markdown/insights/IN12492v2-2025-01-24-d75b9422d2b3e44c.md) |
 | 2026-12-30 | 2025-06-12 | IN12468 v6 | Class-Wide Scheduling of Fentanyl-Related Substances (FRS) | [PDF](pdf/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.pdf) | [Markdown](markdown/insights/IN12468v6-2025-06-12-1b473ef82fc56ed9.md) |
