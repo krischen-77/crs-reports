@@ -2,7 +2,7 @@
   "active_update_candidates": 216,
   "active_updates_with_older_publication": 96,
   "api_remaining_quota": 0,
-  "api_requests": 10,
+  "api_requests": 8,
   "archive_start_inclusive": "2026-09-17",
   "attempted_versions": 218,
   "candidate_reports": 217,
@@ -15,23 +15,18 @@
     "IR10003: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10003: official detail advertises no supported original format",
     "IR10004: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10004: official detail advertises no supported original format",
     "IR10005: metadata resolution failed: www.everycrsreport.com: HTTP 404; official fallback: IR10005: official detail advertises no supported original format",
-    "R44948: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum",
-    "R43755: original archive failed: Mirror failed and official publication date differs: www.everycrsreport.com: Source bytes differ from the catalogued version checksum"
+    "R44948: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request",
+    "R43755: original archive failed: Original source failed: www.everycrsreport.com: Source bytes differ from the catalogued version checksum; official recovery failed: Congress API remaining quota is zero; defer without another request"
   ],
-  "finished_at": "2027-01-01T18:20:39.938249+00:00",
+  "finished_at": "2027-01-01T18:42:15.556028+00:00",
   "github_run_attempt": "1",
-  "github_run_id": "53179353704",
-  "historical_new_pdf_versions": 0,
-  "historical_pending_versions": 156,
+  "github_run_id": "53182061440",
+  "historical_new_pdf_versions": 1,
+  "historical_pending_versions": 154,
   "last_successful_run_at": "2026-11-16T02:15:21.477049+00:00",
   "lookback_days": 21,
   "metadata_only_updates": 115,
-  "new_pdf_versions": 0,
-  "official_current_pending": 6,
-  "official_current_required": 216,
-  "official_current_verified": 210,
-  "official_new_pdf_versions": 0,
-  "official_reconciled_at": "2027-01-01T18:38:05.729612+00:00",
+  "new_pdf_versions": 1,
   "pending_reports": 6,
   "pending_versions": 4,
   "planned_versions": 218,
@@ -40,7 +35,7 @@
   "reconciled_pending_discoveries": [],
   "required_pdf_failures": 8,
   "result": "failed",
-  "run_at": "2027-01-01T18:18:54.398626+00:00",
+  "run_at": "2027-01-01T18:40:53.934906+00:00",
   "sources": {
     "congress_api": {
       "credential": "public DEMO_KEY",
@@ -61,10 +56,9 @@
     }
   },
   "successful_versions": 216,
-  "total_archived_pdf_versions": 1670,
-  "total_html_original_versions": 2,
-  "total_html_snapshots": 1201,
-  "total_pdf_bytes": 1301297389,
+  "total_archived_pdf_versions": 1671,
+  "total_html_snapshots": 1202,
+  "total_pdf_bytes": 1301724101,
   "warnings": [
     {
       "api_version": 21,
@@ -1316,7 +1310,14 @@
       ]
     },
     {
-      "historical_backfill_remaining": 156,
+      "id": "IF12899",
+      "messages": [
+        "crsreports.congress.gov: crsreports.congress.gov: HTTP 403; not bypassing access restrictions"
+      ],
+      "scope": "optional historical backfill"
+    },
+    {
+      "historical_backfill_remaining": 154,
       "note": "Out-of-scope historical tasks retained separately; NOT claimed complete. Current-window PDF failures remain fatal."
     }
   ],
