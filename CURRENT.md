@@ -1,13 +1,13 @@
 # Official current CRS files
 
-Checked: 2026-12-31T22:17:06.529687+00:00. Official current entries verified: **210/216**.
+Checked: 2027-01-01T03:04:17.640067+00:00. Official current entries verified: **210/216**.
 
 The original cover date is distinct from the API update date. Only verified rows link to a current official original (PDF preferred, HTML when supplied).
 
 | API update | Cover date | Report | Title | Current original | Full text |
 |---|---|---|---|---|---|
-| 2026-12-31 | 2026-12-30 | R49545 v1 | Downloadable Federal Fiscal Data by Agency and Functions: In Brief | [PDF](pdf/reports/R49545v1-2026-12-30-4dadaa74373c9d51.pdf) | [Markdown](markdown/reports/R49545v1-2026-12-30-4dadaa74373c9d51.md) |
 | 2026-12-31 | 2026-12-30 | IN12598 v8 | Attempted Dismissals of Members of Puerto Rico’s Financial Oversight and Management Board | [PDF](pdf/insights/IN12598v8-2026-12-30-822f8e07a7315fa3.pdf) | [Markdown](markdown/insights/IN12598v8-2026-12-30-822f8e07a7315fa3.md) |
+| 2026-12-31 | 2026-12-30 | R49545 v1 | Downloadable Federal Fiscal Data by Agency and Functions: In Brief | [PDF](pdf/reports/R49545v1-2026-12-30-4dadaa74373c9d51.pdf) | [Markdown](markdown/reports/R49545v1-2026-12-30-4dadaa74373c9d51.md) |
 | 2026-12-31 | 2026-12-30 | IF13193 v3 | U.S. Retirement Assets: Data in Brief | [PDF](pdf/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.pdf) | [Markdown](markdown/in-focus/IF13193v3-2026-12-30-6e4375aa63a30ac7.md) |
 | 2026-12-31 | 2026-12-28 | R47682 v9 | Constitutional Challenges to the Medicare Drug Price Negotiation Program | [PDF](pdf/reports/R47682v9-2026-12-28-a1cf22f3be1916e5.pdf) | [Markdown](markdown/reports/R47682v9-2026-12-28-a1cf22f3be1916e5.md) |
 | 2026-12-31 | 2026-12-30 | LSB11507 v1 | Assault Weapons Bans at the Supreme Court | [PDF](pdf/sidebars/LSB11507v1-2026-12-30-fde43fa43618b473.pdf) | [Markdown](markdown/sidebars/LSB11507v1-2026-12-30-fde43fa43618b473.md) |
