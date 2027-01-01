@@ -2,7 +2,7 @@
 
 **UNHEALTHY**
 
-Watchdog checked UTC: 2027-01-01T02:47:48.762344+00:00
+Watchdog checked UTC: 2027-01-01T03:14:01.288346+00:00
 
 Monitor commits are NOT source refreshes. No new reports can be normal; stale verification is not.
 
@@ -17,7 +17,6 @@ Monitor commits are NOT source refreshes. No new reports can be normal; stale ve
 crs-backup.yml: no verified refresh within 26 hours
 official-reconcile.yml: no verified refresh within 26 hours
 coverage-audit.yml: no verified refresh within 26 hours
-coverage-audit.yml: latest run failure
 Collector has unresolved required failures
 Official-current coverage is incomplete
 No valid independent byte-verification receipt
